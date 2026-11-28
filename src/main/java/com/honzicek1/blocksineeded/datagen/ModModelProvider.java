@@ -22,6 +22,30 @@ public class ModModelProvider extends ModelProvider {
 
 
 
+        blockModels.family(ModBlocks.CRACKED_RESIN_BRICKS.get())
+                .stairs(ModBlocks.CRACKED_RESIN_BRICK_STAIRS.get())
+                .slab(ModBlocks.CRACKED_RESIN_BRICK_SLAB.get())
+                .wall(ModBlocks.CRACKED_RESIN_BRICK_WALL.get());
+
+
+        blockModels.family(ModBlocks.CRACKED_MUD_BRICKS.get())
+                .stairs(ModBlocks.CRACKED_MUD_BRICK_STAIRS.get())
+                .slab(ModBlocks.CRACKED_MUD_BRICK_SLAB.get())
+                .wall(ModBlocks.CRACKED_MUD_BRICK_WALL.get());
+
+        blockModels.family(ModBlocks.MUD_TILES.get())
+                .stairs(ModBlocks.MUD_TILE_STAIRS.get())
+                .slab(ModBlocks.MUD_TILE_SLAB.get())
+                .wall(ModBlocks.MUD_TILE_WALL.get());
+
+        blockModels.family(ModBlocks.CRACKED_MUD_TILES.get())
+                .stairs(ModBlocks.CRACKED_MUD_TILE_STAIRS.get())
+                .slab(ModBlocks.CRACKED_MUD_TILE_SLAB.get())
+                .wall(ModBlocks.CRACKED_MUD_TILE_WALL.get());
+
+        blockModels.createTrivialCube(ModBlocks.CHISELED_MUD_BRICKS.get());
+
+
         blockModels.family(ModBlocks.SANDSTONE_BRICKS.get())
                 .stairs(ModBlocks.SANDSTONE_BRICK_STAIRS.get())
                 .slab(ModBlocks.SANDSTONE_BRICK_SLAB.get())
@@ -160,10 +184,68 @@ public class ModModelProvider extends ModelProvider {
                 .wall(ModBlocks.CRACKED_TUFF_TILE_WALL.get());
 
 
+        blockModels.family(ModBlocks.CRACKED_SULFUR_BRICKS.get())
+                .stairs(ModBlocks.CRACKED_SULFUR_BRICK_STAIRS.get())
+                .slab(ModBlocks.CRACKED_SULFUR_BRICK_SLAB.get())
+                .wall(ModBlocks.CRACKED_SULFUR_BRICK_WALL.get());
+
+        blockModels.family(ModBlocks.SULFUR_TILES.get())
+                .stairs(ModBlocks.SULFUR_TILE_STAIRS.get())
+                .slab(ModBlocks.SULFUR_TILE_SLAB.get())
+                .wall(ModBlocks.SULFUR_TILE_WALL.get());
+
+        blockModels.family(ModBlocks.CRACKED_SULFUR_TILES.get())
+                .stairs(ModBlocks.CRACKED_SULFUR_TILE_STAIRS.get())
+                .slab(ModBlocks.CRACKED_SULFUR_TILE_SLAB.get())
+                .wall(ModBlocks.CRACKED_SULFUR_TILE_WALL.get());
+
+
+        blockModels.family(ModBlocks.CRACKED_CINNABAR_BRICKS.get())
+                .stairs(ModBlocks.CRACKED_CINNABAR_BRICK_STAIRS.get())
+                .slab(ModBlocks.CRACKED_CINNABAR_BRICK_SLAB.get())
+                .wall(ModBlocks.CRACKED_CINNABAR_BRICK_WALL.get());
+
+        blockModels.family(ModBlocks.CINNABAR_TILES.get())
+                .stairs(ModBlocks.CINNABAR_TILE_STAIRS.get())
+                .slab(ModBlocks.CINNABAR_TILE_SLAB.get())
+                .wall(ModBlocks.CINNABAR_TILE_WALL.get());
+
+        blockModels.family(ModBlocks.CRACKED_CINNABAR_TILES.get())
+                .stairs(ModBlocks.CRACKED_CINNABAR_TILE_STAIRS.get())
+                .slab(ModBlocks.CRACKED_CINNABAR_TILE_SLAB.get())
+                .wall(ModBlocks.CRACKED_CINNABAR_TILE_WALL.get());
+
+
+        blockModels.family(ModBlocks.POLISHED_END_STONE.get())
+                .stairs(ModBlocks.POLISHED_END_STONE_STAIRS.get())
+                .slab(ModBlocks.POLISHED_END_STONE_SLAB.get())
+                .wall(ModBlocks.POLISHED_END_STONE_WALL.get());
+
+        blockModels.family(ModBlocks.CRACKED_END_STONE_BRICKS.get())
+                .stairs(ModBlocks.CRACKED_END_STONE_BRICK_STAIRS.get())
+                .slab(ModBlocks.CRACKED_END_STONE_BRICK_SLAB.get())
+                .wall(ModBlocks.CRACKED_END_STONE_BRICK_WALL.get());
+
+        blockModels.family(ModBlocks.END_STONE_TILES.get())
+                .stairs(ModBlocks.END_STONE_TILE_STAIRS.get())
+                .slab(ModBlocks.END_STONE_TILE_SLAB.get())
+                .wall(ModBlocks.END_STONE_TILE_WALL.get());
+
+        blockModels.family(ModBlocks.CRACKED_END_STONE_TILES.get())
+                .stairs(ModBlocks.CRACKED_END_STONE_TILE_STAIRS.get())
+                .slab(ModBlocks.CRACKED_END_STONE_TILE_SLAB.get())
+                .wall(ModBlocks.CRACKED_END_STONE_TILE_WALL.get());
+
         blockModels.createTrivialCube(ModBlocks.CHISELED_END_STONE_BRICKS.get());
 
 
         blockModels.createTrivialCube(ModBlocks.CHISELED_PURPUR.get());
+
+
+        blockModels.family(ModBlocks.CRACKED_QUARTZ_BRICKS.get())
+                .stairs(ModBlocks.CRACKED_QUARTZ_BRICK_STAIRS.get())
+                .slab(ModBlocks.CRACKED_QUARTZ_BRICK_SLAB.get())
+                .wall(ModBlocks.CRACKED_QUARTZ_BRICK_WALL.get());
 
     }
 }

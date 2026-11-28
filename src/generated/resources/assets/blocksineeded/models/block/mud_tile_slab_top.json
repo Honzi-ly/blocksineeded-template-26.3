@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "blocksineeded:block/mud_tiles",
+    "side": "blocksineeded:block/mud_tiles",
+    "top": "blocksineeded:block/mud_tiles"
+  }
+}

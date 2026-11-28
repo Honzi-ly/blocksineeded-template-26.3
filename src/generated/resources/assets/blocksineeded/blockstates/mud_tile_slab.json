@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "blocksineeded:block/mud_tile_slab"
+    },
+    "type=double": {
+      "model": "blocksineeded:block/mud_tiles"
+    },
+    "type=top": {
+      "model": "blocksineeded:block/mud_tile_slab_top"
+    }
+  }
+}

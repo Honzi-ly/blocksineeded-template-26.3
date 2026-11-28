@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "blocksineeded:block/cinnabar_tiles",
+    "side": "blocksineeded:block/cinnabar_tiles",
+    "top": "blocksineeded:block/cinnabar_tiles"
+  }
+}

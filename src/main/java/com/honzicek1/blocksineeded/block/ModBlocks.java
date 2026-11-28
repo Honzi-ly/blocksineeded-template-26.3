@@ -19,6 +19,149 @@ public class ModBlocks {
             DeferredRegister.createBlocks(BlocksINeeded.MODID);
 
 
+    public static final DeferredBlock<Block> CRACKED_RESIN_BRICKS = registerBlock("cracked_resin_bricks",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.RESIN_BRICKS)
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<StairBlock> CRACKED_RESIN_BRICK_STAIRS = registerBlock("cracked_resin_brick_stairs",
+            properties -> new StairBlock(CRACKED_RESIN_BRICKS.get().defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.RESIN_BRICKS)
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_RESIN_BRICK_SLAB = registerBlock("cracked_resin_brick_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.RESIN_BRICKS)
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_RESIN_BRICK_WALL = registerBlock("cracked_resin_brick_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.RESIN_BRICKS)
+                    .strength(1.5F, 6.0F)
+            ));
+
+
+    public static final DeferredBlock<Block> CRACKED_MUD_BRICKS = registerBlock("cracked_mud_bricks",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 3.0F)
+                    .sound(SoundType.MUD_BRICKS)
+            ));
+    public static final DeferredBlock<StairBlock> CRACKED_MUD_BRICK_STAIRS = registerBlock("cracked_mud_brick_stairs",
+            properties -> new StairBlock(CRACKED_MUD_BRICKS.get().defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 3.0F)
+                    .sound(SoundType.MUD_BRICKS)
+            ));
+    public static final DeferredBlock<Block> CRACKED_MUD_BRICK_SLAB = registerBlock("cracked_mud_brick_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 3.0F)
+                    .sound(SoundType.MUD_BRICKS)
+            ));
+    public static final DeferredBlock<Block> CRACKED_MUD_BRICK_WALL = registerBlock("cracked_mud_brick_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 3.0F)
+                    .sound(SoundType.MUD_BRICKS)
+            ));
+
+    public static final DeferredBlock<Block> MUD_TILES = registerBlock("mud_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 3.0F)
+                    .sound(SoundType.MUD_BRICKS)
+            ));
+    public static final DeferredBlock<StairBlock> MUD_TILE_STAIRS = registerBlock("mud_tile_stairs",
+            properties -> new StairBlock(MUD_TILES.get().defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 3.0F)
+                    .sound(SoundType.MUD_BRICKS)
+            ));
+    public static final DeferredBlock<Block> MUD_TILE_SLAB = registerBlock("mud_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 3.0F)
+                    .sound(SoundType.MUD_BRICKS)
+            ));
+    public static final DeferredBlock<Block> MUD_TILE_WALL = registerBlock("mud_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 3.0F)
+                    .sound(SoundType.MUD_BRICKS)
+            ));
+
+    public static final DeferredBlock<Block> CRACKED_MUD_TILES = registerBlock("cracked_mud_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 3.0F)
+                    .sound(SoundType.MUD_BRICKS)
+            ));
+    public static final DeferredBlock<StairBlock> CRACKED_MUD_TILE_STAIRS = registerBlock("cracked_mud_tile_stairs",
+            properties -> new StairBlock(CRACKED_MUD_TILES.get().defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 3.0F)
+                    .sound(SoundType.MUD_BRICKS)
+            ));
+    public static final DeferredBlock<Block> CRACKED_MUD_TILE_SLAB = registerBlock("cracked_mud_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 3.0F)
+                    .sound(SoundType.MUD_BRICKS)
+            ));
+    public static final DeferredBlock<Block> CRACKED_MUD_TILE_WALL = registerBlock("cracked_mud_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 3.0F)
+                    .sound(SoundType.MUD_BRICKS)
+            ));
+
+    public static final DeferredBlock<Block> CHISELED_MUD_BRICKS = registerBlock("chiseled_mud_bricks",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 3.0F)
+                    .sound(SoundType.MUD_BRICKS)
+            ));
+
+
     public static final DeferredBlock<Block> SANDSTONE_BRICKS = registerBlock("sandstone_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.SAND)
@@ -787,6 +930,323 @@ public class ModBlocks {
             ));
 
 
+    public static final DeferredBlock<Block> CRACKED_SULFUR_BRICKS = registerBlock("cracked_sulfur_bricks",
+            properties -> new Block(properties
+                    .sound(SoundType.SULFUR)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<StairBlock> CRACKED_SULFUR_BRICK_STAIRS = registerBlock("cracked_sulfur_brick_stairs",
+            properties -> new StairBlock(CRACKED_SULFUR_BRICKS.get().defaultBlockState(), properties
+                    .sound(SoundType.SULFUR)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_SULFUR_BRICK_SLAB = registerBlock("cracked_sulfur_brick_slab",
+            properties -> new SlabBlock(properties
+                    .sound(SoundType.SULFUR)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_SULFUR_BRICK_WALL = registerBlock("cracked_sulfur_brick_wall",
+            properties -> new WallBlock(properties
+                    .sound(SoundType.SULFUR)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+
+    public static final DeferredBlock<Block> SULFUR_TILES = registerBlock("sulfur_tiles",
+            properties -> new Block(properties
+                    .sound(SoundType.SULFUR)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<StairBlock> SULFUR_TILE_STAIRS = registerBlock("sulfur_tile_stairs",
+            properties -> new StairBlock(SULFUR_TILES.get().defaultBlockState(), properties
+                    .sound(SoundType.SULFUR)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<Block> SULFUR_TILE_SLAB = registerBlock("sulfur_tile_slab",
+            properties -> new SlabBlock(properties
+                    .sound(SoundType.SULFUR)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<Block> SULFUR_TILE_WALL = registerBlock("sulfur_tile_wall",
+            properties -> new WallBlock(properties
+                    .sound(SoundType.SULFUR)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+
+    public static final DeferredBlock<Block> CRACKED_SULFUR_TILES = registerBlock("cracked_sulfur_tiles",
+            properties -> new Block(properties
+                    .sound(SoundType.SULFUR)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<StairBlock> CRACKED_SULFUR_TILE_STAIRS = registerBlock("cracked_sulfur_tile_stairs",
+            properties -> new StairBlock(CRACKED_SULFUR_TILES.get().defaultBlockState(), properties
+                    .sound(SoundType.SULFUR)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_SULFUR_TILE_SLAB = registerBlock("cracked_sulfur_tile_slab",
+            properties -> new SlabBlock(properties
+                    .sound(SoundType.SULFUR)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_SULFUR_TILE_WALL = registerBlock("cracked_sulfur_tile_wall",
+            properties -> new WallBlock(properties
+                    .sound(SoundType.SULFUR)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+
+
+    public static final DeferredBlock<Block> CRACKED_CINNABAR_BRICKS = registerBlock("cracked_cinnabar_bricks",
+            properties -> new Block(properties
+                    .sound(SoundType.CINNABAR)
+                    .mapColor(MapColor.COLOR_RED)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<StairBlock> CRACKED_CINNABAR_BRICK_STAIRS = registerBlock("cracked_cinnabar_brick_stairs",
+            properties -> new StairBlock(CRACKED_CINNABAR_BRICKS.get().defaultBlockState(), properties
+                    .sound(SoundType.CINNABAR)
+                    .mapColor(MapColor.COLOR_RED)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_CINNABAR_BRICK_SLAB = registerBlock("cracked_cinnabar_brick_slab",
+            properties -> new SlabBlock(properties
+                    .sound(SoundType.CINNABAR)
+                    .mapColor(MapColor.COLOR_RED)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_CINNABAR_BRICK_WALL = registerBlock("cracked_cinnabar_brick_wall",
+            properties -> new WallBlock(properties
+                    .sound(SoundType.CINNABAR)
+                    .mapColor(MapColor.COLOR_RED)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+
+    public static final DeferredBlock<Block> CINNABAR_TILES = registerBlock("cinnabar_tiles",
+            properties -> new Block(properties
+                    .sound(SoundType.CINNABAR)
+                    .mapColor(MapColor.COLOR_RED)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<StairBlock> CINNABAR_TILE_STAIRS = registerBlock("cinnabar_tile_stairs",
+            properties -> new StairBlock(CINNABAR_TILES.get().defaultBlockState(), properties
+                    .sound(SoundType.CINNABAR)
+                    .mapColor(MapColor.COLOR_RED)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<Block> CINNABAR_TILE_SLAB = registerBlock("cinnabar_tile_slab",
+            properties -> new SlabBlock(properties
+                    .sound(SoundType.CINNABAR)
+                    .mapColor(MapColor.COLOR_RED)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<Block> CINNABAR_TILE_WALL = registerBlock("cinnabar_tile_wall",
+            properties -> new WallBlock(properties
+                    .sound(SoundType.CINNABAR)
+                    .mapColor(MapColor.COLOR_RED)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+
+    public static final DeferredBlock<Block> CRACKED_CINNABAR_TILES = registerBlock("cracked_cinnabar_tiles",
+            properties -> new Block(properties
+                    .sound(SoundType.CINNABAR)
+                    .mapColor(MapColor.COLOR_RED)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<StairBlock> CRACKED_CINNABAR_TILE_STAIRS = registerBlock("cracked_cinnabar_tile_stairs",
+            properties -> new StairBlock(CRACKED_CINNABAR_TILES.get().defaultBlockState(), properties
+                    .sound(SoundType.CINNABAR)
+                    .mapColor(MapColor.COLOR_RED)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_CINNABAR_TILE_SLAB = registerBlock("cracked_cinnabar_tile_slab",
+            properties -> new SlabBlock(properties
+                    .sound(SoundType.CINNABAR)
+                    .mapColor(MapColor.COLOR_RED)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_CINNABAR_TILE_WALL = registerBlock("cracked_cinnabar_tile_wall",
+            properties -> new WallBlock(properties
+                    .sound(SoundType.CINNABAR)
+                    .mapColor(MapColor.COLOR_RED)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+
+
+    public static final DeferredBlock<Block> POLISHED_END_STONE = registerBlock("polished_end_stone",
+            properties -> new Block(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+    public static final DeferredBlock<StairBlock> POLISHED_END_STONE_STAIRS = registerBlock("polished_end_stone_stairs",
+            properties -> new StairBlock(POLISHED_END_STONE.get().defaultBlockState(), properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+    public static final DeferredBlock<Block> POLISHED_END_STONE_SLAB = registerBlock("polished_end_stone_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+    public static final DeferredBlock<Block> POLISHED_END_STONE_WALL = registerBlock("polished_end_stone_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+
+
+    public static final DeferredBlock<Block> CRACKED_END_STONE_BRICKS = registerBlock("cracked_end_stone_bricks",
+            properties -> new Block(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+    public static final DeferredBlock<StairBlock> CRACKED_END_STONE_BRICK_STAIRS = registerBlock("cracked_end_stone_brick_stairs",
+            properties -> new StairBlock(CRACKED_END_STONE_BRICKS.get().defaultBlockState(), properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_END_STONE_BRICK_SLAB = registerBlock("cracked_end_stone_brick_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_END_STONE_BRICK_WALL = registerBlock("cracked_end_stone_brick_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+
+    public static final DeferredBlock<Block> END_STONE_TILES = registerBlock("end_stone_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+    public static final DeferredBlock<StairBlock> END_STONE_TILE_STAIRS = registerBlock("end_stone_tile_stairs",
+            properties -> new StairBlock(END_STONE_TILES.get().defaultBlockState(), properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+    public static final DeferredBlock<Block> END_STONE_TILE_SLAB = registerBlock("end_stone_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+    public static final DeferredBlock<Block> END_STONE_TILE_WALL = registerBlock("end_stone_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+
+    public static final DeferredBlock<Block> CRACKED_END_STONE_TILES = registerBlock("cracked_end_stone_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+    public static final DeferredBlock<StairBlock> CRACKED_END_STONE_TILE_STAIRS = registerBlock("cracked_end_stone_tile_stairs",
+            properties -> new StairBlock(CRACKED_END_STONE_TILES.get().defaultBlockState(), properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_END_STONE_TILE_SLAB = registerBlock("cracked_end_stone_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_END_STONE_TILE_WALL = registerBlock("cracked_end_stone_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 9.0F)
+            ));
+
     public static final DeferredBlock<Block> CHISELED_END_STONE_BRICKS = registerBlock("chiseled_end_stone_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.SAND)
@@ -802,6 +1262,36 @@ public class ModBlocks {
                     .instrument(NoteBlockInstrument.BASEDRUM)
                     .requiresCorrectToolForDrops()
                     .strength(1.5F, 6.0F)
+            ));
+
+
+    public static final DeferredBlock<Block> CRACKED_QUARTZ_BRICKS = registerBlock("cracked_quartz_bricks",
+            properties -> new Block(properties
+                    .mapColor(MapColor.QUARTZ)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
+            ));
+    public static final DeferredBlock<StairBlock> CRACKED_QUARTZ_BRICK_STAIRS = registerBlock("cracked_quartz_brick_stairs",
+            properties -> new StairBlock(CRACKED_QUARTZ_BRICKS.get().defaultBlockState(), properties
+                    .mapColor(MapColor.QUARTZ)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_QUARTZ_BRICK_SLAB = registerBlock("cracked_quartz_brick_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.QUARTZ)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_QUARTZ_BRICK_WALL = registerBlock("cracked_quartz_brick_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.QUARTZ)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
             ));
 
 
