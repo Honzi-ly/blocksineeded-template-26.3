@@ -21,6 +21,17 @@ public class BlocksINeededDataGen {
     @SubscribeEvent
     public static void GatherDataRegistryEntries(GatherDataRegistryEntriesEvent event) {
 
+        event.lootTable(new LootTableProvider.SubProviderEntry(ModBlockLootTableProvider::new, LootContextParamSets.BLOCK));
+
+        /*
+        generator.addProvider(true, new LootTableProvider(packOutput, Collections.emptySet(),
+
+        List.of(
+                new LootTableProvider.SubProviderEntry(ModBlockLootTableProvider::new, LootContextParamSets.BLOCK)
+        ), lookupProvider));
+
+         */
+
     }
 
 
@@ -30,9 +41,5 @@ public class BlocksINeededDataGen {
         PackOutput packOutput = generator.getPackOutput();
 
     generator.addProvider(true, new ModModelProvider(packOutput));
-    generator.addProvider(true, new LootTableProvider(packOutput, Collections.emptySet(),
-            List.of(
-                    new LootTableProvider.SubProviderEntry(ModBlockLootTableProvider::new, LootContextParamSets.BLOCK)
-            ), lookupProvider));
     }
 }

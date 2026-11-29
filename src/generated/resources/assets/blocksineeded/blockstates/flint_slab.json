@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "blocksineeded:block/flint_slab"
+    },
+    "type=double": {
+      "model": "blocksineeded:block/flint_block"
+    },
+    "type=top": {
+      "model": "blocksineeded:block/flint_slab_top"
+    }
+  }
+}
