@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "blocksineeded:block/pale_oak_pillar_top",
+    "side": "blocksineeded:block/pale_oak_pillar"
+  }
+}

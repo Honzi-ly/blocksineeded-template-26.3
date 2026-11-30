@@ -19,6 +19,134 @@ public class ModBlocks {
             DeferredRegister.createBlocks(BlocksINeeded.MODID);
 
 
+    public static final DeferredBlock<Block> OAK_PILLAR = registerBlock("oak_pillar",
+            properties -> new RotatedPillarBlock(properties
+                    .mapColor(MapColor.WOOD)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .strength(2.0F, 3.0F)
+                    .sound(SoundType.WOOD)
+                    .ignitedByLava()
+            ));
+
+
+    public static final DeferredBlock<Block> SPRUCE_PILLAR = registerBlock("spruce_pillar",
+            properties -> new RotatedPillarBlock(properties
+                    .mapColor(MapColor.PODZOL)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .strength(2.0F, 3.0F)
+                    .sound(SoundType.WOOD)
+                    .ignitedByLava()
+            ));
+
+
+    public static final DeferredBlock<Block> BIRCH_PILLAR = registerBlock("birch_pillar",
+            properties -> new RotatedPillarBlock(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .strength(2.0F, 3.0F)
+                    .sound(SoundType.WOOD)
+                    .ignitedByLava()
+            ));
+
+
+    public static final DeferredBlock<Block> DARK_OAK_PILLAR = registerBlock("dark_oak_pillar",
+            properties -> new RotatedPillarBlock(properties
+                    .mapColor(MapColor.COLOR_BROWN)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .strength(2.0F, 3.0F)
+                    .sound(SoundType.WOOD)
+                    .ignitedByLava()
+            ));
+
+
+    public static final DeferredBlock<Block> ACACIA_PILLAR = registerBlock("acacia_pillar",
+            properties -> new RotatedPillarBlock(properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .strength(2.0F, 3.0F)
+                    .sound(SoundType.WOOD)
+                    .ignitedByLava()
+            ));
+
+
+    public static final DeferredBlock<Block> JUNGLE_PILLAR = registerBlock("jungle_pillar",
+            properties -> new RotatedPillarBlock(properties
+                    .mapColor(MapColor.DIRT)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .strength(2.0F, 3.0F)
+                    .sound(SoundType.WOOD)
+                    .ignitedByLava()
+            ));
+
+
+    public static final DeferredBlock<Block> MANGROVE_PILLAR = registerBlock("mangrove_pillar",
+            properties -> new RotatedPillarBlock(properties
+                    .mapColor(MapColor.COLOR_RED)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .strength(2.0F, 3.0F)
+                    .sound(SoundType.WOOD)
+                    .ignitedByLava()
+            ));
+
+
+    public static final DeferredBlock<Block> BAMBOO_PILLAR = registerBlock("bamboo_pillar",
+            properties -> new RotatedPillarBlock(properties
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .strength(2.0F, 3.0F)
+                    .sound(SoundType.BAMBOO_WOOD)
+                    .ignitedByLava()
+            ));
+
+
+    public static final DeferredBlock<Block> CHERRY_PILLAR = registerBlock("cherry_pillar",
+            properties -> new RotatedPillarBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_WHITE)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .strength(2.0F, 3.0F)
+                    .sound(SoundType.CHERRY_WOOD)
+                    .ignitedByLava()
+            ));
+
+
+    public static final DeferredBlock<Block> PALE_OAK_PILLAR = registerBlock("pale_oak_pillar",
+            properties -> new RotatedPillarBlock(properties
+                    .mapColor(MapColor.QUARTZ)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .strength(2.0F, 3.0F)
+                    .sound(SoundType.WOOD)
+                    .ignitedByLava()
+            ));
+
+
+    public static final DeferredBlock<Block> POPLAR_PILLAR = registerBlock("poplar_pillar",
+            properties -> new RotatedPillarBlock(properties
+                    .mapColor(MapColor.COLOR_LIGHT_GRAY)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .strength(2.0F, 3.0F)
+                    .sound(SoundType.WOOD)
+                    .ignitedByLava()
+            ));
+
+
+    public static final DeferredBlock<Block> CRIMSON_PILLAR = registerBlock("crimson_pillar",
+            properties -> new RotatedPillarBlock(properties
+                    .mapColor(MapColor.CRIMSON_STEM)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .strength(2.0F, 3.0F)
+                    .sound(SoundType.NETHER_WOOD)
+            ));
+
+
+    public static final DeferredBlock<Block> WARPED_PILLAR = registerBlock("warped_pillar",
+            properties -> new RotatedPillarBlock(properties
+                    .mapColor(MapColor.WARPED_STEM)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .strength(2.0F, 3.0F)
+                    .sound(SoundType.NETHER_WOOD)
+            ));
+
+
     public static final DeferredBlock<Block> CRACKED_RESIN_BRICKS = registerBlock("cracked_resin_bricks",
             properties -> new Block(properties
                     .mapColor(MapColor.TERRACOTTA_ORANGE)

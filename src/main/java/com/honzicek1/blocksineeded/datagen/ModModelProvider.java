@@ -23,6 +23,45 @@ public class ModModelProvider extends ModelProvider {
 
 
 
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.OAK_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.SPRUCE_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.BIRCH_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.DARK_OAK_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.ACACIA_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.JUNGLE_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.MANGROVE_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.BAMBOO_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.CHERRY_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.PALE_OAK_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.POPLAR_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.CRIMSON_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.WARPED_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+
         blockModels.family(ModBlocks.CRACKED_RESIN_BRICKS.get())
                 .stairs(ModBlocks.CRACKED_RESIN_BRICK_STAIRS.get())
                 .slab(ModBlocks.CRACKED_RESIN_BRICK_SLAB.get())

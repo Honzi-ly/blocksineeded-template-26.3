@@ -31,6 +31,45 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
     protected void generate() {
 
 
+        dropSelf(ModBlocks.OAK_PILLAR.get());
+
+
+        dropSelf(ModBlocks.SPRUCE_PILLAR.get());
+
+
+        dropSelf(ModBlocks.BIRCH_PILLAR.get());
+
+
+        dropSelf(ModBlocks.DARK_OAK_PILLAR.get());
+
+
+        dropSelf(ModBlocks.ACACIA_PILLAR.get());
+
+
+        dropSelf(ModBlocks.JUNGLE_PILLAR.get());
+
+
+        dropSelf(ModBlocks.MANGROVE_PILLAR.get());
+
+
+        dropSelf(ModBlocks.BAMBOO_PILLAR.get());
+
+
+        dropSelf(ModBlocks.CHERRY_PILLAR.get());
+
+
+        dropSelf(ModBlocks.PALE_OAK_PILLAR.get());
+
+
+        dropSelf(ModBlocks.POPLAR_PILLAR.get());
+
+
+        dropSelf(ModBlocks.CRIMSON_PILLAR.get());
+
+
+        dropSelf(ModBlocks.WARPED_PILLAR.get());
+
+
         dropSelf(ModBlocks.CRACKED_RESIN_BRICKS.get());
         dropSelf(ModBlocks.CRACKED_RESIN_BRICK_STAIRS.get());
         add(ModBlocks.CRACKED_RESIN_BRICK_SLAB.get(), this::createSlabItemTable);

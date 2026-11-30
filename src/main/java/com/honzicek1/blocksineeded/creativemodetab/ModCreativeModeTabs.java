@@ -21,6 +21,45 @@ public class ModCreativeModeTabs {
                     .displayItems(((itemDisplayParameters, output) -> {
 
 
+                        output.accept(ModBlocks.OAK_PILLAR);
+
+
+                        output.accept(ModBlocks.SPRUCE_PILLAR);
+
+
+                        output.accept(ModBlocks.BIRCH_PILLAR);
+
+
+                        output.accept(ModBlocks.DARK_OAK_PILLAR);
+
+
+                        output.accept(ModBlocks.ACACIA_PILLAR);
+
+
+                        output.accept(ModBlocks.JUNGLE_PILLAR);
+
+
+                        output.accept(ModBlocks.MANGROVE_PILLAR);
+
+
+                        output.accept(ModBlocks.BAMBOO_PILLAR);
+
+
+                        output.accept(ModBlocks.CHERRY_PILLAR);
+
+
+                        output.accept(ModBlocks.PALE_OAK_PILLAR);
+
+
+                        output.accept(ModBlocks.POPLAR_PILLAR);
+
+
+                        output.accept(ModBlocks.CRIMSON_PILLAR);
+
+
+                        output.accept(ModBlocks.WARPED_PILLAR);
+
+
                         output.accept(ModBlocks.CRACKED_RESIN_BRICKS);
                         output.accept(ModBlocks.CRACKED_RESIN_BRICK_STAIRS);
                         output.accept(ModBlocks.CRACKED_RESIN_BRICK_SLAB);
