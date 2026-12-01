@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "blocksineeded:block/polished_dripstone",
+    "side": "blocksineeded:block/polished_dripstone",
+    "top": "blocksineeded:block/polished_dripstone"
+  }
+}

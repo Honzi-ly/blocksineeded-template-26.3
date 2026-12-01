@@ -1333,6 +1333,181 @@ public class ModBlocks {
             ));
 
 
+    public static final DeferredBlock<Block> POLISHED_DRIPSTONE = registerBlock("polished_dripstone",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<StairBlock> POLISHED_DRIPSTONE_STAIRS = registerBlock("polished_dripstone_stairs",
+            properties -> new StairBlock(POLISHED_DRIPSTONE.get().defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<Block> POLISHED_DRIPSTONE_SLAB = registerBlock("polished_dripstone_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<Block> POLISHED_DRIPSTONE_WALL = registerBlock("polished_dripstone_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+
+    public static final DeferredBlock<Block> CHISELED_DRIPSTONE = registerBlock("chiseled_dripstone",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+
+    public static final DeferredBlock<Block> DRIPSTONE_BRICKS = registerBlock("dripstone_bricks",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<StairBlock> DRIPSTONE_BRICK_STAIRS = registerBlock("dripstone_brick_stairs",
+            properties -> new StairBlock(DRIPSTONE_BRICKS.get().defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<Block> DRIPSTONE_BRICK_SLAB = registerBlock("dripstone_brick_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<Block> DRIPSTONE_BRICK_WALL = registerBlock("dripstone_brick_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+
+    public static final DeferredBlock<Block> CRACKED_DRIPSTONE_BRICKS = registerBlock("cracked_dripstone_bricks",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<StairBlock> CRACKED_DRIPSTONE_BRICK_STAIRS = registerBlock("cracked_dripstone_brick_stairs",
+            properties -> new StairBlock(CRACKED_DRIPSTONE_BRICKS.get().defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_DRIPSTONE_BRICK_SLAB = registerBlock("cracked_dripstone_brick_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_DRIPSTONE_BRICK_WALL = registerBlock("cracked_dripstone_brick_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+
+    public static final DeferredBlock<Block> DRIPSTONE_TILES = registerBlock("dripstone_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<StairBlock> DRIPSTONE_TILE_STAIRS = registerBlock("dripstone_tile_stairs",
+            properties -> new StairBlock(DRIPSTONE_TILES.get().defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<Block> DRIPSTONE_TILE_SLAB = registerBlock("dripstone_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<Block> DRIPSTONE_TILE_WALL = registerBlock("dripstone_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+
+    public static final DeferredBlock<Block> CRACKED_DRIPSTONE_TILES = registerBlock("cracked_dripstone_tiles",
+            properties -> new Block(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<StairBlock> CRACKED_DRIPSTONE_TILE_STAIRS = registerBlock("cracked_dripstone_tile_stairs",
+            properties -> new StairBlock(CRACKED_DRIPSTONE_TILES.get().defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_DRIPSTONE_TILE_SLAB = registerBlock("cracked_dripstone_tile_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<Block> CRACKED_DRIPSTONE_TILE_WALL = registerBlock("cracked_dripstone_tile_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+
+
     public static final DeferredBlock<Block> CRACKED_SULFUR_BRICKS = registerBlock("cracked_sulfur_bricks",
             properties -> new Block(properties
                     .sound(SoundType.SULFUR)

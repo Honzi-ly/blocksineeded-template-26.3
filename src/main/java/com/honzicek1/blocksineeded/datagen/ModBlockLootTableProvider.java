@@ -282,6 +282,34 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.TUFF_PILLAR.get());
 
 
+        dropSelf(ModBlocks.POLISHED_DRIPSTONE.get());
+        dropSelf(ModBlocks.POLISHED_DRIPSTONE_STAIRS.get());
+        add(ModBlocks.POLISHED_DRIPSTONE_SLAB.get(), this::createSlabItemTable);
+        dropSelf(ModBlocks.POLISHED_DRIPSTONE_WALL.get());
+
+        dropSelf(ModBlocks.CHISELED_DRIPSTONE.get());
+
+        dropSelf(ModBlocks.DRIPSTONE_BRICKS.get());
+        dropSelf(ModBlocks.DRIPSTONE_BRICK_STAIRS.get());
+        add(ModBlocks.DRIPSTONE_BRICK_SLAB.get(), this::createSlabItemTable);
+        dropSelf(ModBlocks.DRIPSTONE_BRICK_WALL.get());
+
+        dropSelf(ModBlocks.CRACKED_DRIPSTONE_BRICKS.get());
+        dropSelf(ModBlocks.CRACKED_DRIPSTONE_BRICK_STAIRS.get());
+        add(ModBlocks.CRACKED_DRIPSTONE_BRICK_SLAB.get(), this::createSlabItemTable);
+        dropSelf(ModBlocks.CRACKED_DRIPSTONE_BRICK_WALL.get());
+
+        dropSelf(ModBlocks.DRIPSTONE_TILES.get());
+        dropSelf(ModBlocks.DRIPSTONE_TILE_STAIRS.get());
+        add(ModBlocks.DRIPSTONE_TILE_SLAB.get(), this::createSlabItemTable);
+        dropSelf(ModBlocks.DRIPSTONE_TILE_WALL.get());
+
+        dropSelf(ModBlocks.CRACKED_DRIPSTONE_TILES.get());
+        dropSelf(ModBlocks.CRACKED_DRIPSTONE_TILE_STAIRS.get());
+        add(ModBlocks.CRACKED_DRIPSTONE_TILE_SLAB.get(), this::createSlabItemTable);
+        dropSelf(ModBlocks.CRACKED_DRIPSTONE_TILE_WALL.get());
+
+
         dropSelf(ModBlocks.CRACKED_SULFUR_BRICKS.get());
         dropSelf(ModBlocks.CRACKED_SULFUR_BRICK_STAIRS.get());
         add(ModBlocks.CRACKED_SULFUR_BRICK_SLAB.get(), this::createSlabItemTable);

@@ -272,6 +272,34 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.TUFF_PILLAR);
 
 
+                        output.accept(ModBlocks.POLISHED_DRIPSTONE);
+                        output.accept(ModBlocks.POLISHED_DRIPSTONE_STAIRS);
+                        output.accept(ModBlocks.POLISHED_DRIPSTONE_SLAB);
+                        output.accept(ModBlocks.POLISHED_DRIPSTONE_WALL);
+
+                        output.accept(ModBlocks.CHISELED_DRIPSTONE);
+
+                        output.accept(ModBlocks.DRIPSTONE_BRICKS);
+                        output.accept(ModBlocks.DRIPSTONE_BRICK_STAIRS);
+                        output.accept(ModBlocks.DRIPSTONE_BRICK_SLAB);
+                        output.accept(ModBlocks.DRIPSTONE_BRICK_WALL);
+
+                        output.accept(ModBlocks.CRACKED_DRIPSTONE_BRICKS);
+                        output.accept(ModBlocks.CRACKED_DRIPSTONE_BRICK_STAIRS);
+                        output.accept(ModBlocks.CRACKED_DRIPSTONE_BRICK_SLAB);
+                        output.accept(ModBlocks.CRACKED_DRIPSTONE_BRICK_WALL);
+
+                        output.accept(ModBlocks.DRIPSTONE_TILES);
+                        output.accept(ModBlocks.DRIPSTONE_TILE_STAIRS);
+                        output.accept(ModBlocks.DRIPSTONE_TILE_SLAB);
+                        output.accept(ModBlocks.DRIPSTONE_TILE_WALL);
+
+                        output.accept(ModBlocks.CRACKED_DRIPSTONE_TILES);
+                        output.accept(ModBlocks.CRACKED_DRIPSTONE_TILE_STAIRS);
+                        output.accept(ModBlocks.CRACKED_DRIPSTONE_TILE_SLAB);
+                        output.accept(ModBlocks.CRACKED_DRIPSTONE_TILE_WALL);
+
+
                         output.accept(ModBlocks.CRACKED_SULFUR_BRICKS);
                         output.accept(ModBlocks.CRACKED_SULFUR_BRICK_STAIRS);
                         output.accept(ModBlocks.CRACKED_SULFUR_BRICK_SLAB);

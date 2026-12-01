@@ -274,6 +274,34 @@ public class ModModelProvider extends ModelProvider {
         blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.TUFF_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
 
 
+        blockModels.family(ModBlocks.POLISHED_DRIPSTONE.get())
+                .stairs(ModBlocks.POLISHED_DRIPSTONE_STAIRS.get())
+                .slab(ModBlocks.POLISHED_DRIPSTONE_SLAB.get())
+                .wall(ModBlocks.POLISHED_DRIPSTONE_WALL.get());
+
+        blockModels.createTrivialCube(ModBlocks.CHISELED_DRIPSTONE.get());
+
+        blockModels.family(ModBlocks.DRIPSTONE_BRICKS.get())
+                .stairs(ModBlocks.DRIPSTONE_BRICK_STAIRS.get())
+                .slab(ModBlocks.DRIPSTONE_BRICK_SLAB.get())
+                .wall(ModBlocks.DRIPSTONE_BRICK_WALL.get());
+
+        blockModels.family(ModBlocks.CRACKED_DRIPSTONE_BRICKS.get())
+                .stairs(ModBlocks.CRACKED_DRIPSTONE_BRICK_STAIRS.get())
+                .slab(ModBlocks.CRACKED_DRIPSTONE_BRICK_SLAB.get())
+                .wall(ModBlocks.CRACKED_DRIPSTONE_BRICK_WALL.get());
+
+        blockModels.family(ModBlocks.DRIPSTONE_TILES.get())
+                .stairs(ModBlocks.DRIPSTONE_TILE_STAIRS.get())
+                .slab(ModBlocks.DRIPSTONE_TILE_SLAB.get())
+                .wall(ModBlocks.DRIPSTONE_TILE_WALL.get());
+
+        blockModels.family(ModBlocks.CRACKED_DRIPSTONE_TILES.get())
+                .stairs(ModBlocks.CRACKED_DRIPSTONE_TILE_STAIRS.get())
+                .slab(ModBlocks.CRACKED_DRIPSTONE_TILE_SLAB.get())
+                .wall(ModBlocks.CRACKED_DRIPSTONE_TILE_WALL.get());
+
+
         blockModels.family(ModBlocks.CRACKED_SULFUR_BRICKS.get())
                 .stairs(ModBlocks.CRACKED_SULFUR_BRICK_STAIRS.get())
                 .slab(ModBlocks.CRACKED_SULFUR_BRICK_SLAB.get())
