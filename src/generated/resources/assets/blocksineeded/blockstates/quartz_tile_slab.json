@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "blocksineeded:block/quartz_tile_slab"
+    },
+    "type=double": {
+      "model": "blocksineeded:block/quartz_tiles"
+    },
+    "type=top": {
+      "model": "blocksineeded:block/quartz_tile_slab_top"
+    }
+  }
+}
