@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "blocksineeded:block/sulfur_pillar_top",
+    "side": "blocksineeded:block/sulfur_pillar"
+  }
+}

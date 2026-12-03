@@ -67,6 +67,8 @@ public class ModModelProvider extends ModelProvider {
                 .slab(ModBlocks.CRACKED_RESIN_BRICK_SLAB.get())
                 .wall(ModBlocks.CRACKED_RESIN_BRICK_WALL.get());
 
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.RESIN_BRICK_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
 
         blockModels.family(ModBlocks.CRACKED_MUD_BRICKS.get())
                 .stairs(ModBlocks.CRACKED_MUD_BRICK_STAIRS.get())
@@ -84,6 +86,8 @@ public class ModModelProvider extends ModelProvider {
                 .wall(ModBlocks.CRACKED_MUD_TILE_WALL.get());
 
         blockModels.createTrivialCube(ModBlocks.CHISELED_MUD_BRICKS.get());
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.MUD_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
 
 
         blockModels.family(ModBlocks.FLINT_BLOCK.get())
@@ -117,6 +121,8 @@ public class ModModelProvider extends ModelProvider {
                 .stairs(ModBlocks.CRACKED_FLINT_TILE_STAIRS.get())
                 .slab(ModBlocks.CRACKED_FLINT_TILE_SLAB.get())
                 .wall(ModBlocks.CRACKED_FLINT_TILE_WALL.get());
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.FLINT_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
 
 
         blockModels.family(ModBlocks.SANDSTONE_BRICKS.get())
@@ -301,6 +307,8 @@ public class ModModelProvider extends ModelProvider {
                 .slab(ModBlocks.CRACKED_DRIPSTONE_TILE_SLAB.get())
                 .wall(ModBlocks.CRACKED_DRIPSTONE_TILE_WALL.get());
 
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.DRIPSTONE_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
 
         blockModels.family(ModBlocks.CRACKED_SULFUR_BRICKS.get())
                 .stairs(ModBlocks.CRACKED_SULFUR_BRICK_STAIRS.get())
@@ -317,6 +325,8 @@ public class ModModelProvider extends ModelProvider {
                 .slab(ModBlocks.CRACKED_SULFUR_TILE_SLAB.get())
                 .wall(ModBlocks.CRACKED_SULFUR_TILE_WALL.get());
 
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.SULFUR_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
 
         blockModels.family(ModBlocks.CRACKED_CINNABAR_BRICKS.get())
                 .stairs(ModBlocks.CRACKED_CINNABAR_BRICK_STAIRS.get())
@@ -332,6 +342,21 @@ public class ModModelProvider extends ModelProvider {
                 .stairs(ModBlocks.CRACKED_CINNABAR_TILE_STAIRS.get())
                 .slab(ModBlocks.CRACKED_CINNABAR_TILE_SLAB.get())
                 .wall(ModBlocks.CRACKED_CINNABAR_TILE_WALL.get());
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.CINNABAR_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.NETHER_BRICK_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+
+        blockModels.family(ModBlocks.CRACKED_RED_NETHER_BRICKS.get())
+                .stairs(ModBlocks.CRACKED_RED_NETHER_BRICK_STAIRS.get())
+                .slab(ModBlocks.CRACKED_RED_NETHER_BRICK_SLAB.get())
+                .wall(ModBlocks.CRACKED_RED_NETHER_BRICK_WALL.get());
+
+        blockModels.createRotatedPillarWithHorizontalVariant(ModBlocks.RED_NETHER_BRICK_PILLAR.get(), TexturedModel.COLUMN_ALT, TexturedModel.COLUMN_HORIZONTAL_ALT);
+
+        blockModels.createTrivialCube(ModBlocks.CHISELED_RED_NETHER_BRICKS.get());
 
 
         blockModels.family(ModBlocks.POLISHED_BLACKSTONE_TILES.get())
@@ -389,6 +414,16 @@ public class ModModelProvider extends ModelProvider {
                 .stairs(ModBlocks.CRACKED_QUARTZ_BRICK_STAIRS.get())
                 .slab(ModBlocks.CRACKED_QUARTZ_BRICK_SLAB.get())
                 .wall(ModBlocks.CRACKED_QUARTZ_BRICK_WALL.get());
+
+        blockModels.family(ModBlocks.QUARTZ_TILES.get())
+                .stairs(ModBlocks.QUARTZ_TILE_STAIRS.get())
+                .slab(ModBlocks.QUARTZ_TILE_SLAB.get())
+                .wall(ModBlocks.QUARTZ_TILE_WALL.get());
+
+        blockModels.family(ModBlocks.CRACKED_QUARTZ_TILES.get())
+                .stairs(ModBlocks.CRACKED_QUARTZ_TILE_STAIRS.get())
+                .slab(ModBlocks.CRACKED_QUARTZ_TILE_SLAB.get())
+                .wall(ModBlocks.CRACKED_QUARTZ_TILE_WALL.get());
 
     }
 }

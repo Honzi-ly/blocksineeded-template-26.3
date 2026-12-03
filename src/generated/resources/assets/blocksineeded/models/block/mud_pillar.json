@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "blocksineeded:block/mud_pillar_top",
+    "side": "blocksineeded:block/mud_pillar"
+  }
+}
