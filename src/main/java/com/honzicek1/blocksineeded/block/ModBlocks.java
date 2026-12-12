@@ -2,149 +2,198 @@ package com.honzicek1.blocksineeded.block;
 
 import com.honzicek1.blocksineeded.BlocksINeeded;
 import com.honzicek1.blocksineeded.item.ModItems;
+import net.minecraft.core.component.DataComponents;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.entity.SulfurCubeArchetypes;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.component.SulfurCubeContent;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraft.world.level.block.state.properties.StairsShape;
 import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Function;
+import java.util.function.Supplier;
+import java.util.function.UnaryOperator;
 
 public class ModBlocks {
     public static final DeferredRegister.Blocks BLOCKS =
             DeferredRegister.createBlocks(BlocksINeeded.MODID);
 
 
-    public static final DeferredBlock<Block> OAK_PILLAR = registerBlock("oak_pillar",
-            properties -> new RotatedPillarBlock(properties
+    public static final DeferredBlock<Block> OAK_PILLAR = register("oak_pillar",
+            block_properties -> new RotatedPillarBlock(block_properties
                     .mapColor(MapColor.WOOD)
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F, 3.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()
-            ));
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS), item_properties -> item_properties
+                    .cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS)
+                    //.component(SulfurCubeArchetypes.BOUNCY, )
+                    .useBlockDescriptionPrefix()
+    );
 
 
-    public static final DeferredBlock<Block> SPRUCE_PILLAR = registerBlock("spruce_pillar",
-            properties -> new RotatedPillarBlock(properties
+    public static final DeferredBlock<Block> SPRUCE_PILLAR = register("spruce_pillar",
+            block_properties -> new RotatedPillarBlock(block_properties
                     .mapColor(MapColor.PODZOL)
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F, 3.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()
-            ));
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.SPRUCE_PLANKS), item_properties -> item_properties
+                    .cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS)
+                    .useBlockDescriptionPrefix()
+    );
 
 
-    public static final DeferredBlock<Block> BIRCH_PILLAR = registerBlock("birch_pillar",
-            properties -> new RotatedPillarBlock(properties
+    public static final DeferredBlock<Block> BIRCH_PILLAR = register("birch_pillar",
+            block_properties -> new RotatedPillarBlock(block_properties
                     .mapColor(MapColor.SAND)
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F, 3.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()
-            ));
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_PLANKS), item_properties -> item_properties
+                    .cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS)
+                    .useBlockDescriptionPrefix()
+    );
 
 
-    public static final DeferredBlock<Block> DARK_OAK_PILLAR = registerBlock("dark_oak_pillar",
-            properties -> new RotatedPillarBlock(properties
+    public static final DeferredBlock<Block> DARK_OAK_PILLAR = register("dark_oak_pillar",
+            block_properties -> new RotatedPillarBlock(block_properties
                     .mapColor(MapColor.COLOR_BROWN)
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F, 3.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()
-            ));
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.DARK_OAK_PLANKS), item_properties -> item_properties
+                    .cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS)
+                    .useBlockDescriptionPrefix()
+    );
 
 
-    public static final DeferredBlock<Block> ACACIA_PILLAR = registerBlock("acacia_pillar",
-            properties -> new RotatedPillarBlock(properties
+    public static final DeferredBlock<Block> ACACIA_PILLAR = register("acacia_pillar",
+            block_properties -> new RotatedPillarBlock(block_properties
                     .mapColor(MapColor.COLOR_ORANGE)
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F, 3.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()
-            ));
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_PLANKS), item_properties -> item_properties
+                    .cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS)
+                    .useBlockDescriptionPrefix()
+    );
 
 
-    public static final DeferredBlock<Block> JUNGLE_PILLAR = registerBlock("jungle_pillar",
-            properties -> new RotatedPillarBlock(properties
+    public static final DeferredBlock<Block> JUNGLE_PILLAR = register("jungle_pillar",
+            block_properties -> new RotatedPillarBlock(block_properties
                     .mapColor(MapColor.DIRT)
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F, 3.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()
-            ));
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.JUNGLE_PLANKS), item_properties -> item_properties
+                    .cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS)
+                    .useBlockDescriptionPrefix()
+    );
 
 
-    public static final DeferredBlock<Block> MANGROVE_PILLAR = registerBlock("mangrove_pillar",
-            properties -> new RotatedPillarBlock(properties
+    public static final DeferredBlock<Block> MANGROVE_PILLAR = register("mangrove_pillar",
+            block_properties -> new RotatedPillarBlock(block_properties
                     .mapColor(MapColor.COLOR_RED)
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F, 3.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()
-            ));
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.MANGROVE_PLANKS), item_properties -> item_properties
+                    .cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS)
+                    .useBlockDescriptionPrefix()
+    );
 
 
-    public static final DeferredBlock<Block> BAMBOO_PILLAR = registerBlock("bamboo_pillar",
-            properties -> new RotatedPillarBlock(properties
+    public static final DeferredBlock<Block> BAMBOO_PILLAR = register("bamboo_pillar",
+            block_properties -> new RotatedPillarBlock(block_properties
                     .mapColor(MapColor.COLOR_YELLOW)
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F, 3.0F)
                     .sound(SoundType.BAMBOO_WOOD)
                     .ignitedByLava()
-            ));
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.BAMBOO_PLANKS), item_properties -> item_properties
+                    .cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS)
+                    .useBlockDescriptionPrefix()
+    );
 
 
-    public static final DeferredBlock<Block> CHERRY_PILLAR = registerBlock("cherry_pillar",
-            properties -> new RotatedPillarBlock(properties
+    public static final DeferredBlock<Block> CHERRY_PILLAR = register("cherry_pillar",
+            block_properties -> new RotatedPillarBlock(block_properties
                     .mapColor(MapColor.TERRACOTTA_WHITE)
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F, 3.0F)
                     .sound(SoundType.CHERRY_WOOD)
                     .ignitedByLava()
-            ));
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.CHERRY_PLANKS), item_properties -> item_properties
+                    .cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS)
+                    .useBlockDescriptionPrefix()
+    );
 
 
-    public static final DeferredBlock<Block> PALE_OAK_PILLAR = registerBlock("pale_oak_pillar",
-            properties -> new RotatedPillarBlock(properties
+    public static final DeferredBlock<Block> PALE_OAK_PILLAR = register("pale_oak_pillar",
+            block_properties -> new RotatedPillarBlock(block_properties
                     .mapColor(MapColor.QUARTZ)
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F, 3.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()
-            ));
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.PALE_OAK_PLANKS), item_properties -> item_properties
+                    .cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS)
+                    .useBlockDescriptionPrefix()
+    );
 
 
-    public static final DeferredBlock<Block> POPLAR_PILLAR = registerBlock("poplar_pillar",
-            properties -> new RotatedPillarBlock(properties
+    public static final DeferredBlock<Block> POPLAR_PILLAR = register("poplar_pillar",
+            block_properties -> new RotatedPillarBlock(block_properties
                     .mapColor(MapColor.COLOR_LIGHT_GRAY)
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F, 3.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()
-            ));
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.POPLAR_PLANKS), item_properties -> item_properties
+                    .cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS)
+                    .useBlockDescriptionPrefix()
+    );
 
 
-    public static final DeferredBlock<Block> CRIMSON_PILLAR = registerBlock("crimson_pillar",
-            properties -> new RotatedPillarBlock(properties
+    public static final DeferredBlock<Block> CRIMSON_PILLAR = register("crimson_pillar",
+            block_properties -> new RotatedPillarBlock(block_properties
                     .mapColor(MapColor.CRIMSON_STEM)
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F, 3.0F)
                     .sound(SoundType.NETHER_WOOD)
-            ));
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.CRIMSON_PLANKS), item_properties -> item_properties
+                    .useBlockDescriptionPrefix()
+    );
 
 
-    public static final DeferredBlock<Block> WARPED_PILLAR = registerBlock("warped_pillar",
-            properties -> new RotatedPillarBlock(properties
+    public static final DeferredBlock<Block> WARPED_PILLAR = register("warped_pillar",
+            block_properties -> new RotatedPillarBlock(block_properties
                     .mapColor(MapColor.WARPED_STEM)
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F, 3.0F)
                     .sound(SoundType.NETHER_WOOD)
-            ));
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.WARPED_PLANKS), item_properties -> item_properties
+                    .useBlockDescriptionPrefix()
+    );
 
 
     public static final DeferredBlock<Block> CRACKED_RESIN_BRICKS = registerBlock("cracked_resin_bricks",
@@ -2186,6 +2235,10 @@ public class ModBlocks {
 
 
 
+    public static ResourceKey<Block> getRK(Block block) {
+        return BuiltInRegistries.BLOCK.getResourceKey(block).get();
+    }
+
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Function<BlockBehaviour.Properties, T> function) {
         DeferredBlock<T> toReturn = BLOCKS.registerBlock(name, function);
         registerBlockItem(name, toReturn);
@@ -2198,5 +2251,11 @@ public class ModBlocks {
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);
+    }
+
+    private static <T extends Block> DeferredBlock<T> register(String name, Function<BlockBehaviour.Properties, T> block, Supplier<BlockBehaviour.Properties> properties, UnaryOperator<Item.Properties> itemProperties) {
+        var registryObject = BLOCKS.registerBlock(name, block, properties);
+        ModItems.ITEMS.registerSimpleBlockItem(registryObject, itemProperties);
+        return registryObject;
     }
 }

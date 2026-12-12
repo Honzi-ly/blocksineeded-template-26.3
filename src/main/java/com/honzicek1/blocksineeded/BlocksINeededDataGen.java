@@ -1,6 +1,7 @@
 package com.honzicek1.blocksineeded;
 
 import com.honzicek1.blocksineeded.datagen.ModBlockLootTableProvider;
+import com.honzicek1.blocksineeded.datagen.ModDataMapProvider;
 import com.honzicek1.blocksineeded.datagen.ModModelProvider;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
@@ -14,6 +15,7 @@ import net.neoforged.neoforge.data.event.GatherDataRegistryEntriesEvent;
 
 import java.util.Collections;
 import java.util.List;
+import java.util.concurrent.CompletableFuture;
 
 @EventBusSubscriber(modid = BlocksINeeded.MODID)
 public class BlocksINeededDataGen {
@@ -41,5 +43,6 @@ public class BlocksINeededDataGen {
         PackOutput packOutput = generator.getPackOutput();
 
     generator.addProvider(true, new ModModelProvider(packOutput));
+        event.createProvider(ModDataMapProvider::new);
     }
 }

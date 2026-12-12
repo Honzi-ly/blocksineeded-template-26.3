@@ -1,5 +1,6 @@
 package com.honzicek1.blocksineeded.datagen;
 
+import com.honzicek1.blocksineeded.block.MissingBlocks;
 import com.honzicek1.blocksineeded.block.ModBlocks;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
