@@ -19,6 +19,30 @@ public class MissingBlocks {
 
 
 
+    public static final DeferredBlock<StairBlock> NETHERRACK_STAIRS = registerBlock("netherrack_stairs",
+            properties -> new StairBlock(Blocks.NETHERRACK.defaultBlockState(), properties
+                    .mapColor(MapColor.NETHER)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.4F)
+                    .sound(SoundType.NETHERRACK)
+            ));
+    public static final DeferredBlock<Block> NETHERRACK_SLAB = registerBlock("netherrack_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.NETHER)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.4F)
+                    .sound(SoundType.NETHERRACK)
+            ));
+    public static final DeferredBlock<Block> NETHERRACK_WALL = registerBlock("netherrack_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.NETHER)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.4F)
+                    .sound(SoundType.NETHERRACK)
+            ));
 
 
 

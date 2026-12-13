@@ -258,6 +258,18 @@
     "blocksineeded:tuff_tile_slab",
     "blocksineeded:tuff_tile_stairs",
     "blocksineeded:tuff_tile_wall",
-    "blocksineeded:tuff_tiles"
+    "blocksineeded:tuff_tiles",
+
+
+
+
+
+    "blocksineeded:netherrack_slab",
+    "blocksineeded:netherrack_stairs",
+    "blocksineeded:netherrack_wall"
+
+
+
+
   ]
 }

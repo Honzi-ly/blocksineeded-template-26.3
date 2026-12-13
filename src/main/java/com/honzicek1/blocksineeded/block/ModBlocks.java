@@ -39,7 +39,6 @@ public class ModBlocks {
                     .ignitedByLava()
             ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS), item_properties -> item_properties
                     .cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS)
-                    //.component(SulfurCubeArchetypes.BOUNCY, )
                     .useBlockDescriptionPrefix()
     );
 

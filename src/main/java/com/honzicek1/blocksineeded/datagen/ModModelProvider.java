@@ -1,6 +1,7 @@
 package com.honzicek1.blocksineeded.datagen;
 
 import com.honzicek1.blocksineeded.BlocksINeeded;
+import com.honzicek1.blocksineeded.block.MissingBlocks;
 import com.honzicek1.blocksineeded.block.ModBlocks;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
@@ -9,6 +10,7 @@ import net.minecraft.client.data.models.MultiVariant;
 import net.minecraft.client.data.models.model.TexturedModel;
 import net.minecraft.data.PackOutput;
 import net.minecraft.world.entity.Mob;
+import net.minecraft.world.level.block.Blocks;
 import net.neoforged.fml.common.Mod;
 
 public class ModModelProvider extends ModelProvider {
@@ -424,6 +426,17 @@ public class ModModelProvider extends ModelProvider {
                 .stairs(ModBlocks.CRACKED_QUARTZ_TILE_STAIRS.get())
                 .slab(ModBlocks.CRACKED_QUARTZ_TILE_SLAB.get())
                 .wall(ModBlocks.CRACKED_QUARTZ_TILE_WALL.get());
+
+
+
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.NETHERRACK)
+                .stairs(MissingBlocks.NETHERRACK_STAIRS.get())
+                .slab(MissingBlocks.NETHERRACK_SLAB.get())
+                .wall(MissingBlocks.NETHERRACK_WALL.get());
+
+
 
     }
 }

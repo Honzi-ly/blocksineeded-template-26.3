@@ -1,5 +1,6 @@
 package com.honzicek1.blocksineeded;
 
+import com.honzicek1.blocksineeded.block.MissingBlocks;
 import com.honzicek1.blocksineeded.block.ModBlocks;
 import com.honzicek1.blocksineeded.creativemodetab.ModCreativeModeTabs;
 import com.honzicek1.blocksineeded.item.ModItems;
@@ -51,6 +52,7 @@ public class BlocksINeeded {
         ModCreativeModeTabs.register(modEventBus);
 
         ModBlocks.register(modEventBus);
+        MissingBlocks.register(modEventBus);
         ModItems.register(modEventBus);
 
 
@@ -75,6 +77,9 @@ public class BlocksINeeded {
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if(event.getTabKey() == ModCreativeModeTabs.BLOCKSINEEDED_TAB)
             event.accept(ModBlocks.CRACKED_TUFF_BRICKS);
+
+        if(event.getTabKey() == ModCreativeModeTabs.MISSINGBLOCKSINEEDED_TAB)
+            event.accept(MissingBlocks.NETHERRACK_STAIRS);
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call

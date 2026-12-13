@@ -1,6 +1,7 @@
 package com.honzicek1.blocksineeded.creativemodetab;
 
 import com.honzicek1.blocksineeded.BlocksINeeded;
+import com.honzicek1.blocksineeded.block.MissingBlocks;
 import com.honzicek1.blocksineeded.block.ModBlocks;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -425,6 +426,23 @@ public class ModCreativeModeTabs {
 
                     }))
                     .build());
+
+    public static final Supplier<CreativeModeTab> MISSINGBLOCKSINEEDED_TAB = CREATIVE_MODE_TABS.register("missingblocksineeded_tab",
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(MissingBlocks.NETHERRACK_STAIRS.get()))
+                    .title(Component.translatable("creativemodetab.blocksineeded.blocksineeded"))
+                    .displayItems(((itemDisplayParameters, output) -> {
+
+
+                        output.accept(MissingBlocks.NETHERRACK_STAIRS);
+                        output.accept(MissingBlocks.NETHERRACK_SLAB);
+                        output.accept(MissingBlocks.NETHERRACK_WALL);
+
+
+                    }))
+                    .build());
+
+
+
 
     public static void register(IEventBus eventBus) {
         CREATIVE_MODE_TABS.register(eventBus);

@@ -277,6 +277,16 @@
 
 
 
+  "block.blocksineeded.netherrack_slab": "Netherrack Slab",
+  "block.blocksineeded.netherrack_stairs": "Netherrack Stairs",
+  "block.blocksineeded.netherrack_wall": "Netherrack Wall",
 
-  "creativemodetab.blocksineeded.blocksineeded": "BlocksINeeded"
+
+
+
+
+
+
+  "creativemodetab.blocksineeded.blocksineeded": "BlocksINeeded",
+  "creativemodetab.blocksineeded.missingblocksineeded": "MissingBlocksINeeded"
 }
