@@ -63,7 +63,37 @@
 
 
 
-    "blocksineeded:netherrack_wall"
+    "blocksineeded:stone_wall",
+
+
+    "blocksineeded:smooth_stone_wall",
+
+
+    "blocksineeded:cracked_stone_brick_wall",
+
+
+    "blocksineeded:polished_granite_wall",
+
+
+    "blocksineeded:polished_diorite_wall",
+
+
+    "blocksineeded:polished_andesite_wall",
+
+
+    "blocksineeded:deepslate_wall",
+
+
+    "blocksineeded:cracked_deepslate_brick_wall",
+
+
+    "blocksineeded:cracked_deepslate_tile_wall",
+
+
+    "blocksineeded:netherrack_wall",
+
+
+    "blocksineeded:packed_mud_wall"
 
 
   ]

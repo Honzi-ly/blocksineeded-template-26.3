@@ -433,6 +433,47 @@ public class ModCreativeModeTabs {
                     .displayItems(((itemDisplayParameters, output) -> {
 
 
+                        output.accept(MissingBlocks.STONE_WALL);
+
+
+                        output.accept(MissingBlocks.SMOOTH_STONE_STAIRS);
+                        output.accept(MissingBlocks.SMOOTH_STONE_WALL);
+
+
+                        output.accept(MissingBlocks.CRACKED_STONE_BRICK_STAIRS);
+                        output.accept(MissingBlocks.CRACKED_STONE_BRICK_SLAB);
+                        output.accept(MissingBlocks.CRACKED_STONE_BRICK_WALL);
+
+
+                        output.accept(MissingBlocks.POLISHED_GRANITE_WALL);
+
+
+                        output.accept(MissingBlocks.POLISHED_DIORITE_WALL);
+
+
+                        output.accept(MissingBlocks.POLISHED_ANDESITE_WALL);
+
+
+                        output.accept(MissingBlocks.DEEPSLATE_STAIRS);
+                        output.accept(MissingBlocks.DEEPSLATE_SLAB);
+                        output.accept(MissingBlocks.DEEPSLATE_WALL);
+
+
+                        output.accept(MissingBlocks.CRACKED_DEEPSLATE_BRICK_STAIRS);
+                        output.accept(MissingBlocks.CRACKED_DEEPSLATE_BRICK_SLAB);
+                        output.accept(MissingBlocks.CRACKED_DEEPSLATE_BRICK_WALL);
+
+
+                        output.accept(MissingBlocks.CRACKED_DEEPSLATE_TILE_STAIRS);
+                        output.accept(MissingBlocks.CRACKED_DEEPSLATE_TILE_SLAB);
+                        output.accept(MissingBlocks.CRACKED_DEEPSLATE_TILE_WALL);
+
+
+                        output.accept(MissingBlocks.PACKED_MUD_STAIRS);
+                        output.accept(MissingBlocks.PACKED_MUD_SLAB);
+                        output.accept(MissingBlocks.PACKED_MUD_WALL);
+
+
                         output.accept(MissingBlocks.NETHERRACK_STAIRS);
                         output.accept(MissingBlocks.NETHERRACK_SLAB);
                         output.accept(MissingBlocks.NETHERRACK_WALL);

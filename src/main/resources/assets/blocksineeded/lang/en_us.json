@@ -276,6 +276,46 @@
 
 
 
+  "block.blocksineeded.stone_wall": "Stone Wall",
+
+
+  "block.blocksineeded.smooth_stone_stairs": "Smooth Stone Stairs",
+  "block.blocksineeded.smooth_stone_wall": "Smooth Stone Wall",
+
+
+  "block.blocksineeded.cracked_stone_brick_slab": "Cracked Stone Brick Slab",
+  "block.blocksineeded.cracked_stone_brick_stairs": "Cracked Stone Brick Stairs",
+  "block.blocksineeded.cracked_stone_brick_wall": "Cracked Stone Brick Wall",
+
+
+  "block.blocksineeded.polished_granite_wall": "Polished Granite Wall",
+
+
+  "block.blocksineeded.polished_diorite_wall": "Polished Diorite Wall",
+
+
+  "block.blocksineeded.polished_andesite_wall": "Polished Andesite Wall",
+
+
+  "block.blocksineeded.deepslate_slab": "Deepslate Slab",
+  "block.blocksineeded.deepslate_stairs": "Deepslate Stairs",
+  "block.blocksineeded.deepslate_wall": "Deepslate Wall",
+
+
+  "block.blocksineeded.cracked_deepslate_brick_slab": "Cracked Deepslate Brick Slab",
+  "block.blocksineeded.cracked_deepslate_brick_stairs": "Cracked Deepslate Brick Stairs",
+  "block.blocksineeded.cracked_deepslate_brick_wall": "Cracked Deepslate Brick Wall",
+
+
+  "block.blocksineeded.cracked_deepslate_tile_slab": "Cracked Deepslate Tile Slab",
+  "block.blocksineeded.cracked_deepslate_tile_stairs": "Cracked Deepslate Tile Stairs",
+  "block.blocksineeded.cracked_deepslate_tile_wall": "Cracked Deepslate Tile Wall",
+
+
+  "block.blocksineeded.packed_mud_slab": "Packed Mud Slab",
+  "block.blocksineeded.packed_mud_stairs": "Packed Mud Stairs",
+  "block.blocksineeded.packed_mud_wall": "Packed Mud Wall",
+
 
   "block.blocksineeded.netherrack_slab": "Netherrack Slab",
   "block.blocksineeded.netherrack_stairs": "Netherrack Stairs",

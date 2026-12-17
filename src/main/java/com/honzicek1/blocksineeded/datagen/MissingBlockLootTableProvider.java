@@ -19,6 +19,47 @@ public class MissingBlockLootTableProvider extends BlockLootSubProvider {
     protected void generate() {
 
 
+        dropSelf(MissingBlocks.STONE_WALL.get());
+
+
+        dropSelf(MissingBlocks.SMOOTH_STONE_STAIRS.get());
+        dropSelf(MissingBlocks.SMOOTH_STONE_WALL.get());
+
+
+        dropSelf(MissingBlocks.CRACKED_STONE_BRICK_STAIRS.get());
+        add(MissingBlocks.CRACKED_STONE_BRICK_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.CRACKED_STONE_BRICK_WALL.get());
+
+
+        dropSelf(MissingBlocks.POLISHED_GRANITE_WALL.get());
+
+
+        dropSelf(MissingBlocks.POLISHED_DIORITE_WALL.get());
+
+
+        dropSelf(MissingBlocks.POLISHED_ANDESITE_WALL.get());
+
+
+        dropSelf(MissingBlocks.DEEPSLATE_STAIRS.get());
+        add(MissingBlocks.DEEPSLATE_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.DEEPSLATE_WALL.get());
+
+
+        dropSelf(MissingBlocks.CRACKED_DEEPSLATE_BRICK_STAIRS.get());
+        add(MissingBlocks.CRACKED_DEEPSLATE_BRICK_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.CRACKED_DEEPSLATE_BRICK_WALL.get());
+
+
+        dropSelf(MissingBlocks.CRACKED_DEEPSLATE_TILE_STAIRS.get());
+        add(MissingBlocks.CRACKED_DEEPSLATE_TILE_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.CRACKED_DEEPSLATE_TILE_WALL.get());
+
+
+        dropSelf(MissingBlocks.PACKED_MUD_STAIRS.get());
+        add(MissingBlocks.PACKED_MUD_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.PACKED_MUD_WALL.get());
+
+
         dropSelf(MissingBlocks.NETHERRACK_STAIRS.get());
         add(MissingBlocks.NETHERRACK_SLAB.get(), this::createSlabItemTable);
         dropSelf(MissingBlocks.NETHERRACK_WALL.get());

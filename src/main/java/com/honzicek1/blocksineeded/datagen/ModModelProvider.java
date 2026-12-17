@@ -428,7 +428,58 @@ public class ModModelProvider extends ModelProvider {
                 .wall(ModBlocks.CRACKED_QUARTZ_TILE_WALL.get());
 
 
+//-------------------------------------------------------------------------------------------------------//
+//-------------------------------------------------------------------------------------------------------//
 
+        blockModels.familyWithExistingFullBlock(Blocks.STONE)
+                .wall(MissingBlocks.STONE_WALL.get());
+
+        
+        blockModels.familyWithExistingFullBlock(Blocks.SMOOTH_STONE)
+                .stairs(MissingBlocks.SMOOTH_STONE_STAIRS.get())
+                .wall(MissingBlocks.SMOOTH_STONE_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.CRACKED_STONE_BRICKS)
+                .stairs(MissingBlocks.CRACKED_STONE_BRICK_STAIRS.get())
+                .slab(MissingBlocks.CRACKED_STONE_BRICK_SLAB.get())
+                .wall(MissingBlocks.CRACKED_STONE_BRICK_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.POLISHED_GRANITE)
+                .wall(MissingBlocks.POLISHED_GRANITE_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.POLISHED_DIORITE)
+                .wall(MissingBlocks.POLISHED_DIORITE_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.POLISHED_ANDESITE)
+                .wall(MissingBlocks.POLISHED_ANDESITE_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.DEEPSLATE)
+                .stairs(MissingBlocks.DEEPSLATE_STAIRS.get())
+                .slab(MissingBlocks.DEEPSLATE_SLAB.get())
+                .wall(MissingBlocks.DEEPSLATE_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.CRACKED_DEEPSLATE_BRICKS)
+                .stairs(MissingBlocks.CRACKED_DEEPSLATE_BRICK_STAIRS.get())
+                .slab(MissingBlocks.CRACKED_DEEPSLATE_BRICK_SLAB.get())
+                .wall(MissingBlocks.CRACKED_DEEPSLATE_BRICK_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.CRACKED_DEEPSLATE_TILES)
+                .stairs(MissingBlocks.CRACKED_DEEPSLATE_TILE_STAIRS.get())
+                .slab(MissingBlocks.CRACKED_DEEPSLATE_TILE_SLAB.get())
+                .wall(MissingBlocks.CRACKED_DEEPSLATE_TILE_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.PACKED_MUD)
+                .stairs(MissingBlocks.PACKED_MUD_STAIRS.get())
+                .slab(MissingBlocks.PACKED_MUD_SLAB.get())
+                .wall(MissingBlocks.PACKED_MUD_WALL.get());
 
 
         blockModels.familyWithExistingFullBlock(Blocks.NETHERRACK)
