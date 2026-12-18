@@ -459,8 +459,8 @@ public class ModModelProvider extends ModelProvider {
 
 
         blockModels.familyWithExistingFullBlock(Blocks.DEEPSLATE)
-                .stairs(MissingBlocks.DEEPSLATE_STAIRS.get())
-                .slab(MissingBlocks.DEEPSLATE_SLAB.get())
+                //.stairs(MissingBlocks.DEEPSLATE_STAIRS.get())
+                //.slab(MissingBlocks.DEEPSLATE_SLAB.get())
                 .wall(MissingBlocks.DEEPSLATE_WALL.get());
 
 
@@ -480,6 +480,22 @@ public class ModModelProvider extends ModelProvider {
                 .stairs(MissingBlocks.PACKED_MUD_STAIRS.get())
                 .slab(MissingBlocks.PACKED_MUD_SLAB.get())
                 .wall(MissingBlocks.PACKED_MUD_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.SMOOTH_SANDSTONE)
+                .wall(MissingBlocks.SMOOTH_SANDSTONE_WALL.get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.CUT_SANDSTONE)
+                //.stairs(MissingBlocks.CUT_SANDSTONE_STAIRS.get())
+                .wall(MissingBlocks.CUT_SANDSTONE_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.SMOOTH_RED_SANDSTONE)
+                .wall(MissingBlocks.SMOOTH_RED_SANDSTONE_WALL.get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.CUT_RED_SANDSTONE)
+                //.stairs(MissingBlocks.CUT_RED_SANDSTONE_STAIRS.get())
+                .wall(MissingBlocks.CUT_RED_SANDSTONE_WALL.get());
 
 
         blockModels.familyWithExistingFullBlock(Blocks.NETHERRACK)

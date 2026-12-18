@@ -300,13 +300,25 @@
     "blocksineeded:cracked_deepslate_tile_wall",
 
 
-    "blocksineeded:netherrack_slab",
-    "blocksineeded:netherrack_stairs",
-    "blocksineeded:netherrack_wall",
-
-
     "blocksineeded:packed_mud_slab",
     "blocksineeded:packed_mud_stairs",
-    "blocksineeded:packed_mud_wall"
+    "blocksineeded:packed_mud_wall",
+
+
+    "blocksineeded:smooth_sandstone_wall",
+
+    "blocksineeded:cut_sandstone_stairs",
+    "blocksineeded:cut_sandstone_wall",
+
+
+    "blocksineeded:smooth_red_sandstone_wall",
+
+    "blocksineeded:cut_red_sandstone_stairs",
+    "blocksineeded:cut_red_sandstone_wall",
+
+
+    "blocksineeded:netherrack_slab",
+    "blocksineeded:netherrack_stairs",
+    "blocksineeded:netherrack_wall"
   ]
 }

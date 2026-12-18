@@ -317,6 +317,18 @@
   "block.blocksineeded.packed_mud_wall": "Packed Mud Wall",
 
 
+  "block.blocksineeded.smooth_sandstone_wall": "Smooth Sandstone Wall",
+
+  "block.blocksineeded.cut_sandstone_stairs": "Cut Sandstone Stairs",
+  "block.blocksineeded.cut_sandstone_wall": "Cut Sandstone Wall",
+
+
+  "block.blocksineeded.smooth_red_sandstone_wall": "Smooth Red Sandstone Wall",
+
+  "block.blocksineeded.cut_red_sandstone_stairs": "Cut Red Sandstone Stairs",
+  "block.blocksineeded.cut_red_sandstone_wall": "Cut Red Sandstone Wall",
+
+
   "block.blocksineeded.netherrack_slab": "Netherrack Slab",
   "block.blocksineeded.netherrack_stairs": "Netherrack Stairs",
   "block.blocksineeded.netherrack_wall": "Netherrack Wall",

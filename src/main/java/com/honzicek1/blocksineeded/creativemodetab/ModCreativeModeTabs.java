@@ -429,7 +429,7 @@ public class ModCreativeModeTabs {
 
     public static final Supplier<CreativeModeTab> MISSINGBLOCKSINEEDED_TAB = CREATIVE_MODE_TABS.register("missingblocksineeded_tab",
             () -> CreativeModeTab.builder().icon(() -> new ItemStack(MissingBlocks.NETHERRACK_STAIRS.get()))
-                    .title(Component.translatable("creativemodetab.blocksineeded.blocksineeded"))
+                    .title(Component.translatable("creativemodetab.blocksineeded.missingblocksineeded"))
                     .displayItems(((itemDisplayParameters, output) -> {
 
 
@@ -472,6 +472,18 @@ public class ModCreativeModeTabs {
                         output.accept(MissingBlocks.PACKED_MUD_STAIRS);
                         output.accept(MissingBlocks.PACKED_MUD_SLAB);
                         output.accept(MissingBlocks.PACKED_MUD_WALL);
+
+
+                        output.accept(MissingBlocks.SMOOTH_SANDSTONE_WALL);
+
+                        output.accept(MissingBlocks.CUT_SANDSTONE_STAIRS);
+                        output.accept(MissingBlocks.CUT_SANDSTONE_WALL);
+
+
+                        output.accept(MissingBlocks.SMOOTH_RED_SANDSTONE_WALL);
+
+                        output.accept(MissingBlocks.CUT_RED_SANDSTONE_STAIRS);
+                        output.accept(MissingBlocks.CUT_RED_SANDSTONE_WALL);
 
 
                         output.accept(MissingBlocks.NETHERRACK_STAIRS);
