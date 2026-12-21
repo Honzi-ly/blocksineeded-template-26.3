@@ -195,6 +195,11 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
 
         dropSelf(ModBlocks.DEEPSLATE_PILLAR.get());
 
+        dropSelf(ModBlocks.SMOOTH_DEEPSLATE.get());
+        dropSelf(ModBlocks.SMOOTH_DEEPSLATE_STAIRS.get());
+        add(ModBlocks.SMOOTH_DEEPSLATE_SLAB.get(), this::createSlabItemTable);
+        dropSelf(ModBlocks.SMOOTH_DEEPSLATE_WALL.get());
+
 
         dropSelf(ModBlocks.CHISELED_GRANITE.get());
 

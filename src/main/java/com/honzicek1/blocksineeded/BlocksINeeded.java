@@ -63,7 +63,6 @@ public class BlocksINeeded {
         NeoForge.EVENT_BUS.register(this);
 
         // Register the item to a creative tab
-        modEventBus.addListener(this::addCreative);
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.LOCAL, Config.SPEC);
@@ -74,13 +73,7 @@ public class BlocksINeeded {
     }
 
     // Add the example block item to the building blocks tab
-    private void addCreative(BuildCreativeModeTabContentsEvent event) {
-        if(event.getTabKey() == ModCreativeModeTabs.BLOCKSINEEDED_TAB)
-            event.accept(ModBlocks.CRACKED_TUFF_BRICKS);
 
-        if(event.getTabKey() == ModCreativeModeTabs.MISSINGBLOCKSINEEDED_TAB)
-            event.accept(MissingBlocks.NETHERRACK_STAIRS);
-    }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
     @SubscribeEvent

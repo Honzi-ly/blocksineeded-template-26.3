@@ -899,6 +899,39 @@ public class ModBlocks {
                     .sound(SoundType.DEEPSLATE_BRICKS)
             ));
 
+    public static final DeferredBlock<Block> SMOOTH_DEEPSLATE = registerBlock("smooth_deepslate",
+            properties -> new Block(properties
+                    .mapColor(MapColor.DEEPSLATE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 6.0F)
+                    .sound(SoundType.DEEPSLATE)
+            ));
+    public static final DeferredBlock<StairBlock> SMOOTH_DEEPSLATE_STAIRS = registerBlock("smooth_deepslate_stairs",
+            properties -> new StairBlock(SMOOTH_DEEPSLATE.get().defaultBlockState(), properties
+                    .mapColor(MapColor.DEEPSLATE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 6.0F)
+                    .sound(SoundType.DEEPSLATE)
+            ));
+    public static final DeferredBlock<Block> SMOOTH_DEEPSLATE_SLAB = registerBlock("smooth_deepslate_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.DEEPSLATE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 6.0F)
+                    .sound(SoundType.DEEPSLATE)
+            ));
+    public static final DeferredBlock<Block> SMOOTH_DEEPSLATE_WALL = registerBlock("smooth_deepslate_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.DEEPSLATE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 6.0F)
+                    .sound(SoundType.DEEPSLATE)
+            ));
+
 
     public static final DeferredBlock<Block> GRANITE_BRICKS = registerBlock("granite_bricks",
             properties -> new Block(properties

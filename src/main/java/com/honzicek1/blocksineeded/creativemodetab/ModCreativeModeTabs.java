@@ -185,6 +185,11 @@ public class ModCreativeModeTabs {
 
                         output.accept(ModBlocks.DEEPSLATE_PILLAR);
 
+                        output.accept(ModBlocks.SMOOTH_DEEPSLATE);
+                        output.accept(ModBlocks.SMOOTH_DEEPSLATE_STAIRS);
+                        output.accept(ModBlocks.SMOOTH_DEEPSLATE_SLAB);
+                        output.accept(ModBlocks.SMOOTH_DEEPSLATE_WALL);
+
 
                         output.accept(ModBlocks.CHISELED_GRANITE);
 

@@ -7,11 +7,19 @@ import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
 import net.minecraft.client.data.models.MultiVariant;
+import net.minecraft.client.data.models.model.ModelTemplates;
+import net.minecraft.client.data.models.model.TextureMapping;
+import net.minecraft.client.data.models.model.TextureSlot;
 import net.minecraft.client.data.models.model.TexturedModel;
+import net.minecraft.core.Holder;
 import net.minecraft.data.PackOutput;
 import net.minecraft.world.entity.Mob;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.neoforged.fml.common.Mod;
+
+import java.util.Set;
+import java.util.stream.Stream;
 
 public class ModModelProvider extends ModelProvider {
     public ModModelProvider(PackOutput output) {
@@ -482,20 +490,38 @@ public class ModModelProvider extends ModelProvider {
                 .wall(MissingBlocks.PACKED_MUD_WALL.get());
 
 
-        blockModels.familyWithExistingFullBlock(Blocks.SMOOTH_SANDSTONE)
-                .wall(MissingBlocks.SMOOTH_SANDSTONE_WALL.get());
+        /*blockModels.familyWithExistingFullBlock(Blocks.SMOOTH_SANDSTONE)
+                .wall(MissingBlocks.SMOOTH_SANDSTONE_WALL.get());*/
 
         blockModels.familyWithExistingFullBlock(Blocks.CUT_SANDSTONE)
                 //.stairs(MissingBlocks.CUT_SANDSTONE_STAIRS.get())
                 .wall(MissingBlocks.CUT_SANDSTONE_WALL.get());
 
 
-        blockModels.familyWithExistingFullBlock(Blocks.SMOOTH_RED_SANDSTONE)
-                .wall(MissingBlocks.SMOOTH_RED_SANDSTONE_WALL.get());
+        /*blockModels.familyWithExistingFullBlock(Blocks.SMOOTH_RED_SANDSTONE)
+                .wall(MissingBlocks.SMOOTH_RED_SANDSTONE_WALL.get());*/
 
         blockModels.familyWithExistingFullBlock(Blocks.CUT_RED_SANDSTONE)
                 //.stairs(MissingBlocks.CUT_RED_SANDSTONE_STAIRS.get())
                 .wall(MissingBlocks.CUT_RED_SANDSTONE_WALL.get());
+
+
+        /*blockModels.familyWithExistingFullBlock(Blocks.SMOOTH_SANDSTONE, smoothSandstoneTextureMapping(Blocks.RED_SANDSTONE))
+                .wall(MissingBlocks.SMOOTH_SANDSTONE_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.CUT_SANDSTONE)
+                .wall(MissingBlocks.CUT_SANDSTONE_WALL.get());
+        customStairs(blockModels, MissingBlocks.CUT_SANDSTONE_STAIRS.get(), sandstoneTextureMapping(Blocks.CUT_SANDSTONE, Blocks.SANDSTONE));
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.SMOOTH_RED_SANDSTONE, smoothSandstoneTextureMapping(Blocks.RED_SANDSTONE))
+                .wall(MissingBlocks.SMOOTH_RED_SANDSTONE_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.CUT_RED_SANDSTONE)
+                .wall(MissingBlocks.CUT_RED_SANDSTONE_WALL.get());
+        customStairs(blockModels, MissingBlocks.CUT_RED_SANDSTONE_STAIRS.get(), sandstoneTextureMapping(Blocks.CUT_RED_SANDSTONE, Blocks.RED_SANDSTONE));*/
 
 
         blockModels.familyWithExistingFullBlock(Blocks.NETHERRACK)
@@ -505,5 +531,54 @@ public class ModModelProvider extends ModelProvider {
 
 
 
+
+
+
+    }
+
+    public static void customStairs(BlockModelGenerators blockModels, Block stairsBlock, TextureMapping mapping) {
+        var innerModel = ModelTemplates.STAIRS_INNER.create(stairsBlock, mapping, blockModels.modelOutput);
+        var straightModel = ModelTemplates.STAIRS_STRAIGHT.create(stairsBlock, mapping, blockModels.modelOutput);
+        var outerModel = ModelTemplates.STAIRS_OUTER.create(stairsBlock, mapping, blockModels.modelOutput);
+        blockModels.blockStateOutput.accept(BlockModelGenerators.createStairs(stairsBlock, BlockModelGenerators.plainVariant(innerModel), BlockModelGenerators.plainVariant(straightModel), BlockModelGenerators.plainVariant(outerModel)));
+        blockModels.registerSimpleItemModel(stairsBlock, straightModel);
+    }
+
+    private static TextureMapping sandstoneTextureMapping(Block side, Block top) {
+        return new TextureMapping()
+                .put(TextureSlot.SIDE, TextureMapping.getBlockTexture(side))
+                .put(TextureSlot.TOP, TextureMapping.getBlockTexture(top, "_top"))
+                .put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(top, "_top"));
+    }
+
+    private static TextureMapping smoothSandstoneTextureMapping(Block side) {
+        return new TextureMapping()
+                .put(TextureSlot.ALL, TextureMapping.getBlockTexture(side, "_top"));
+    }
+
+    @Override
+    protected Stream<? extends Holder<Block>> getKnownBlocks() {
+        Set<Block> skip = Set.of(
+
+                ModBlocks.SMOOTH_DEEPSLATE.get(),
+                ModBlocks.SMOOTH_DEEPSLATE_STAIRS.get(),
+                ModBlocks.SMOOTH_DEEPSLATE_SLAB.get(),
+                ModBlocks.SMOOTH_DEEPSLATE_WALL.get(),
+
+                MissingBlocks.DEEPSLATE_STAIRS.get(),
+                MissingBlocks.DEEPSLATE_SLAB.get(),
+
+
+                MissingBlocks.SMOOTH_SANDSTONE_WALL.get(),
+
+                MissingBlocks.CUT_SANDSTONE_STAIRS.get(),
+
+
+                MissingBlocks.SMOOTH_RED_SANDSTONE_WALL.get(),
+
+                MissingBlocks.CUT_RED_SANDSTONE_STAIRS.get()
+
+        );
+        return super.getKnownBlocks().filter(holder -> !skip.contains(holder.value()));
     }
 }
