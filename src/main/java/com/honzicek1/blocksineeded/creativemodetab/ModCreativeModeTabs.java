@@ -491,6 +491,10 @@ public class ModCreativeModeTabs {
                         output.accept(MissingBlocks.CUT_RED_SANDSTONE_WALL);
 
 
+                        output.accept(MissingBlocks.PRISMARINE_BRICK_WALL);
+                        output.accept(MissingBlocks.DARK_PRISMARINE_WALL);
+
+
                         output.accept(MissingBlocks.NETHERRACK_STAIRS);
                         output.accept(MissingBlocks.NETHERRACK_SLAB);
                         output.accept(MissingBlocks.NETHERRACK_WALL);

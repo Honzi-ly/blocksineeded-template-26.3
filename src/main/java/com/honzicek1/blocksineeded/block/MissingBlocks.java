@@ -237,6 +237,24 @@ public class MissingBlocks {
             ));
 
 
+    public static final DeferredBlock<Block> PRISMARINE_BRICK_WALL = registerBlock("prismarine_brick_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.DIAMOND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+
+
+    public static final DeferredBlock<Block> DARK_PRISMARINE_WALL = registerBlock("dark_prismarine_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.DIAMOND)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            ));
+
+
     public static final DeferredBlock<StairBlock> NETHERRACK_STAIRS = registerBlock("netherrack_stairs",
             properties -> new StairBlock(Blocks.NETHERRACK.defaultBlockState(), properties
                     .mapColor(MapColor.NETHER)

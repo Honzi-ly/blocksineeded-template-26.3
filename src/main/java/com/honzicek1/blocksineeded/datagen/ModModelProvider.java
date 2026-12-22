@@ -524,6 +524,14 @@ public class ModModelProvider extends ModelProvider {
         customStairs(blockModels, MissingBlocks.CUT_RED_SANDSTONE_STAIRS.get(), sandstoneTextureMapping(Blocks.CUT_RED_SANDSTONE, Blocks.RED_SANDSTONE));*/
 
 
+        blockModels.familyWithExistingFullBlock(Blocks.PRISMARINE_BRICKS)
+                .wall(MissingBlocks.PRISMARINE_BRICK_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.DARK_PRISMARINE)
+                .wall(MissingBlocks.DARK_PRISMARINE_WALL.get());
+
+
         blockModels.familyWithExistingFullBlock(Blocks.NETHERRACK)
                 .stairs(MissingBlocks.NETHERRACK_STAIRS.get())
                 .slab(MissingBlocks.NETHERRACK_SLAB.get())

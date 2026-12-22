@@ -72,6 +72,12 @@ public class MissingBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(MissingBlocks.CUT_RED_SANDSTONE_WALL.get());
 
 
+        dropSelf(MissingBlocks.PRISMARINE_BRICK_WALL.get());
+
+
+        dropSelf(MissingBlocks.DARK_PRISMARINE_WALL.get());
+
+
         dropSelf(MissingBlocks.NETHERRACK_STAIRS.get());
         add(MissingBlocks.NETHERRACK_SLAB.get(), this::createSlabItemTable);
         dropSelf(MissingBlocks.NETHERRACK_WALL.get());
