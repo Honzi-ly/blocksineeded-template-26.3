@@ -538,6 +538,72 @@ public class ModModelProvider extends ModelProvider {
                 .wall(MissingBlocks.NETHERRACK_WALL.get());
 
 
+        blockModels.familyWithExistingFullBlock(Blocks.CRACKED_NETHER_BRICKS)
+                .stairs(MissingBlocks.CRACKED_NETHER_BRICK_STAIRS.get())
+                .slab(MissingBlocks.CRACKED_NETHER_BRICK_SLAB.get())
+                .wall(MissingBlocks.CRACKED_NETHER_BRICK_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.RED_NETHER_BRICKS)
+                .fence(MissingBlocks.RED_NETHER_BRICK_FENCE.get());
+
+
+        /*blockModels.familyWithExistingFullBlock(Blocks.BASALT)
+                .wall(MissingBlocks.BASALT_WALL.get());*/
+
+        blockModels.familyWithExistingFullBlock(Blocks.SMOOTH_BASALT)
+                .stairs(MissingBlocks.SMOOTH_BASALT_STAIRS.get())
+                .slab(MissingBlocks.SMOOTH_BASALT_SLAB.get())
+                .wall(MissingBlocks.SMOOTH_BASALT_WALL.get());
+
+        /*blockModels.familyWithExistingFullBlock(Blocks.POLISHED_BASALT)
+                .wall(MissingBlocks.POLISHED_BASALT_WALL.get());*/
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.CRACKED_POLISHED_BLACKSTONE_BRICKS)
+                .stairs(MissingBlocks.CRACKED_POLISHED_BLACKSTONE_BRICK_STAIRS.get())
+                .slab(MissingBlocks.CRACKED_POLISHED_BLACKSTONE_BRICK_SLAB.get())
+                .wall(MissingBlocks.CRACKED_POLISHED_BLACKSTONE_BRICK_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.GILDED_BLACKSTONE)
+                .stairs(MissingBlocks.GILDED_BLACKSTONE_STAIRS.get())
+                .slab(MissingBlocks.GILDED_BLACKSTONE_SLAB.get())
+                .wall(MissingBlocks.GILDED_BLACKSTONE_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.END_STONE)
+                .stairs(MissingBlocks.END_STONE_STAIRS.get())
+                .slab(MissingBlocks.END_STONE_SLAB.get())
+                .wall(MissingBlocks.END_STONE_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.PURPUR_BLOCK)
+                .wall(MissingBlocks.PURPUR_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.QUARTZ_BRICKS)
+                .stairs(MissingBlocks.QUARTZ_BRICK_STAIRS.get())
+                .slab(MissingBlocks.QUARTZ_BRICK_SLAB.get())
+                .wall(MissingBlocks.QUARTZ_BRICK_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.DIRT)
+                .stairs(MissingBlocks.DIRT_STAIRS.get())
+                .slab(MissingBlocks.DIRT_SLAB.get())
+                .wall(MissingBlocks.DIRT_WALL.get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.COARSE_DIRT)
+                .stairs(MissingBlocks.COARSE_DIRT_STAIRS.get())
+                .slab(MissingBlocks.COARSE_DIRT_SLAB.get())
+                .wall(MissingBlocks.COARSE_DIRT_WALL.get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.ROOTED_DIRT)
+                .stairs(MissingBlocks.ROOTED_DIRT_STAIRS.get())
+                .slab(MissingBlocks.ROOTED_DIRT_SLAB.get())
+                .wall(MissingBlocks.ROOTED_DIRT_WALL.get());
+
+
 
 
 
@@ -584,7 +650,22 @@ public class ModModelProvider extends ModelProvider {
 
                 MissingBlocks.SMOOTH_RED_SANDSTONE_WALL.get(),
 
-                MissingBlocks.CUT_RED_SANDSTONE_STAIRS.get()
+                MissingBlocks.CUT_RED_SANDSTONE_STAIRS.get(),
+
+
+                MissingBlocks.BASALT_STAIRS.get(),
+                MissingBlocks.BASALT_SLAB.get(),
+                MissingBlocks.BASALT_WALL.get(),
+
+                MissingBlocks.POLISHED_BASALT_STAIRS.get(),
+                MissingBlocks.POLISHED_BASALT_SLAB.get(),
+                MissingBlocks.POLISHED_BASALT_WALL.get(),
+
+
+                MissingBlocks.QUARTZ_WALL.get(),
+
+
+                MissingBlocks.SMOOTH_QUARTZ_WALL.get()
 
         );
         return super.getKnownBlocks().filter(holder -> !skip.contains(holder.value()));

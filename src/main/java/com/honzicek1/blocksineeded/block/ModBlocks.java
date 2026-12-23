@@ -2285,7 +2285,7 @@ public class ModBlocks {
         BLOCKS.register(eventBus);
     }
 
-    private static <T extends Block> DeferredBlock<T> register(String name, Function<BlockBehaviour.Properties, T> block, Supplier<BlockBehaviour.Properties> properties, UnaryOperator<Item.Properties> itemProperties) {
+    protected static <T extends Block> DeferredBlock<T> register(String name, Function<BlockBehaviour.Properties, T> block, Supplier<BlockBehaviour.Properties> properties, UnaryOperator<Item.Properties> itemProperties) {
         var registryObject = BLOCKS.registerBlock(name, block, properties);
         ModItems.ITEMS.registerSimpleBlockItem(registryObject, itemProperties);
         return registryObject;

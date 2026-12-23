@@ -500,6 +500,69 @@ public class ModCreativeModeTabs {
                         output.accept(MissingBlocks.NETHERRACK_WALL);
 
 
+                        output.accept(MissingBlocks.CRACKED_NETHER_BRICK_STAIRS);
+                        output.accept(MissingBlocks.CRACKED_NETHER_BRICK_SLAB);
+                        output.accept(MissingBlocks.CRACKED_NETHER_BRICK_WALL);
+
+
+                        output.accept(MissingBlocks.RED_NETHER_BRICK_FENCE);
+
+
+                        output.accept(MissingBlocks.BASALT_STAIRS);
+                        output.accept(MissingBlocks.BASALT_SLAB);
+                        output.accept(MissingBlocks.BASALT_WALL);
+
+                        output.accept(MissingBlocks.SMOOTH_BASALT_STAIRS);
+                        output.accept(MissingBlocks.SMOOTH_BASALT_SLAB);
+                        output.accept(MissingBlocks.SMOOTH_BASALT_WALL);
+
+                        output.accept(MissingBlocks.POLISHED_BASALT_STAIRS);
+                        output.accept(MissingBlocks.POLISHED_BASALT_SLAB);
+                        output.accept(MissingBlocks.POLISHED_BASALT_WALL);
+
+
+                        output.accept(MissingBlocks.CRACKED_POLISHED_BLACKSTONE_BRICK_STAIRS);
+                        output.accept(MissingBlocks.CRACKED_POLISHED_BLACKSTONE_BRICK_SLAB);
+                        output.accept(MissingBlocks.CRACKED_POLISHED_BLACKSTONE_BRICK_WALL);
+
+
+                        output.accept(MissingBlocks.GILDED_BLACKSTONE_STAIRS);
+                        output.accept(MissingBlocks.GILDED_BLACKSTONE_SLAB);
+                        output.accept(MissingBlocks.GILDED_BLACKSTONE_WALL);
+
+
+                        output.accept(MissingBlocks.END_STONE_STAIRS);
+                        output.accept(MissingBlocks.END_STONE_SLAB);
+                        output.accept(MissingBlocks.END_STONE_WALL);
+
+
+                        output.accept(MissingBlocks.PURPUR_WALL);
+
+
+                        output.accept(MissingBlocks.QUARTZ_WALL);
+
+
+                        output.accept(MissingBlocks.QUARTZ_BRICK_STAIRS);
+                        output.accept(MissingBlocks.QUARTZ_BRICK_SLAB);
+                        output.accept(MissingBlocks.QUARTZ_BRICK_WALL);
+
+
+                        output.accept(MissingBlocks.SMOOTH_QUARTZ_WALL);
+
+
+                        output.accept(MissingBlocks.DIRT_STAIRS);
+                        output.accept(MissingBlocks.DIRT_SLAB);
+                        output.accept(MissingBlocks.DIRT_WALL);
+
+                        output.accept(MissingBlocks.COARSE_DIRT_STAIRS);
+                        output.accept(MissingBlocks.COARSE_DIRT_SLAB);
+                        output.accept(MissingBlocks.COARSE_DIRT_WALL);
+
+                        output.accept(MissingBlocks.ROOTED_DIRT_STAIRS);
+                        output.accept(MissingBlocks.ROOTED_DIRT_SLAB);
+                        output.accept(MissingBlocks.ROOTED_DIRT_WALL);
+
+
                     }))
                     .build());
 

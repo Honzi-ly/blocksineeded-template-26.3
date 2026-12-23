@@ -1,0 +1,92 @@
+{
+  "values": [
+
+    "blocksineeded:andesite_brick_slab",
+    "blocksineeded:andesite_tile_slab",
+    "blocksineeded:cinnabar_tile_slab",
+    "blocksineeded:cracked_andesite_brick_slab",
+    "blocksineeded:cracked_andesite_tile_slab",
+    "blocksineeded:cracked_cinnabar_brick_slab",
+    "blocksineeded:cracked_cinnabar_tile_slab",
+    "blocksineeded:cracked_diorite_brick_slab",
+    "blocksineeded:cracked_diorite_tile_slab",
+    "blocksineeded:cracked_dripstone_brick_slab",
+    "blocksineeded:cracked_dripstone_tile_slab",
+    "blocksineeded:cracked_end_stone_brick_slab",
+    "blocksineeded:cracked_end_stone_tile_slab",
+    "blocksineeded:cracked_flint_brick_slab",
+    "blocksineeded:cracked_flint_tile_slab",
+    "blocksineeded:cracked_granite_brick_slab",
+    "blocksineeded:cracked_granite_tile_slab",
+    "blocksineeded:cracked_quartz_tile_slab",
+    "blocksineeded:cracked_mud_brick_slab",
+    "blocksineeded:cracked_mud_tile_slab",
+    "blocksineeded:cracked_polished_blackstone_tile_slab",
+    "blocksineeded:cracked_purpur_tile_slab",
+    "blocksineeded:cracked_quartz_brick_slab",
+    "blocksineeded:cracked_red_nether_brick_slab",
+    "blocksineeded:cracked_red_sandstone_brick_slab",
+    "blocksineeded:cracked_red_sandstone_tile_slab",
+    "blocksineeded:cracked_resin_brick_slab",
+    "blocksineeded:cracked_sandstone_brick_slab",
+    "blocksineeded:cracked_sandstone_tile_slab",
+    "blocksineeded:cracked_stone_tile_slab",
+    "blocksineeded:cracked_sulfur_brick_slab",
+    "blocksineeded:cracked_sulfur_tile_slab",
+    "blocksineeded:cracked_tuff_brick_slab",
+    "blocksineeded:cracked_tuff_tile_slab",
+    "blocksineeded:diorite_brick_slab",
+    "blocksineeded:diorite_tile_slab",
+    "blocksineeded:dripstone_brick_slab",
+    "blocksineeded:dripstone_tile_slab",
+    "blocksineeded:end_stone_tile_slab",
+    "blocksineeded:flint_brick_slab",
+    "blocksineeded:flint_slab",
+    "blocksineeded:flint_tile_slab",
+    "blocksineeded:granite_brick_slab",
+    "blocksineeded:granite_tile_slab",
+    "blocksineeded:mud_tile_slab",
+    "blocksineeded:polished_blackstone_tile_slab",
+    "blocksineeded:polished_dripstone_slab",
+    "blocksineeded:polished_end_stone_slab",
+    "blocksineeded:polished_flint_slab",
+    "blocksineeded:purpur_tile_slab",
+    "blocksineeded:quartz_tile_slab",
+    "blocksineeded:red_sandstone_brick_slab",
+    "blocksineeded:red_sandstone_tile_slab",
+    "blocksineeded:sandstone_brick_slab",
+    "blocksineeded:sandstone_tile_slab",
+    "blocksineeded:smooth_deepslate_slab",
+    "blocksineeded:stone_tile_slab",
+    "blocksineeded:sulfur_tile_slab",
+    "blocksineeded:tuff_tile_slab",
+
+
+    "blocksineeded:cracked_stone_brick_slab",
+
+
+    "blocksineeded:deepslate_slab",
+
+
+    "blocksineeded:cracked_deepslate_brick_slab",
+
+
+    "blocksineeded:cracked_deepslate_tile_slab",
+
+
+    "blocksineeded:packed_mud_slab",
+
+
+    "blocksineeded:netherrack_slab",
+
+
+    "blocksineeded:cracked_nether_brick_slab",
+
+
+    "blocksineeded:basalt_slab",
+
+    "blocksineeded:smooth_basalt_slab",
+
+    "blocksineeded:polished_basalt_slab"
+  ]
+}

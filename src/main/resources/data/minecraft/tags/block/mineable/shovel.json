@@ -1,4 +1,8 @@
 {
   "values": [
+    "#blocksineeded:blocksineeded_full_blocks_mineable/blocksineeded_full_blocks_shovel",
+    "#blocksineeded:blocksineeded_slabs_mineable/blocksineeded_slabs_shovel",
+    "#blocksineeded:blocksineeded_stairs_mineable/blocksineeded_stairs_shovel",
+    "#blocksineeded:blocksineeded_walls_mineable/blocksineeded_walls_shovel"
   ]
 }
