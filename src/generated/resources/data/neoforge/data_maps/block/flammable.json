@@ -1,0 +1,81 @@
+{
+  "values": {
+    "blocksineeded:acacia_pillar": {
+      "replace": true,
+      "value": {
+        "burn_odds": 5,
+        "ignite_odds": 5
+      }
+    },
+    "blocksineeded:bamboo_pillar": {
+      "replace": true,
+      "value": {
+        "burn_odds": 5,
+        "ignite_odds": 5
+      }
+    },
+    "blocksineeded:birch_pillar": {
+      "replace": true,
+      "value": {
+        "burn_odds": 5,
+        "ignite_odds": 5
+      }
+    },
+    "blocksineeded:cherry_pillar": {
+      "replace": true,
+      "value": {
+        "burn_odds": 5,
+        "ignite_odds": 5
+      }
+    },
+    "blocksineeded:dark_oak_pillar": {
+      "replace": true,
+      "value": {
+        "burn_odds": 5,
+        "ignite_odds": 5
+      }
+    },
+    "blocksineeded:jungle_pillar": {
+      "replace": true,
+      "value": {
+        "burn_odds": 5,
+        "ignite_odds": 5
+      }
+    },
+    "blocksineeded:mangrove_pillar": {
+      "replace": true,
+      "value": {
+        "burn_odds": 5,
+        "ignite_odds": 5
+      }
+    },
+    "blocksineeded:oak_pillar": {
+      "replace": true,
+      "value": {
+        "burn_odds": 5,
+        "ignite_odds": 5
+      }
+    },
+    "blocksineeded:pale_oak_pillar": {
+      "replace": true,
+      "value": {
+        "burn_odds": 5,
+        "ignite_odds": 5
+      }
+    },
+    "blocksineeded:poplar_pillar": {
+      "replace": true,
+      "value": {
+        "burn_odds": 5,
+        "ignite_odds": 5
+      }
+    },
+    "blocksineeded:spruce_pillar": {
+      "replace": true,
+      "value": {
+        "burn_odds": 5,
+        "ignite_odds": 5
+      }
+    }
+  }
+}

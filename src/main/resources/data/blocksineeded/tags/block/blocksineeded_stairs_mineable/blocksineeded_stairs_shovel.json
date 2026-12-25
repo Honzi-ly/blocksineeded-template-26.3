@@ -4,6 +4,18 @@
 
     "blocksineeded:coarse_dirt_stairs",
 
-    "blocksineeded:rooted_dirt_stairs"
+    "blocksineeded:rooted_dirt_stairs",
+
+
+    "blocksineeded:mud_stairs",
+
+
+    "blocksineeded:clay_stairs",
+
+
+    "blocksineeded:snow_stairs",
+
+
+    "#blocksineeded:soul_block_variants/soul_block_stairs"
   ]
 }

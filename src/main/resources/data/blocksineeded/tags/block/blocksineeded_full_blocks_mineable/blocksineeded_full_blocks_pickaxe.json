@@ -85,6 +85,9 @@
     "blocksineeded:sulfur_pillar",
     "blocksineeded:sulfur_tiles",
     "blocksineeded:tuff_pillar",
-    "blocksineeded:tuff_tiles"
+    "blocksineeded:tuff_tiles",
+
+
+    "#blocksineeded:blocksineeded_grates"
   ]
 }

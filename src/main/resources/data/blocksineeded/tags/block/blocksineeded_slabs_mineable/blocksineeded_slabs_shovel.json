@@ -4,6 +4,18 @@
 
     "blocksineeded:coarse_dirt_slab",
 
-    "blocksineeded:rooted_dirt_slab"
+    "blocksineeded:rooted_dirt_slab",
+
+
+    "blocksineeded:mud_slab",
+
+
+    "blocksineeded:clay_slab",
+
+
+    "blocksineeded:snow_slab",
+
+
+    "#blocksineeded:soul_block_variants/soul_block_slabs"
   ]
 }

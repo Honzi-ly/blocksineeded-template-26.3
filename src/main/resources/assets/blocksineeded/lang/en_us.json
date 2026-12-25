@@ -383,6 +383,11 @@
   "block.blocksineeded.purpur_wall": "Purpur Wall",
 
 
+  "block.blocksineeded.amethyst_slab": "Amethyst Slab",
+  "block.blocksineeded.amethyst_stairs": "Amethyst Stairs",
+  "block.blocksineeded.amethyst_wall": "Amethyst Wall",
+
+
   "block.blocksineeded.quartz_wall": "Quartz Wall",
 
   "block.blocksineeded.quartz_brick_slab": "Quartz Brick Slab",
@@ -390,6 +395,21 @@
   "block.blocksineeded.quartz_brick_wall": "Quartz Brick Wall",
 
   "block.blocksineeded.smooth_quartz_wall": "Smooth Quartz Wall",
+
+
+  "block.blocksineeded.iron_grate": "Iron Grate",
+
+
+  "block.blocksineeded.gold_bars": "Gold Bars",
+
+  "block.blocksineeded.gold_chain": "Gold Chain",
+
+  "block.blocksineeded.gold_grate": "Gold Grate",
+
+
+  "block.blocksineeded.terracotta_slab": "Terracotta Slab",
+  "block.blocksineeded.terracotta_stairs": "Terracotta Stairs",
+  "block.blocksineeded.terracotta_wall": "Terracotta Wall",
 
 
   "block.blocksineeded.dirt_slab": "Dirt Slab",
@@ -403,6 +423,94 @@
   "block.blocksineeded.rooted_dirt_slab": "Rooted Dirt Slab",
   "block.blocksineeded.rooted_dirt_stairs": "Rooted Dirt Stairs",
   "block.blocksineeded.rooted_dirt_wall": "Rooted Dirt Wall",
+
+
+  "block.blocksineeded.mud_slab": "Mud Slab",
+  "block.blocksineeded.mud_stairs": "Mud Stairs",
+  "block.blocksineeded.mud_wall": "Mud Wall",
+
+
+  "block.blocksineeded.clay_slab": "Clay Slab",
+  "block.blocksineeded.clay_stairs": "Clay Stairs",
+  "block.blocksineeded.clay_wall": "Clay Wall",
+
+
+  "block.blocksineeded.packed_ice_slab": "Packed Ice Slab",
+  "block.blocksineeded.packed_ice_stairs": "Packed Ice Stairs",
+  "block.blocksineeded.packed_ice_wall": "Packed Ice Wall",
+
+  "block.blocksineeded.blue_ice_slab": "Blue Ice Slab",
+  "block.blocksineeded.blue_ice_stairs": "Blue Ice Stairs",
+  "block.blocksineeded.blue_ice_wall": "Blue Ice Wall",
+
+
+  "block.blocksineeded.snow_slab": "Snow Slab",
+  "block.blocksineeded.snow_stairs": "Snow Stairs",
+  "block.blocksineeded.snow_wall": "Snow Wall",
+
+
+  "block.blocksineeded.dripstone_slab": "Dripstone Slab",
+  "block.blocksineeded.dripstone_stairs": "Dripstone Stairs",
+  "block.blocksineeded.dripstone_wall": "Dripstone Wall",
+
+
+  "block.blocksineeded.magma_slab": "Magma Slab",
+  "block.blocksineeded.magma_stairs": "Magma Stairs",
+  "block.blocksineeded.magma_wall": "Magma Wall",
+
+
+  "block.blocksineeded.obsidian_slab": "Obsidian Slab",
+  "block.blocksineeded.obsidian_stairs": "Obsidian Stairs",
+  "block.blocksineeded.obsidian_wall": "Obsidian Wall",
+
+  "block.blocksineeded.crying_obsidian_slab": "Crying Obsidian Slab",
+  "block.blocksineeded.crying_obsidian_stairs": "Crying Obsidian Stairs",
+  "block.blocksineeded.crying_obsidian_wall": "Crying Obsidian Wall",
+
+
+  "block.blocksineeded.soul_sand_slab": "Soul Sand Slab",
+  "block.blocksineeded.soul_sand_stairs": "Soul Sand Stairs",
+  "block.blocksineeded.soul_sand_wall": "Soul Sand Wall",
+
+
+  "block.blocksineeded.soul_soil_slab": "Soul Soil Slab",
+  "block.blocksineeded.soul_soil_stairs": "Soul Soil Stairs",
+  "block.blocksineeded.soul_soil_wall": "Soul Soil Wall",
+
+
+  "block.blocksineeded.bone_slab": "Bone Slab",
+  "block.blocksineeded.bone_stairs": "Bone Stairs",
+  "block.blocksineeded.bone_wall": "Bone Wall",
+
+
+  "block.blocksineeded.glowstone_slab": "Glowstone Slab",
+  "block.blocksineeded.glowstone_stairs": "Glowstone Stairs",
+  "block.blocksineeded.glowstone_wall": "Glowstone Wall",
+
+
+  "block.blocksineeded.dried_kelp_slab": "Dried Kelp Slab",
+  "block.blocksineeded.dried_kelp_stairs": "Dried Kelp Stairs",
+  "block.blocksineeded.dried_kelp_wall": "Dried Kelp Wall",
+
+
+  "block.blocksineeded.hay_slab": "Hay Slab",
+  "block.blocksineeded.hay_stairs": "Hay Stairs",
+  "block.blocksineeded.hay_wall": "Hay Wall",
+
+
+  "block.blocksineeded.honeycomb_slab": "Honeycomb Slab",
+  "block.blocksineeded.honeycomb_stairs": "Honeycomb Stairs",
+  "block.blocksineeded.honeycomb_wall": "Honeycomb Wall",
+
+
+  "block.blocksineeded.resin_slab": "Resin Slab",
+  "block.blocksineeded.resin_stairs": "Resin Stairs",
+  "block.blocksineeded.resin_wall": "Resin Wall",
+
+
+  "block.blocksineeded.sculk_slab": "Sculk Slab",
+  "block.blocksineeded.sculk_stairs": "Sculk Stairs",
+  "block.blocksineeded.sculk_wall": "Sculk Wall",
 
 
 

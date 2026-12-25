@@ -1,6 +1,7 @@
 {
   "values": [
     "#blocksineeded:blocksineeded_full_blocks_mineable/blocksineeded_full_blocks_axe",
+    "#blocksineeded:blocksineeded_full_blocks_mineable/blocksineeded_full_blocks_hoe",
     "#blocksineeded:blocksineeded_full_blocks_mineable/blocksineeded_full_blocks_pickaxe",
     "#blocksineeded:blocksineeded_full_blocks_mineable/blocksineeded_full_blocks_shovel"
   ]

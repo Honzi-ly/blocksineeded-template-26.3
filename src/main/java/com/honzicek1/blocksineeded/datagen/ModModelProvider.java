@@ -3,6 +3,7 @@ package com.honzicek1.blocksineeded.datagen;
 import com.honzicek1.blocksineeded.BlocksINeeded;
 import com.honzicek1.blocksineeded.block.MissingBlocks;
 import com.honzicek1.blocksineeded.block.ModBlocks;
+import com.honzicek1.blocksineeded.item.ModItems;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
@@ -582,10 +583,32 @@ public class ModModelProvider extends ModelProvider {
                 .wall(MissingBlocks.PURPUR_WALL.get());
 
 
+        blockModels.familyWithExistingFullBlock(Blocks.AMETHYST_BLOCK)
+                .stairs(MissingBlocks.AMETHYST_STAIRS.get())
+                .slab(MissingBlocks.AMETHYST_SLAB.get())
+                .wall(MissingBlocks.AMETHYST_WALL.get());
+
+
         blockModels.familyWithExistingFullBlock(Blocks.QUARTZ_BRICKS)
                 .stairs(MissingBlocks.QUARTZ_BRICK_STAIRS.get())
                 .slab(MissingBlocks.QUARTZ_BRICK_SLAB.get())
                 .wall(MissingBlocks.QUARTZ_BRICK_WALL.get());
+
+
+        blockModels.createBarsAndItem(MissingBlocks.GOLD_BARS.get());
+
+
+        //blockModels.createCopperChain(MissingBlocks.GOLD_CHAIN.get(), MissingBlocks.GOLD_CHAIN.get());
+        //blockModels.createCopperChainItem(MissingBlocks.GOLD_CHAIN.asItem(), MissingBlocks.GOLD_CHAIN.asItem());
+
+
+        createChain(blockModels, MissingBlocks.GOLD_CHAIN.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.TERRACOTTA)
+                .stairs(MissingBlocks.TERRACOTTA_STAIRS.get())
+                .slab(MissingBlocks.TERRACOTTA_SLAB.get())
+                .wall(MissingBlocks.TERRACOTTA_WALL.get());
 
 
         blockModels.familyWithExistingFullBlock(Blocks.DIRT)
@@ -604,6 +627,94 @@ public class ModModelProvider extends ModelProvider {
                 .wall(MissingBlocks.ROOTED_DIRT_WALL.get());
 
 
+        blockModels.familyWithExistingFullBlock(Blocks.MUD)
+                .stairs(MissingBlocks.MUD_STAIRS.get())
+                .slab(MissingBlocks.MUD_SLAB.get())
+                .wall(MissingBlocks.MUD_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.CLAY)
+                .stairs(MissingBlocks.CLAY_STAIRS.get())
+                .slab(MissingBlocks.CLAY_SLAB.get())
+                .wall(MissingBlocks.CLAY_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.PACKED_ICE)
+                .stairs(MissingBlocks.PACKED_ICE_STAIRS.get())
+                .slab(MissingBlocks.PACKED_ICE_SLAB.get())
+                .wall(MissingBlocks.PACKED_ICE_WALL.get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.BLUE_ICE)
+                .stairs(MissingBlocks.BLUE_ICE_STAIRS.get())
+                .slab(MissingBlocks.BLUE_ICE_SLAB.get())
+                .wall(MissingBlocks.BLUE_ICE_WALL.get());
+
+
+        /*blockModels.familyWithExistingFullBlock(Blocks.SNOW_BLOCK)
+                .stairs(MissingBlocks.SNOW_STAIRS.get())
+                .slab(MissingBlocks.SNOW_SLAB.get())
+                .wall(MissingBlocks.SNOW_WALL.get());*/
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.DRIPSTONE_BLOCK)
+                .stairs(MissingBlocks.DRIPSTONE_STAIRS.get())
+                .slab(MissingBlocks.DRIPSTONE_SLAB.get())
+                .wall(MissingBlocks.DRIPSTONE_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.OBSIDIAN)
+                .stairs(MissingBlocks.OBSIDIAN_STAIRS.get())
+                .slab(MissingBlocks.OBSIDIAN_SLAB.get())
+                .wall(MissingBlocks.OBSIDIAN_WALL.get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.CRYING_OBSIDIAN)
+                .stairs(MissingBlocks.CRYING_OBSIDIAN_STAIRS.get())
+                .slab(MissingBlocks.CRYING_OBSIDIAN_SLAB.get())
+                .wall(MissingBlocks.CRYING_OBSIDIAN_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.SOUL_SAND)
+                .stairs(MissingBlocks.SOUL_SAND_STAIRS.get())
+                .slab(MissingBlocks.SOUL_SAND_SLAB.get())
+                .wall(MissingBlocks.SOUL_SAND_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.SOUL_SOIL)
+                .stairs(MissingBlocks.SOUL_SOIL_STAIRS.get())
+                .slab(MissingBlocks.SOUL_SOIL_SLAB.get())
+                .wall(MissingBlocks.SOUL_SOIL_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.GLOWSTONE)
+                .stairs(MissingBlocks.GLOWSTONE_STAIRS.get())
+                .slab(MissingBlocks.GLOWSTONE_SLAB.get())
+                .wall(MissingBlocks.GLOWSTONE_WALL.get());
+
+
+        /*blockModels.familyWithExistingFullBlock(Blocks.DRIED_KELP_BLOCK)
+                .stairs(MissingBlocks.DRIED_KELP_STAIRS.get())
+                .slab(MissingBlocks.DRIED_KELP_SLAB.get())
+                .wall(MissingBlocks.DRIED_KELP_WALL.get());*/
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.HONEYCOMB_BLOCK)
+                .stairs(MissingBlocks.HONEYCOMB_STAIRS.get())
+                .slab(MissingBlocks.HONEYCOMB_SLAB.get())
+                .wall(MissingBlocks.HONEYCOMB_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.RESIN_BLOCK)
+                .stairs(MissingBlocks.RESIN_STAIRS.get())
+                .slab(MissingBlocks.RESIN_SLAB.get())
+                .wall(MissingBlocks.RESIN_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.SCULK)
+                .stairs(MissingBlocks.SCULK_STAIRS.get())
+                .slab(MissingBlocks.SCULK_SLAB.get())
+                .wall(MissingBlocks.SCULK_WALL.get());
+
+
 
 
 
@@ -616,6 +727,14 @@ public class ModModelProvider extends ModelProvider {
         var outerModel = ModelTemplates.STAIRS_OUTER.create(stairsBlock, mapping, blockModels.modelOutput);
         blockModels.blockStateOutput.accept(BlockModelGenerators.createStairs(stairsBlock, BlockModelGenerators.plainVariant(innerModel), BlockModelGenerators.plainVariant(straightModel), BlockModelGenerators.plainVariant(outerModel)));
         blockModels.registerSimpleItemModel(stairsBlock, straightModel);
+
+
+
+    }
+
+    public static void createChain(BlockModelGenerators blockModels, Block block) {
+        blockModels.createAxisAlignedPillarBlockCustomModel(block, BlockModelGenerators.plainVariant(TexturedModel.CHAIN.create(block, blockModels.modelOutput)));
+        blockModels.registerSimpleFlatItemModel(block.asItem());
     }
 
     private static TextureMapping sandstoneTextureMapping(Block side, Block top) {
@@ -638,6 +757,10 @@ public class ModModelProvider extends ModelProvider {
                 ModBlocks.SMOOTH_DEEPSLATE_STAIRS.get(),
                 ModBlocks.SMOOTH_DEEPSLATE_SLAB.get(),
                 ModBlocks.SMOOTH_DEEPSLATE_WALL.get(),
+
+
+
+
 
                 MissingBlocks.DEEPSLATE_STAIRS.get(),
                 MissingBlocks.DEEPSLATE_SLAB.get(),
@@ -665,7 +788,41 @@ public class ModModelProvider extends ModelProvider {
                 MissingBlocks.QUARTZ_WALL.get(),
 
 
-                MissingBlocks.SMOOTH_QUARTZ_WALL.get()
+                MissingBlocks.SMOOTH_QUARTZ_WALL.get(),
+
+
+                MissingBlocks.IRON_GRATE.get(),
+
+
+                //MissingBlocks.GOLD_CHAIN.get(),
+
+
+                MissingBlocks.GOLD_GRATE.get(),
+
+
+                MissingBlocks.SNOW_STAIRS.get(),
+                MissingBlocks.SNOW_SLAB.get(),
+                MissingBlocks.SNOW_WALL.get(),
+
+
+                MissingBlocks.MAGMA_STAIRS.get(),
+                MissingBlocks.MAGMA_SLAB.get(),
+                MissingBlocks.MAGMA_WALL.get(),
+
+
+                MissingBlocks.BONE_STAIRS.get(),
+                MissingBlocks.BONE_SLAB.get(),
+                MissingBlocks.BONE_WALL.get(),
+
+
+                MissingBlocks.DRIED_KELP_STAIRS.get(),
+                MissingBlocks.DRIED_KELP_SLAB.get(),
+                MissingBlocks.DRIED_KELP_WALL.get(),
+
+
+                MissingBlocks.HAY_STAIRS.get(),
+                MissingBlocks.HAY_SLAB.get(),
+                MissingBlocks.HAY_WALL.get()
 
         );
         return super.getKnownBlocks().filter(holder -> !skip.contains(holder.value()));

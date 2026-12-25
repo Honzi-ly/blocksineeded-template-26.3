@@ -226,6 +226,32 @@
     "blocksineeded:end_stone_stairs",
 
 
-    "blocksineeded:quartz_brick_stairs"
+    "blocksineeded:amethyst_stairs",
+
+
+    "blocksineeded:quartz_brick_stairs",
+
+
+    "blocksineeded:terracotta_stairs",
+
+
+    "blocksineeded:packed_ice_stairs",
+
+    "blocksineeded:blue_ice_stairs",
+
+
+    "blocksineeded:dripstone_stairs",
+
+
+    "blocksineeded:magma_stairs",
+
+
+    "#blocksineeded:obsidian_variants/obsidian_stairs",
+
+
+    "blocksineeded:bone_stairs",
+
+
+    "blocksineeded:glowstone_stairs"
   ]
 }

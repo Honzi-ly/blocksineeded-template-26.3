@@ -1,7 +1,10 @@
 {
   "values": [
     "#blocksineeded:blocksineeded_slabs_mineable/blocksineeded_slabs_axe",
+    "#blocksineeded:blocksineeded_slabs_mineable/blocksineeded_slabs_hoe",
     "#blocksineeded:blocksineeded_slabs_mineable/blocksineeded_slabs_pickaxe",
-    "#blocksineeded:blocksineeded_slabs_mineable/blocksineeded_slabs_shovel"
+    "#blocksineeded:blocksineeded_slabs_mineable/blocksineeded_slabs_shovel",
+
+    "blocksineeded:honeycomb_slab"
   ]
 }

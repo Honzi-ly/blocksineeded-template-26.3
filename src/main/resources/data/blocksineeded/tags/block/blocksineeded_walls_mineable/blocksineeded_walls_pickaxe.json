@@ -135,10 +135,36 @@
     "blocksineeded:purpur_wall",
 
 
+    "blocksineeded:amethyst_wall",
+
+
     "blocksineeded:quartz_wall",
 
     "blocksineeded:quartz_brick_wall",
 
-    "blocksineeded:smooth_quartz_wall"
+    "blocksineeded:smooth_quartz_wall",
+
+
+    "blocksineeded:terracotta_wall",
+
+
+    "blocksineeded:packed_ice_wall",
+
+    "blocksineeded:blue_ice_wall",
+
+
+    "blocksineeded:dripstone_wall",
+
+
+    "blocksineeded:magma_wall",
+
+
+    "#blocksineeded:obsidian_variants/obsidian_walls",
+
+
+    "blocksineeded:bone_wall",
+
+
+    "blocksineeded:glowstone_wall"
   ]
 }

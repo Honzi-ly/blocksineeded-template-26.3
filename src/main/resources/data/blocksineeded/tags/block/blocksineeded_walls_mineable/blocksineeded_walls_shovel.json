@@ -4,6 +4,18 @@
 
     "blocksineeded:coarse_dirt_wall",
 
-    "blocksineeded:rooted_dirt_wall"
+    "blocksineeded:rooted_dirt_wall",
+
+
+    "blocksineeded:mud_wall",
+
+
+    "blocksineeded:clay_wall",
+
+
+    "blocksineeded:snow_wall",
+
+
+    "#blocksineeded:soul_block_variants/soul_block_walls"
   ]
 }

@@ -122,6 +122,11 @@ public class MissingBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(MissingBlocks.PURPUR_WALL.get());
 
 
+        dropSelf(MissingBlocks.AMETHYST_STAIRS.get());
+        add(MissingBlocks.AMETHYST_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.AMETHYST_WALL.get());
+
+
         dropSelf(MissingBlocks.QUARTZ_WALL.get());
 
 
@@ -131,6 +136,21 @@ public class MissingBlockLootTableProvider extends BlockLootSubProvider {
 
 
         dropSelf(MissingBlocks.SMOOTH_QUARTZ_WALL.get());
+
+
+        dropSelf(MissingBlocks.IRON_GRATE.get());
+
+
+        dropSelf(MissingBlocks.GOLD_BARS.get());
+
+        dropSelf(MissingBlocks.GOLD_CHAIN.get());
+
+        dropSelf(MissingBlocks.GOLD_GRATE.get());
+
+
+        dropSelf(MissingBlocks.TERRACOTTA_STAIRS.get());
+        add(MissingBlocks.TERRACOTTA_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.TERRACOTTA_WALL.get());
 
 
         dropSelf(MissingBlocks.DIRT_STAIRS.get());
@@ -144,6 +164,97 @@ public class MissingBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(MissingBlocks.ROOTED_DIRT_STAIRS.get());
         add(MissingBlocks.ROOTED_DIRT_SLAB.get(), this::createSlabItemTable);
         dropSelf(MissingBlocks.ROOTED_DIRT_WALL.get());
+
+
+        dropSelf(MissingBlocks.MUD_STAIRS.get());
+        add(MissingBlocks.MUD_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.MUD_WALL.get());
+
+
+        dropSelf(MissingBlocks.CLAY_STAIRS.get());
+        add(MissingBlocks.CLAY_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.CLAY_WALL.get());
+
+
+        dropSelf(MissingBlocks.PACKED_ICE_STAIRS.get());
+        add(MissingBlocks.PACKED_ICE_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.PACKED_ICE_WALL.get());
+
+        dropSelf(MissingBlocks.BLUE_ICE_STAIRS.get());
+        add(MissingBlocks.BLUE_ICE_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.BLUE_ICE_WALL.get());
+
+
+        dropSelf(MissingBlocks.SNOW_STAIRS.get());
+        add(MissingBlocks.SNOW_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.SNOW_WALL.get());
+
+
+        dropSelf(MissingBlocks.DRIPSTONE_STAIRS.get());
+        add(MissingBlocks.DRIPSTONE_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.DRIPSTONE_WALL.get());
+
+
+        dropSelf(MissingBlocks.MAGMA_STAIRS.get());
+        add(MissingBlocks.MAGMA_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.MAGMA_WALL.get());
+
+
+        dropSelf(MissingBlocks.OBSIDIAN_STAIRS.get());
+        add(MissingBlocks.OBSIDIAN_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.OBSIDIAN_WALL.get());
+
+        dropSelf(MissingBlocks.CRYING_OBSIDIAN_STAIRS.get());
+        add(MissingBlocks.CRYING_OBSIDIAN_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.CRYING_OBSIDIAN_WALL.get());
+
+
+        dropSelf(MissingBlocks.SOUL_SAND_STAIRS.get());
+        add(MissingBlocks.SOUL_SAND_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.SOUL_SAND_WALL.get());
+
+
+        dropSelf(MissingBlocks.SOUL_SOIL_STAIRS.get());
+        add(MissingBlocks.SOUL_SOIL_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.SOUL_SOIL_WALL.get());
+
+
+        dropSelf(MissingBlocks.BONE_STAIRS.get());
+        add(MissingBlocks.BONE_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.BONE_WALL.get());
+
+
+        dropSelf(MissingBlocks.GLOWSTONE_STAIRS.get());
+        add(MissingBlocks.GLOWSTONE_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.GLOWSTONE_WALL.get());
+
+
+        dropSelf(MissingBlocks.DRIED_KELP_STAIRS.get());
+        add(MissingBlocks.DRIED_KELP_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.DRIED_KELP_WALL.get());
+
+
+        dropSelf(MissingBlocks.HAY_STAIRS.get());
+        add(MissingBlocks.HAY_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.HAY_WALL.get());
+
+
+        dropSelf(MissingBlocks.HONEYCOMB_STAIRS.get());
+        add(MissingBlocks.HONEYCOMB_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.HONEYCOMB_WALL.get());
+
+
+        dropSelf(MissingBlocks.RESIN_STAIRS.get());
+        add(MissingBlocks.RESIN_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.RESIN_WALL.get());
+
+
+        dropSelf(MissingBlocks.SCULK_STAIRS.get());
+        add(MissingBlocks.SCULK_SLAB.get(), this::createSlabItemTable);
+        dropSelf(MissingBlocks.SCULK_WALL.get());
+
+
+
 
 
     }

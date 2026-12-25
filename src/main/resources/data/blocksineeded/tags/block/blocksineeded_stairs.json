@@ -1,7 +1,10 @@
 {
   "values": [
     "#blocksineeded:blocksineeded_stairs_mineable/blocksineeded_stairs_axe",
+    "#blocksineeded:blocksineeded_stairs_mineable/blocksineeded_stairs_hoe",
     "#blocksineeded:blocksineeded_stairs_mineable/blocksineeded_stairs_pickaxe",
-    "#blocksineeded:blocksineeded_stairs_mineable/blocksineeded_stairs_shovel"
+    "#blocksineeded:blocksineeded_stairs_mineable/blocksineeded_stairs_shovel",
+
+    "blocksineeded:honeycomb_stairs"
   ]
 }

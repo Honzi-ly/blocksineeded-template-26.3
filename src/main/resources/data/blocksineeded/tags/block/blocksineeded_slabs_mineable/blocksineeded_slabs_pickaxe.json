@@ -1,6 +1,5 @@
 {
   "values": [
-
     "blocksineeded:andesite_brick_slab",
     "blocksineeded:andesite_tile_slab",
     "blocksineeded:cinnabar_tile_slab",
@@ -87,6 +86,44 @@
 
     "blocksineeded:smooth_basalt_slab",
 
-    "blocksineeded:polished_basalt_slab"
+    "blocksineeded:polished_basalt_slab",
+
+
+    "blocksineeded:cracked_polished_blackstone_brick_slab",
+
+
+    "blocksineeded:gilded_blackstone_slab",
+
+
+    "blocksineeded:end_stone_slab",
+
+
+    "blocksineeded:amethyst_slab",
+
+
+    "blocksineeded:quartz_brick_slab",
+
+
+    "blocksineeded:terracotta_slab",
+
+
+    "blocksineeded:packed_ice_slab",
+
+    "blocksineeded:blue_ice_slab",
+
+
+    "blocksineeded:dripstone_slab",
+
+
+    "blocksineeded:magma_slab",
+
+
+    "#blocksineeded:obsidian_variants/obsidian_slabs",
+
+
+    "blocksineeded:bone_slab",
+
+
+    "blocksineeded:glowstone_slab"
   ]
 }

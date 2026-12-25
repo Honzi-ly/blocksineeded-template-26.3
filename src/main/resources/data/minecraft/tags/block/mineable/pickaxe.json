@@ -8,6 +8,15 @@
     "#blocksineeded:blocksineeded_stone_buttons",
 
 
-    "blocksineeded:red_nether_brick_fence"
+    "#blocksineeded:blocksineeded_stone_pressure_plates",
+
+
+    "blocksineeded:red_nether_brick_fence",
+
+
+    "#blocksineeded:blocksineeded_bars",
+
+
+    "#blocksineeded:blocksineeded_chains"
   ]
 }

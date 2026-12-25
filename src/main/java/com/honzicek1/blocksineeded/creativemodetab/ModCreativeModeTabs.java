@@ -539,6 +539,11 @@ public class ModCreativeModeTabs {
                         output.accept(MissingBlocks.PURPUR_WALL);
 
 
+                        output.accept(MissingBlocks.AMETHYST_STAIRS);
+                        output.accept(MissingBlocks.AMETHYST_SLAB);
+                        output.accept(MissingBlocks.AMETHYST_WALL);
+
+
                         output.accept(MissingBlocks.QUARTZ_WALL);
 
 
@@ -548,6 +553,21 @@ public class ModCreativeModeTabs {
 
 
                         output.accept(MissingBlocks.SMOOTH_QUARTZ_WALL);
+
+
+                        output.accept(MissingBlocks.IRON_GRATE);
+
+
+                        output.accept(MissingBlocks.GOLD_BARS);
+
+                        output.accept(MissingBlocks.GOLD_CHAIN);
+
+                        output.accept(MissingBlocks.GOLD_GRATE);
+
+
+                        output.accept(MissingBlocks.TERRACOTTA_STAIRS);
+                        output.accept(MissingBlocks.TERRACOTTA_SLAB);
+                        output.accept(MissingBlocks.TERRACOTTA_WALL);
 
 
                         output.accept(MissingBlocks.DIRT_STAIRS);
@@ -561,6 +581,94 @@ public class ModCreativeModeTabs {
                         output.accept(MissingBlocks.ROOTED_DIRT_STAIRS);
                         output.accept(MissingBlocks.ROOTED_DIRT_SLAB);
                         output.accept(MissingBlocks.ROOTED_DIRT_WALL);
+
+
+                        output.accept(MissingBlocks.MUD_STAIRS);
+                        output.accept(MissingBlocks.MUD_SLAB);
+                        output.accept(MissingBlocks.MUD_WALL);
+
+
+                        output.accept(MissingBlocks.CLAY_STAIRS);
+                        output.accept(MissingBlocks.CLAY_SLAB);
+                        output.accept(MissingBlocks.CLAY_WALL);
+
+
+                        output.accept(MissingBlocks.PACKED_ICE_STAIRS);
+                        output.accept(MissingBlocks.PACKED_ICE_SLAB);
+                        output.accept(MissingBlocks.PACKED_ICE_WALL);
+
+                        output.accept(MissingBlocks.BLUE_ICE_STAIRS);
+                        output.accept(MissingBlocks.BLUE_ICE_SLAB);
+                        output.accept(MissingBlocks.BLUE_ICE_WALL);
+
+
+                        output.accept(MissingBlocks.SNOW_STAIRS);
+                        output.accept(MissingBlocks.SNOW_SLAB);
+                        output.accept(MissingBlocks.SNOW_WALL);
+
+
+                        output.accept(MissingBlocks.DRIPSTONE_STAIRS);
+                        output.accept(MissingBlocks.DRIPSTONE_SLAB);
+                        output.accept(MissingBlocks.DRIPSTONE_WALL);
+
+
+                        output.accept(MissingBlocks.MAGMA_STAIRS);
+                        output.accept(MissingBlocks.MAGMA_SLAB);
+                        output.accept(MissingBlocks.MAGMA_WALL);
+
+
+                        output.accept(MissingBlocks.OBSIDIAN_STAIRS);
+                        output.accept(MissingBlocks.OBSIDIAN_SLAB);
+                        output.accept(MissingBlocks.OBSIDIAN_WALL);
+
+                        output.accept(MissingBlocks.CRYING_OBSIDIAN_STAIRS);
+                        output.accept(MissingBlocks.CRYING_OBSIDIAN_SLAB);
+                        output.accept(MissingBlocks.CRYING_OBSIDIAN_WALL);
+
+
+                        output.accept(MissingBlocks.SOUL_SAND_STAIRS);
+                        output.accept(MissingBlocks.SOUL_SAND_SLAB);
+                        output.accept(MissingBlocks.SOUL_SAND_WALL);
+
+
+                        output.accept(MissingBlocks.SOUL_SOIL_STAIRS);
+                        output.accept(MissingBlocks.SOUL_SOIL_SLAB);
+                        output.accept(MissingBlocks.SOUL_SOIL_WALL);
+
+
+                        output.accept(MissingBlocks.BONE_STAIRS);
+                        output.accept(MissingBlocks.BONE_SLAB);
+                        output.accept(MissingBlocks.BONE_WALL);
+
+
+                        output.accept(MissingBlocks.GLOWSTONE_STAIRS);
+                        output.accept(MissingBlocks.GLOWSTONE_SLAB);
+                        output.accept(MissingBlocks.GLOWSTONE_WALL);
+
+
+                        output.accept(MissingBlocks.DRIED_KELP_STAIRS);
+                        output.accept(MissingBlocks.DRIED_KELP_SLAB);
+                        output.accept(MissingBlocks.DRIED_KELP_WALL);
+
+
+                        output.accept(MissingBlocks.HAY_STAIRS);
+                        output.accept(MissingBlocks.HAY_SLAB);
+                        output.accept(MissingBlocks.HAY_WALL);
+
+
+                        output.accept(MissingBlocks.HONEYCOMB_STAIRS);
+                        output.accept(MissingBlocks.HONEYCOMB_SLAB);
+                        output.accept(MissingBlocks.HONEYCOMB_WALL);
+
+
+                        output.accept(MissingBlocks.RESIN_STAIRS);
+                        output.accept(MissingBlocks.RESIN_SLAB);
+                        output.accept(MissingBlocks.RESIN_WALL);
+
+
+                        output.accept(MissingBlocks.SCULK_STAIRS);
+                        output.accept(MissingBlocks.SCULK_SLAB);
+                        output.accept(MissingBlocks.SCULK_WALL);
 
 
                     }))

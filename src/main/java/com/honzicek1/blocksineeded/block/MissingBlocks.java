@@ -8,6 +8,7 @@ import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -477,6 +478,29 @@ public class MissingBlocks {
             ));
 
 
+    public static final DeferredBlock<StairBlock> AMETHYST_STAIRS = registerBlock("amethyst_stairs",
+            properties -> new StairBlock(Blocks.AMETHYST_BLOCK.defaultBlockState(), properties
+                    .mapColor(MapColor.COLOR_PURPLE)
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+            ));
+    public static final DeferredBlock<Block> AMETHYST_SLAB = registerBlock("amethyst_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.COLOR_PURPLE)
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+            ));
+    public static final DeferredBlock<Block> AMETHYST_WALL = registerBlock("amethyst_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.COLOR_PURPLE)
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+            ));
+
+
     public static final DeferredBlock<Block> QUARTZ_WALL = registerBlock("quartz_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.QUARTZ)
@@ -517,6 +541,52 @@ public class MissingBlocks {
                     .strength(2.0F, 6.0F)
             ));
 
+
+    public static final DeferredBlock<Block> IRON_GRATE = registerBlock("iron_grate",
+            properties -> new WaterloggedTransparentBlock(properties
+                    .mapColor(MapColor.RAW_IRON)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 6.0F)
+                    .noOcclusion()
+                    .isValidSpawn(Blocks::never)
+                    //.isRedstoneConductor(Blocks::never)
+                    //.isSuffocating(Blocks::never)
+            ));
+
+
+    public static final DeferredBlock<Block> GOLD_BARS = registerBlock("gold_bars",
+            properties -> new IronBarsBlock(properties
+                    .mapColor(MapColor.GOLD)
+                    .requiresCorrectToolForDrops()
+                    .strength(5.0F, 6.0F)
+                    .sound(SoundType.METAL)
+                    .noOcclusion()
+            ));
+
+
+    public static final DeferredBlock<Block> GOLD_CHAIN = registerBlock("gold_chain",
+            properties -> new ChainBlock(properties
+                    .forceSolidOn()
+                    .requiresCorrectToolForDrops()
+                    .strength(5.0F, 6.0F)
+                    .sound(SoundType.CHAIN)
+                    .noOcclusion()
+            ));
+
+
+    public static final DeferredBlock<Block> GOLD_GRATE = registerBlock("gold_grate",
+            properties -> new WaterloggedTransparentBlock(properties
+                    .mapColor(MapColor.GOLD)
+                    .instrument(NoteBlockInstrument.BELL)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.0F, 6.0F)
+                    .noOcclusion()
+                    .isValidSpawn(Blocks::never)
+                    //.isRedstoneConductor(Blocks::never)
+                    //.isSuffocating(Blocks::never)
+            ));
+
+
     /*public static final ColorCollection<Block> WOOL_WALL = ColorCollection.registerBlocks(
             ModBlocks.getRK(WOOL_WALL),
             Blocks::register,
@@ -528,6 +598,29 @@ public class MissingBlocks {
                     .sound(SoundType.WOOL)
                     .ignitedByLava()
     );*/
+
+
+    public static final DeferredBlock<StairBlock> TERRACOTTA_STAIRS = registerBlock("terracotta_stairs",
+            properties -> new StairBlock(Blocks.TERRACOTTA.defaultBlockState(), properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.25F, 4.2F)
+            ));
+    public static final DeferredBlock<Block> TERRACOTTA_SLAB = registerBlock("terracotta_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.25F, 4.2F)
+            ));
+    public static final DeferredBlock<Block> TERRACOTTA_WALL = registerBlock("terracotta_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.25F, 4.2F)
+            ));
 
 
     public static final DeferredBlock<StairBlock> DIRT_STAIRS = registerBlock("dirt_stairs",
@@ -585,6 +678,447 @@ public class MissingBlocks {
                     .mapColor(MapColor.DIRT)
                     .strength(0.5F)
                     .sound(SoundType.ROOTED_DIRT)
+            ));
+
+
+    public static final DeferredBlock<StairBlock> MUD_STAIRS = registerBlock("mud_stairs",
+            properties -> new MudStairBlock(Blocks.MUD.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_CYAN)
+                    .strength(0.5F)
+                    //.isSuffocating(Blocks::always)
+                    .sound(SoundType.MUD)
+            ));
+    public static final DeferredBlock<Block> MUD_SLAB = registerBlock("mud_slab",
+            properties -> new MudSlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_CYAN)
+                    .strength(0.5F)
+                    //.isSuffocating(Blocks::always)
+                    .sound(SoundType.MUD)
+            ));
+    public static final DeferredBlock<Block> MUD_WALL = registerBlock("mud_wall",
+            properties -> new MudWallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_CYAN)
+                    .strength(0.5F)
+                    //.isSuffocating(Blocks::always)
+                    .sound(SoundType.MUD)
+            ));
+
+
+    public static final DeferredBlock<StairBlock> CLAY_STAIRS = registerBlock("clay_stairs",
+            properties -> new StairBlock(Blocks.CLAY.defaultBlockState(), properties
+                    .mapColor(MapColor.CLAY)
+                    .instrument(NoteBlockInstrument.FLUTE)
+                    .strength(0.6F)
+                    .sound(SoundType.GRAVEL)
+            ));
+    public static final DeferredBlock<Block> CLAY_SLAB = registerBlock("clay_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.CLAY)
+                    .instrument(NoteBlockInstrument.FLUTE)
+                    .strength(0.6F)
+                    .sound(SoundType.GRAVEL)
+            ));
+    public static final DeferredBlock<Block> CLAY_WALL = registerBlock("clay_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.CLAY)
+                    .instrument(NoteBlockInstrument.FLUTE)
+                    .strength(0.6F)
+                    .sound(SoundType.GRAVEL)
+            ));
+
+
+    public static final DeferredBlock<StairBlock> PACKED_ICE_STAIRS = registerBlock("packed_ice_stairs",
+            properties -> new StairBlock(Blocks.PACKED_ICE.defaultBlockState(), properties
+                    .mapColor(MapColor.ICE)
+                    .instrument(NoteBlockInstrument.CHIME)
+                    .friction(0.98F).strength(0.5F)
+                    .sound(SoundType.GLASS)
+                    .requiresCorrectToolForDrops()
+            ));
+    public static final DeferredBlock<Block> PACKED_ICE_SLAB = registerBlock("packed_ice_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.ICE)
+                    .instrument(NoteBlockInstrument.CHIME)
+                    .friction(0.98F).strength(0.5F)
+                    .sound(SoundType.GLASS)
+                    .requiresCorrectToolForDrops()
+            ));
+    public static final DeferredBlock<Block> PACKED_ICE_WALL = registerBlock("packed_ice_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.ICE)
+                    .instrument(NoteBlockInstrument.CHIME)
+                    .friction(0.98F).strength(0.5F)
+                    .sound(SoundType.GLASS)
+                    .requiresCorrectToolForDrops()
+            ));
+
+    public static final DeferredBlock<StairBlock> BLUE_ICE_STAIRS = registerBlock("blue_ice_stairs",
+            properties -> new StairBlock(Blocks.BLUE_ICE.defaultBlockState(), properties
+                    .mapColor(MapColor.ICE)
+                    .strength(2.8F)
+                    .friction(0.989F)
+                    .sound(SoundType.GLASS)
+                    .requiresCorrectToolForDrops()
+            ));
+    public static final DeferredBlock<Block> BLUE_ICE_SLAB = registerBlock("blue_ice_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.ICE)
+                    .strength(2.8F)
+                    .friction(0.989F)
+                    .sound(SoundType.GLASS)
+                    .requiresCorrectToolForDrops()
+            ));
+    public static final DeferredBlock<Block> BLUE_ICE_WALL = registerBlock("blue_ice_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.ICE)
+                    .strength(2.8F)
+                    .friction(0.989F)
+                    .sound(SoundType.GLASS)
+                    .requiresCorrectToolForDrops()
+            ));
+
+
+    public static final DeferredBlock<StairBlock> SNOW_STAIRS = registerBlock("snow_stairs",
+            properties -> new StairBlock(Blocks.SNOW_BLOCK.defaultBlockState(), properties
+                    .mapColor(MapColor.SNOW)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.2F)
+                    .sound(SoundType.SNOW)
+            ));
+    public static final DeferredBlock<Block> SNOW_SLAB = registerBlock("snow_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.SNOW)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.2F)
+                    .sound(SoundType.SNOW)
+            ));
+    public static final DeferredBlock<Block> SNOW_WALL = registerBlock("snow_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.SNOW)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.2F)
+                    .sound(SoundType.SNOW)
+            ));
+
+
+    public static final DeferredBlock<StairBlock> DRIPSTONE_STAIRS = registerBlock("dripstone_stairs",
+            properties -> new StairBlock(Blocks.DRIPSTONE_BLOCK.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<Block> DRIPSTONE_SLAB = registerBlock("dripstone_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+    public static final DeferredBlock<Block> DRIPSTONE_WALL = registerBlock("dripstone_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_BROWN)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DRIPSTONE_BLOCK)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 1.0F)
+            ));
+
+
+    public static final DeferredBlock<StairBlock> MAGMA_STAIRS = registerBlock("magma_stairs",
+            properties -> new MagmaStairBlock(Blocks.MAGMA_BLOCK.defaultBlockState(), properties
+                    .mapColor(MapColor.NETHER)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel(state -> 3)
+                    .strength(0.5F)
+                    //.postProcess(Blocks::postProcessAbove)
+                    .emissiveRendering(var0 -> true)
+            ));
+    public static final DeferredBlock<Block> MAGMA_SLAB = registerBlock("magma_slab",
+            properties -> new MagmaSlabBlock(properties
+                    .mapColor(MapColor.NETHER)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel(state -> 3)
+                    .strength(0.5F)
+                    //.postProcess(Blocks::postProcessAbove)
+                    .emissiveRendering(var0 -> true)
+            ));
+    public static final DeferredBlock<Block> MAGMA_WALL = registerBlock("magma_wall",
+            properties -> new MagmaWallBlock(properties
+                    .mapColor(MapColor.NETHER)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel(state -> 3)
+                    .strength(0.5F)
+                    //.postProcess(Blocks::postProcessAbove)
+                    .emissiveRendering(var0 -> true)
+            ));
+
+
+    public static final DeferredBlock<StairBlock> OBSIDIAN_STAIRS = registerBlock("obsidian_stairs",
+            properties -> new StairBlock(Blocks.OBSIDIAN.defaultBlockState(), properties
+                    .mapColor(MapColor.COLOR_BLACK)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(50.0F, 1200.0F)
+                    .pushReaction(PushReaction.IMMOVEABLE)
+            ));
+    public static final DeferredBlock<Block> OBSIDIAN_SLAB = registerBlock("obsidian_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.COLOR_BLACK)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(50.0F, 1200.0F)
+                    .pushReaction(PushReaction.IMMOVEABLE)
+            ));
+    public static final DeferredBlock<Block> OBSIDIAN_WALL = registerBlock("obsidian_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.COLOR_BLACK)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(50.0F, 1200.0F)
+                    .pushReaction(PushReaction.IMMOVEABLE)
+            ));
+
+    public static final DeferredBlock<StairBlock> CRYING_OBSIDIAN_STAIRS = registerBlock("crying_obsidian_stairs",
+            properties -> new StairBlock(Blocks.CRYING_OBSIDIAN.defaultBlockState(), properties
+                    .mapColor(MapColor.COLOR_BLACK)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(50.0F, 1200.0F)
+                    .lightLevel(state -> 10)
+                    .pushReaction(PushReaction.IMMOVEABLE)
+            ));
+    public static final DeferredBlock<Block> CRYING_OBSIDIAN_SLAB = registerBlock("crying_obsidian_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.COLOR_BLACK)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(50.0F, 1200.0F)
+                    .lightLevel(state -> 10)
+                    .pushReaction(PushReaction.IMMOVEABLE)
+            ));
+    public static final DeferredBlock<Block> CRYING_OBSIDIAN_WALL = registerBlock("crying_obsidian_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.COLOR_BLACK)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops()
+                    .strength(50.0F, 1200.0F)
+                    .lightLevel(state -> 10)
+                    .pushReaction(PushReaction.IMMOVEABLE)
+            ));
+
+
+    public static final DeferredBlock<StairBlock> SOUL_SAND_STAIRS = registerBlock("soul_sand_stairs",
+            properties -> new SoulSandStairBlock(Blocks.SOUL_SAND.defaultBlockState(), properties
+                    .mapColor(MapColor.COLOR_BROWN)
+                    .instrument(NoteBlockInstrument.COW_BELL)
+                    .strength(0.5F)
+                    .speedFactor(0.4F)
+                    .sound(SoundType.SOUL_SAND)
+                    //.isSuffocating(Blocks::always)
+                    //.postProcess(Blocks::postProcessAbove)
+            ));
+    public static final DeferredBlock<Block> SOUL_SAND_SLAB = registerBlock("soul_sand_slab",
+            properties -> new SoulSandSlabBlock(properties
+                    .mapColor(MapColor.COLOR_BROWN)
+                    .instrument(NoteBlockInstrument.COW_BELL)
+                    .strength(0.5F)
+                    .speedFactor(0.4F)
+                    .sound(SoundType.SOUL_SAND)
+                    //.isSuffocating(Blocks::always)
+                    //.postProcess(Blocks::postProcessAbove)
+            ));
+    public static final DeferredBlock<Block> SOUL_SAND_WALL = registerBlock("soul_sand_wall",
+            properties -> new SoulSandWallBlock(properties
+                    .mapColor(MapColor.COLOR_BROWN)
+                    .instrument(NoteBlockInstrument.COW_BELL)
+                    .strength(0.5F)
+                    .speedFactor(0.4F)
+                    .sound(SoundType.SOUL_SAND)
+                    //.isSuffocating(Blocks::always)
+                    //.postProcess(Blocks::postProcessAbove)
+            ));
+
+    public static final DeferredBlock<StairBlock> SOUL_SOIL_STAIRS = registerBlock("soul_soil_stairs",
+            properties -> new StairBlock(Blocks.SOUL_SOIL.defaultBlockState(), properties
+                    .mapColor(MapColor.COLOR_BROWN)
+                    .strength(0.5F)
+                    .sound(SoundType.SOUL_SOIL)
+            ));
+    public static final DeferredBlock<Block> SOUL_SOIL_SLAB = registerBlock("soul_soil_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.COLOR_BROWN)
+                    .strength(0.5F)
+                    .sound(SoundType.SOUL_SOIL)
+            ));
+    public static final DeferredBlock<Block> SOUL_SOIL_WALL = registerBlock("soul_soil_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.COLOR_BROWN)
+                    .strength(0.5F)
+                    .sound(SoundType.SOUL_SOIL)
+            ));
+
+
+    public static final DeferredBlock<StairBlock> BONE_STAIRS = registerBlock("bone_stairs",
+            properties -> new StairBlock(Blocks.BONE_BLOCK.defaultBlockState(), properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.XYLOPHONE)
+                    .requiresCorrectToolForDrops()
+                    .strength(2.0F)
+                    .sound(SoundType.BONE_BLOCK)
+            ));
+    public static final DeferredBlock<Block> BONE_SLAB = registerBlock("bone_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.XYLOPHONE)
+                    .requiresCorrectToolForDrops()
+                    .strength(2.0F)
+                    .sound(SoundType.BONE_BLOCK)
+            ));
+    public static final DeferredBlock<Block> BONE_WALL = registerBlock("bone_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.XYLOPHONE)
+                    .requiresCorrectToolForDrops()
+                    .strength(2.0F)
+                    .sound(SoundType.BONE_BLOCK)
+            ));
+
+
+    public static final DeferredBlock<StairBlock> GLOWSTONE_STAIRS = registerBlock("glowstone_stairs",
+            properties -> new StairBlock(Blocks.GLOWSTONE.defaultBlockState(), properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.PLING)
+                    .strength(0.3F)
+                    .sound(SoundType.GLASS)
+                    .lightLevel(state -> 15)
+                    .requiresCorrectToolForDrops()
+            ));
+    public static final DeferredBlock<Block> GLOWSTONE_SLAB = registerBlock("glowstone_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.PLING)
+                    .strength(0.3F)
+                    .sound(SoundType.GLASS)
+                    .lightLevel(state -> 15)
+                    .requiresCorrectToolForDrops()
+            ));
+    public static final DeferredBlock<Block> GLOWSTONE_WALL = registerBlock("glowstone_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.SAND)
+                    .instrument(NoteBlockInstrument.PLING)
+                    .strength(0.3F)
+                    .sound(SoundType.GLASS)
+                    .lightLevel(state -> 15)
+                    .requiresCorrectToolForDrops()
+            ));
+
+
+    public static final DeferredBlock<StairBlock> DRIED_KELP_STAIRS = registerBlock("dried_kelp_stairs",
+            properties -> new StairBlock(Blocks.DRIED_KELP_BLOCK.defaultBlockState(), properties
+                    .mapColor(MapColor.COLOR_GREEN)
+                    .strength(0.5F, 2.5F)
+                    .sound(SoundType.GRASS)
+            ));
+    public static final DeferredBlock<Block> DRIED_KELP_SLAB = registerBlock("dried_kelp_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.COLOR_GREEN)
+                    .strength(0.5F, 2.5F)
+                    .sound(SoundType.GRASS)
+            ));
+    public static final DeferredBlock<Block> DRIED_KELP_WALL = registerBlock("dried_kelp_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.COLOR_GREEN)
+                    .strength(0.5F, 2.5F)
+                    .sound(SoundType.GRASS)
+            ));
+
+
+    public static final DeferredBlock<StairBlock> HAY_STAIRS = registerBlock("hay_stairs",
+            properties -> new HayStairBlock(Blocks.HAY_BLOCK.defaultBlockState(), properties
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BANJO)
+                    .strength(0.5F)
+                    .sound(SoundType.GRASS)
+            ));
+    public static final DeferredBlock<Block> HAY_SLAB = registerBlock("hay_slab",
+            properties -> new HaySlabBlock(properties
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BANJO)
+                    .strength(0.5F)
+                    .sound(SoundType.GRASS)
+            ));
+    public static final DeferredBlock<Block> HAY_WALL = registerBlock("hay_wall",
+            properties -> new HayWallBlock(properties
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.BANJO)
+                    .strength(0.5F)
+                    .sound(SoundType.GRASS)
+            ));
+
+
+    public static final DeferredBlock<StairBlock> HONEYCOMB_STAIRS = registerBlock("honeycomb_stairs",
+            properties -> new StairBlock(Blocks.HONEYCOMB_BLOCK.defaultBlockState(), properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(0.6F)
+                    .sound(SoundType.CORAL_BLOCK)
+            ));
+    public static final DeferredBlock<Block> HONEYCOMB_SLAB = registerBlock("honeycomb_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(0.6F)
+                    .sound(SoundType.CORAL_BLOCK)
+            ));
+    public static final DeferredBlock<Block> HONEYCOMB_WALL = registerBlock("honeycomb_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(0.6F)
+                    .sound(SoundType.CORAL_BLOCK)
+            ));
+
+
+    public static final DeferredBlock<StairBlock> RESIN_STAIRS = registerBlock("resin_stairs",
+            properties -> new StairBlock(Blocks.RESIN_BLOCK.defaultBlockState(), properties
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.RESIN)
+            ));
+    public static final DeferredBlock<Block> RESIN_SLAB = registerBlock("resin_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.RESIN)
+            ));
+    public static final DeferredBlock<Block> RESIN_WALL = registerBlock("resin_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.RESIN)
+            ));
+
+
+    public static final DeferredBlock<StairBlock> SCULK_STAIRS = registerBlock("sculk_stairs",
+            properties -> new StairBlock(Blocks.SCULK.defaultBlockState(), properties
+                    .mapColor(MapColor.COLOR_BLACK)
+                    .strength(0.2F)
+                    .sound(SoundType.SCULK)
+            ));
+    public static final DeferredBlock<Block> SCULK_SLAB = registerBlock("sculk_slab",
+            properties -> new SlabBlock(properties
+                    .mapColor(MapColor.COLOR_BLACK)
+                    .strength(0.2F)
+                    .sound(SoundType.SCULK)
+            ));
+    public static final DeferredBlock<Block> SCULK_WALL = registerBlock("sculk_wall",
+            properties -> new WallBlock(properties
+                    .mapColor(MapColor.COLOR_BLACK)
+                    .strength(0.2F)
+                    .sound(SoundType.SCULK)
             ));
 
 
