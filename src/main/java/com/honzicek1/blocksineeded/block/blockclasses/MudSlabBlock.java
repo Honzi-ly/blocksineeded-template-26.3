@@ -1,11 +1,11 @@
-package com.honzicek1.blocksineeded.block;
+package com.honzicek1.blocksineeded.block.blockclasses;
 
-import net.minecraft.world.level.block.WallBlock;
+import net.minecraft.world.level.block.SlabBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.pathfinder.PathComputationType;
 
-public class MudWallBlock extends WallBlock {
-    public MudWallBlock(Properties properties) {
+public class MudSlabBlock extends SlabBlock {
+    public MudSlabBlock(Properties properties) {
         super(properties);
     }
 

@@ -1,4 +1,4 @@
-package com.honzicek1.blocksineeded.block;
+package com.honzicek1.blocksineeded.block.blockclasses;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.Entity;

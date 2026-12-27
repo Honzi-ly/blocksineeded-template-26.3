@@ -1,12 +1,12 @@
-package com.honzicek1.blocksineeded.block;
+package com.honzicek1.blocksineeded.block.blockclasses;
 
-import net.minecraft.world.level.block.StairBlock;
+import net.minecraft.world.level.block.SlabBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.pathfinder.PathComputationType;
 
-public class MudStairBlock extends StairBlock {
-    public MudStairBlock(BlockState baseState, Properties properties) {
-        super(baseState, properties);
+public class SoulSandSlabBlock extends SlabBlock {
+    public SoulSandSlabBlock(Properties properties) {
+        super(properties);
     }
 
     /*private static final VoxelShape SHAPE = Block.column(16.0, 0.0, 14.0);

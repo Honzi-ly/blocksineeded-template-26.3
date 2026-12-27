@@ -1,4 +1,4 @@
-package com.honzicek1.blocksineeded.block;
+package com.honzicek1.blocksineeded.block.blockclasses;
 
 import net.minecraft.world.level.block.WallBlock;
 import net.minecraft.world.level.block.state.BlockState;

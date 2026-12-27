@@ -1,9 +1,6 @@
 package com.honzicek1.blocksineeded;
 
-import com.honzicek1.blocksineeded.datagen.MissingBlockLootTableProvider;
-import com.honzicek1.blocksineeded.datagen.ModBlockLootTableProvider;
-import com.honzicek1.blocksineeded.datagen.ModDataMapProvider;
-import com.honzicek1.blocksineeded.datagen.ModModelProvider;
+import com.honzicek1.blocksineeded.datagen.*;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.loot.LootTableProvider;
@@ -26,6 +23,7 @@ public class BlocksINeededDataGen {
 
         event.lootTable(new LootTableProvider.SubProviderEntry(ModBlockLootTableProvider::new, LootContextParamSets.BLOCK));
         event.lootTable(new LootTableProvider.SubProviderEntry(MissingBlockLootTableProvider::new, LootContextParamSets.BLOCK));
+        event.recipe(ModRecipeProvider::new);
 
         /*
         generator.addProvider(true, new LootTableProvider(packOutput, Collections.emptySet(),
@@ -44,7 +42,7 @@ public class BlocksINeededDataGen {
         DataGenerator generator = event.getGenerator();
         PackOutput packOutput = generator.getPackOutput();
 
-    generator.addProvider(true, new ModModelProvider(packOutput));
+        generator.addProvider(true, new ModModelProvider(packOutput));
         event.createProvider(ModDataMapProvider::new);
     }
 }

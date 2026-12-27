@@ -1,13 +1,14 @@
-package com.honzicek1.blocksineeded.block;
+package com.honzicek1.blocksineeded.block.blockclasses;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.WallBlock;
+import net.minecraft.world.level.block.SlabBlock;
 import net.minecraft.world.level.block.state.BlockState;
 
-public class HayWallBlock extends WallBlock {
-    public HayWallBlock(Properties properties) {
+public class HaySlabBlock extends SlabBlock {
+
+    public HaySlabBlock(Properties properties) {
         super(properties);
     }
 

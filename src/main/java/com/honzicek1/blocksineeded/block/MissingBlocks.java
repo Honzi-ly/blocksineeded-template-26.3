@@ -1,8 +1,8 @@
 package com.honzicek1.blocksineeded.block;
 
 import com.honzicek1.blocksineeded.BlocksINeeded;
+import com.honzicek1.blocksineeded.block.blockclasses.*;
 import com.honzicek1.blocksineeded.item.ModItems;
-import net.minecraft.references.BlockItemIds;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -12,6 +12,7 @@ import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
+import com.ametrinstudios.ametrin.world.block.helper.BlockRegisterHelper;
 
 import java.util.function.Function;
 
@@ -1113,12 +1114,18 @@ public class MissingBlocks {
                     .mapColor(MapColor.COLOR_BLACK)
                     .strength(0.2F)
                     .sound(SoundType.SCULK)
+                    .isViewBlocking(Blocks.NEAR_PLANE_INTERSECTS_OUTLINE)
             ));
     public static final DeferredBlock<Block> SCULK_WALL = registerBlock("sculk_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.COLOR_BLACK)
                     .strength(0.2F)
                     .sound(SoundType.SCULK)
+            ));
+
+
+    public static final DeferredBlock<Block> DEEPSLATE_BUTTON = registerBlock("deepslate_button",
+            properties -> new ButtonBlock(ModBlockSetType.DEEPSLATE, 20,  Blocks.buttonProperties()
             ));
 
 

@@ -40,15 +40,19 @@ authors="Honzicek1"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-A mod which adds tons of new blocks, mostly from existing blocksets, and tries to seem as vanilla as possible!
+A mod which adds tons of new blocks, mostly from existing blocksets, and tries to be as faithful to vanilla as possible!
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
 
 # The [[accessTransformers]] block allows you to declare where your AT file is.
 # If this block is omitted, a fallback attempt will be made to load an AT from META-INF/accesstransformer.cfg
+[[accessTransformers]]
+file="META-INF/accesstransformer.cfg"
+
+
 #[[accessTransformers]]
-#file="META-INF/accesstransformer.cfg"
+#file="accesstransformer_additions.cfg"
 
 # A dependency - use the . to indicate dependency for a specific modid. Dependencies are optional.
 [[dependencies.${mod_id}]] #optional
@@ -75,6 +79,13 @@ A mod which adds tons of new blocks, mostly from existing blocksets, and tries t
     type="required"
     # This version range declares a minimum of the current minecraft version up to but not including the next major version
     versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="ametrin"
+    type="required"
+    versionRange="${ametrin_version_range}"
     ordering="NONE"
     side="BOTH"
 

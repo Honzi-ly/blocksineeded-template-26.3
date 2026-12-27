@@ -1,15 +1,15 @@
-package com.honzicek1.blocksineeded.block;
+package com.honzicek1.blocksineeded.block.blockclasses;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.SlabBlock;
+import net.minecraft.world.level.block.WallBlock;
 import net.minecraft.world.level.block.state.BlockState;
 
-public class CryingObsidianSlabBlock extends SlabBlock {
-    public CryingObsidianSlabBlock(Properties properties) {
+public class CryingObsidianWallBlock extends WallBlock {
+    public CryingObsidianWallBlock(Properties properties) {
         super(properties);
     }
 
