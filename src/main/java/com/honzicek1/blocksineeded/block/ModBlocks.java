@@ -1,5 +1,6 @@
 package com.honzicek1.blocksineeded.block;
 
+import com.ametrinstudios.ametrin.world.block.helper.BlockRegisterHelper;
 import com.honzicek1.blocksineeded.BlocksINeeded;
 import com.honzicek1.blocksineeded.item.ModItems;
 import net.minecraft.core.Direction;
@@ -428,6 +429,12 @@ public class ModBlocks {
                     .strength(1.5F, 3.0F)
                     .sound(SoundType.BASALT)
             ));
+    public static final DeferredBlock<Block> POLISHED_FLINT_BUTTON = register("polished_flint_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_FLINT, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+                    .useBlockDescriptionPrefix()
+    );
+
 
     public static final DeferredBlock<Block> CHISELED_FLINT = registerBlock("chiseled_flint",
             properties -> new Block(properties
@@ -1480,6 +1487,11 @@ public class ModBlocks {
                     .requiresCorrectToolForDrops()
                     .strength(1.5F, 1.0F)
             ));
+    public static final DeferredBlock<Block> POLISHED_DRIPSTONE_BUTTON = register("polished_dripstone_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_DRIPSTONE, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+                    .useBlockDescriptionPrefix()
+    );
 
     public static final DeferredBlock<Block> CHISELED_DRIPSTONE = registerBlock("chiseled_dripstone",
             properties -> new Block(properties

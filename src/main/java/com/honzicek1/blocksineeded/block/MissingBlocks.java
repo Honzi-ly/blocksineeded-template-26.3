@@ -6,6 +6,7 @@ import com.honzicek1.blocksineeded.item.ModItems;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
@@ -76,6 +77,11 @@ public class MissingBlocks {
                     .requiresCorrectToolForDrops()
                     .strength(1.5F, 6.0F)
             ));
+    public static final DeferredBlock<Block> POLISHED_GRANITE_BUTTON = ModBlocks.register("polished_granite_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_GRANITE, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+                    .useBlockDescriptionPrefix()
+    );
 
 
     public static final DeferredBlock<Block> POLISHED_DIORITE_WALL = registerBlock("polished_diorite_wall",
@@ -85,6 +91,11 @@ public class MissingBlocks {
                     .requiresCorrectToolForDrops()
                     .strength(1.5F, 6.0F)
             ));
+    public static final DeferredBlock<Block> POLISHED_DIORITE_BUTTON = ModBlocks.register("polished_diorite_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_DIORITE, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+                    .useBlockDescriptionPrefix()
+    );
 
 
     public static final DeferredBlock<Block> POLISHED_ANDESITE_WALL = registerBlock("polished_andesite_wall",
@@ -94,6 +105,11 @@ public class MissingBlocks {
                     .requiresCorrectToolForDrops()
                     .strength(1.5F, 6.0F)
             ));
+    public static final DeferredBlock<Block> POLISHED_ANDESITE_BUTTON = ModBlocks.register("polished_andesite_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_ANDESITE, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+                    .useBlockDescriptionPrefix()
+    );
 
 
     public static final DeferredBlock<StairBlock> DEEPSLATE_STAIRS = registerBlock("deepslate_stairs",
@@ -120,6 +136,11 @@ public class MissingBlocks {
                     .strength(3.0F, 6.0F)
                     .sound(SoundType.DEEPSLATE)
             ));
+    public static final DeferredBlock<Block> DEEPSLATE_BUTTON = ModBlocks.register("deepslate_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.DEEPSLATE, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+                    .useBlockDescriptionPrefix()
+    );
 
     public static final DeferredBlock<StairBlock> CRACKED_DEEPSLATE_BRICK_STAIRS = registerBlock("cracked_deepslate_brick_stairs",
             properties -> new StairBlock(Blocks.CRACKED_DEEPSLATE_BRICKS.defaultBlockState(), properties
@@ -170,6 +191,13 @@ public class MissingBlocks {
                     .strength(3.0F, 6.0F)
                     .sound(SoundType.DEEPSLATE_TILES)
             ));
+
+
+    public static final DeferredBlock<Block> POLISHED_TUFF_BUTTON = ModBlocks.register("polished_tuff_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_TUFF, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+                    .useBlockDescriptionPrefix()
+    );
 
 
     public static final DeferredBlock<StairBlock> PACKED_MUD_STAIRS = registerBlock("packed_mud_stairs",
@@ -543,6 +571,12 @@ public class MissingBlocks {
             ));
 
 
+    public static final DeferredBlock<Block> IRON_BUTTON = ModBlocks.register("iron_button",
+            block_properties -> new ButtonBlock(BlockSetType.IRON, 40, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+                    .useBlockDescriptionPrefix()
+    );
+
     public static final DeferredBlock<Block> IRON_GRATE = registerBlock("iron_grate",
             properties -> new WaterloggedTransparentBlock(properties
                     .mapColor(MapColor.RAW_IRON)
@@ -554,6 +588,11 @@ public class MissingBlocks {
                     //.isSuffocating(Blocks::never)
             ));
 
+    public static final DeferredBlock<Block> GOLD_BUTTON = ModBlocks.register("gold_button",
+            block_properties -> new ButtonBlock(BlockSetType.GOLD, 1, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+                    .useBlockDescriptionPrefix()
+    );
 
     public static final DeferredBlock<Block> GOLD_BARS = registerBlock("gold_bars",
             properties -> new IronBarsBlock(properties
@@ -564,7 +603,6 @@ public class MissingBlocks {
                     .noOcclusion()
             ));
 
-
     public static final DeferredBlock<Block> GOLD_CHAIN = registerBlock("gold_chain",
             properties -> new ChainBlock(properties
                     .forceSolidOn()
@@ -573,7 +611,6 @@ public class MissingBlocks {
                     .sound(SoundType.CHAIN)
                     .noOcclusion()
             ));
-
 
     public static final DeferredBlock<Block> GOLD_GRATE = registerBlock("gold_grate",
             properties -> new WaterloggedTransparentBlock(properties
@@ -622,6 +659,11 @@ public class MissingBlocks {
                     .requiresCorrectToolForDrops()
                     .strength(1.25F, 4.2F)
             ));
+    public static final DeferredBlock<Block> TERRACOTTA_BUTTON = ModBlocks.register("terracotta_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.TERRACOTTA, 10, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+                    .useBlockDescriptionPrefix()
+    );
 
 
     public static final DeferredBlock<StairBlock> DIRT_STAIRS = registerBlock("dirt_stairs",
@@ -1114,18 +1156,12 @@ public class MissingBlocks {
                     .mapColor(MapColor.COLOR_BLACK)
                     .strength(0.2F)
                     .sound(SoundType.SCULK)
-                    .isViewBlocking(Blocks.NEAR_PLANE_INTERSECTS_OUTLINE)
             ));
     public static final DeferredBlock<Block> SCULK_WALL = registerBlock("sculk_wall",
             properties -> new WallBlock(properties
                     .mapColor(MapColor.COLOR_BLACK)
                     .strength(0.2F)
                     .sound(SoundType.SCULK)
-            ));
-
-
-    public static final DeferredBlock<Block> DEEPSLATE_BUTTON = registerBlock("deepslate_button",
-            properties -> new ButtonBlock(ModBlockSetType.DEEPSLATE, 20,  Blocks.buttonProperties()
             ));
 
 

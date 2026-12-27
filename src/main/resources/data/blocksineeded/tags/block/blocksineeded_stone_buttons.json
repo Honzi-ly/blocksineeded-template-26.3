@@ -1,5 +1,21 @@
 {
   "values": [
+    "blocksineeded:polished_dripstone_button",
+    "blocksineeded:polished_flint_button",
 
+
+
+
+
+    "blocksineeded:polished_granite_button",
+    "blocksineeded:polished_diorite_button",
+    "blocksineeded:polished_andesite_button",
+    "blocksineeded:deepslate_button",
+    "blocksineeded:polished_tuff_button",
+
+    "blocksineeded:iron_button",
+    "blocksineeded:gold_button",
+
+    "blocksineeded:terracotta_button"
   ]
 }

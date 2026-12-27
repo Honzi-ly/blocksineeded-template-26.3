@@ -108,6 +108,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.POLISHED_FLINT_STAIRS.get());
         add(ModBlocks.POLISHED_FLINT_SLAB.get(), this::createSlabItemTable);
         dropSelf(ModBlocks.POLISHED_FLINT_WALL.get());
+        dropSelf(ModBlocks.POLISHED_FLINT_BUTTON.get());
 
         dropSelf(ModBlocks.CHISELED_FLINT.get());
 
@@ -298,6 +299,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.POLISHED_DRIPSTONE_STAIRS.get());
         add(ModBlocks.POLISHED_DRIPSTONE_SLAB.get(), this::createSlabItemTable);
         dropSelf(ModBlocks.POLISHED_DRIPSTONE_WALL.get());
+        dropSelf(ModBlocks.POLISHED_DRIPSTONE_BUTTON.get());
 
         dropSelf(ModBlocks.CHISELED_DRIPSTONE.get());
 

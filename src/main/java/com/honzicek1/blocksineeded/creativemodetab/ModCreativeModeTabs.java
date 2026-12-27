@@ -98,6 +98,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.POLISHED_FLINT_STAIRS);
                         output.accept(ModBlocks.POLISHED_FLINT_SLAB);
                         output.accept(ModBlocks.POLISHED_FLINT_WALL);
+                        output.accept(ModBlocks.POLISHED_FLINT_BUTTON);
 
                         output.accept(ModBlocks.CHISELED_FLINT);
 
@@ -288,6 +289,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.POLISHED_DRIPSTONE_STAIRS);
                         output.accept(ModBlocks.POLISHED_DRIPSTONE_SLAB);
                         output.accept(ModBlocks.POLISHED_DRIPSTONE_WALL);
+                        output.accept(ModBlocks.POLISHED_DRIPSTONE_BUTTON);
 
                         output.accept(ModBlocks.CHISELED_DRIPSTONE);
 
@@ -451,17 +453,21 @@ public class ModCreativeModeTabs {
 
 
                         output.accept(MissingBlocks.POLISHED_GRANITE_WALL);
+                        output.accept(MissingBlocks.POLISHED_GRANITE_BUTTON);
 
 
                         output.accept(MissingBlocks.POLISHED_DIORITE_WALL);
+                        output.accept(MissingBlocks.POLISHED_DIORITE_BUTTON);
 
 
                         output.accept(MissingBlocks.POLISHED_ANDESITE_WALL);
+                        output.accept(MissingBlocks.POLISHED_ANDESITE_BUTTON);
 
 
                         output.accept(MissingBlocks.DEEPSLATE_STAIRS);
                         output.accept(MissingBlocks.DEEPSLATE_SLAB);
                         output.accept(MissingBlocks.DEEPSLATE_WALL);
+                        output.accept(MissingBlocks.DEEPSLATE_BUTTON);
 
 
                         output.accept(MissingBlocks.CRACKED_DEEPSLATE_BRICK_STAIRS);
@@ -472,6 +478,9 @@ public class ModCreativeModeTabs {
                         output.accept(MissingBlocks.CRACKED_DEEPSLATE_TILE_STAIRS);
                         output.accept(MissingBlocks.CRACKED_DEEPSLATE_TILE_SLAB);
                         output.accept(MissingBlocks.CRACKED_DEEPSLATE_TILE_WALL);
+
+
+                        output.accept(MissingBlocks.POLISHED_TUFF_BUTTON);
 
 
                         output.accept(MissingBlocks.PACKED_MUD_STAIRS);
@@ -555,8 +564,12 @@ public class ModCreativeModeTabs {
                         output.accept(MissingBlocks.SMOOTH_QUARTZ_WALL);
 
 
+                        output.accept(MissingBlocks.IRON_BUTTON);
+
                         output.accept(MissingBlocks.IRON_GRATE);
 
+
+                        output.accept(MissingBlocks.GOLD_BUTTON);
 
                         output.accept(MissingBlocks.GOLD_BARS);
 
@@ -568,6 +581,7 @@ public class ModCreativeModeTabs {
                         output.accept(MissingBlocks.TERRACOTTA_STAIRS);
                         output.accept(MissingBlocks.TERRACOTTA_SLAB);
                         output.accept(MissingBlocks.TERRACOTTA_WALL);
+                        output.accept(MissingBlocks.TERRACOTTA_BUTTON);
 
 
                         output.accept(MissingBlocks.DIRT_STAIRS);

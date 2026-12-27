@@ -257,6 +257,21 @@ public class MissingBlockLootTableProvider extends BlockLootSubProvider {
 
 
 
+        dropSelf(MissingBlocks.POLISHED_GRANITE_BUTTON.get());
+        dropSelf(MissingBlocks.POLISHED_DIORITE_BUTTON.get());
+        dropSelf(MissingBlocks.POLISHED_ANDESITE_BUTTON.get());
+        dropSelf(MissingBlocks.DEEPSLATE_BUTTON.get());
+        dropSelf(MissingBlocks.POLISHED_TUFF_BUTTON.get());
+
+        dropSelf(MissingBlocks.IRON_BUTTON.get());
+        dropSelf(MissingBlocks.GOLD_BUTTON.get());
+
+        dropSelf(MissingBlocks.TERRACOTTA_BUTTON.get());
+
+
+
+
+
     }
 
     @Override
