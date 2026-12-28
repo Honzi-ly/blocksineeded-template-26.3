@@ -110,7 +110,8 @@ public class ModModelProvider extends ModelProvider {
                 .stairs(ModBlocks.POLISHED_FLINT_STAIRS.get())
                 .slab(ModBlocks.POLISHED_FLINT_SLAB.get())
                 .wall(ModBlocks.POLISHED_FLINT_WALL.get())
-                .button(ModBlocks.POLISHED_FLINT_BUTTON.get());
+                .button(ModBlocks.POLISHED_FLINT_BUTTON.get())
+                .pressurePlate(ModBlocks.POLISHED_FLINT_PRESSURE_PLATE.get());
 
         blockModels.createTrivialCube(ModBlocks.CHISELED_FLINT.get());
 
@@ -296,7 +297,8 @@ public class ModModelProvider extends ModelProvider {
                 .stairs(ModBlocks.POLISHED_DRIPSTONE_STAIRS.get())
                 .slab(ModBlocks.POLISHED_DRIPSTONE_SLAB.get())
                 .wall(ModBlocks.POLISHED_DRIPSTONE_WALL.get())
-                .button(ModBlocks.POLISHED_DRIPSTONE_BUTTON.get());
+                .button(ModBlocks.POLISHED_DRIPSTONE_BUTTON.get())
+                .pressurePlate(ModBlocks.POLISHED_DRIPSTONE_PRESSURE_PLATE.get());
 
         blockModels.createTrivialCube(ModBlocks.CHISELED_DRIPSTONE.get());
 
@@ -388,7 +390,9 @@ public class ModModelProvider extends ModelProvider {
         blockModels.family(ModBlocks.POLISHED_END_STONE.get())
                 .stairs(ModBlocks.POLISHED_END_STONE_STAIRS.get())
                 .slab(ModBlocks.POLISHED_END_STONE_SLAB.get())
-                .wall(ModBlocks.POLISHED_END_STONE_WALL.get());
+                .wall(ModBlocks.POLISHED_END_STONE_WALL.get())
+                .button(ModBlocks.POLISHED_END_STONE_BUTTON.get())
+                .pressurePlate(ModBlocks.POLISHED_END_STONE_PRESSURE_PLATE.get());
 
         blockModels.family(ModBlocks.CRACKED_END_STONE_BRICKS.get())
                 .stairs(ModBlocks.CRACKED_END_STONE_BRICK_STAIRS.get())
@@ -459,24 +463,31 @@ public class ModModelProvider extends ModelProvider {
 
         blockModels.familyWithExistingFullBlock(Blocks.POLISHED_GRANITE)
                 .wall(MissingBlocks.POLISHED_GRANITE_WALL.get())
-                .button(MissingBlocks.POLISHED_GRANITE_BUTTON.get());
+                .button(MissingBlocks.POLISHED_GRANITE_BUTTON.get())
+                .pressurePlate(MissingBlocks.POLISHED_GRANITE_PRESSURE_PLATE.get());
 
 
         blockModels.familyWithExistingFullBlock(Blocks.POLISHED_DIORITE)
                 .wall(MissingBlocks.POLISHED_DIORITE_WALL.get())
-                .button(MissingBlocks.POLISHED_DIORITE_BUTTON.get());
+                .button(MissingBlocks.POLISHED_DIORITE_BUTTON.get())
+                .pressurePlate(MissingBlocks.POLISHED_DIORITE_PRESSURE_PLATE.get());
 
 
         blockModels.familyWithExistingFullBlock(Blocks.POLISHED_ANDESITE)
                 .wall(MissingBlocks.POLISHED_ANDESITE_WALL.get())
-                .button(MissingBlocks.POLISHED_ANDESITE_BUTTON.get());
+                .button(MissingBlocks.POLISHED_ANDESITE_BUTTON.get())
+                .pressurePlate(MissingBlocks.POLISHED_ANDESITE_PRESSURE_PLATE.get());
 
 
         blockModels.familyWithExistingFullBlock(Blocks.DEEPSLATE)
                 //.stairs(MissingBlocks.DEEPSLATE_STAIRS.get())
                 //.slab(MissingBlocks.DEEPSLATE_SLAB.get())
-                .wall(MissingBlocks.DEEPSLATE_WALL.get())
-                .button(MissingBlocks.DEEPSLATE_BUTTON.get());
+                .wall(MissingBlocks.DEEPSLATE_WALL.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.POLISHED_DEEPSLATE)
+                .button(MissingBlocks.POLISHED_DEEPSLATE_BUTTON.get())
+                .pressurePlate(MissingBlocks.POLISHED_DEEPSLATE_PRESSURE_PLATE.get());
 
 
         blockModels.familyWithExistingFullBlock(Blocks.CRACKED_DEEPSLATE_BRICKS)
@@ -492,7 +503,38 @@ public class ModModelProvider extends ModelProvider {
 
 
         blockModels.familyWithExistingFullBlock(Blocks.POLISHED_TUFF)
-                .button(MissingBlocks.POLISHED_TUFF_BUTTON.get());
+                .button(MissingBlocks.POLISHED_TUFF_BUTTON.get())
+                .pressurePlate(MissingBlocks.POLISHED_TUFF_PRESSURE_PLATE.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.RESIN_BRICKS)
+                .button(MissingBlocks.RESIN_BRICK_BUTTON.get())
+                .pressurePlate(MissingBlocks.RESIN_BRICK_PRESSURE_PLATE.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.POLISHED_SULFUR)
+                .button(MissingBlocks.POLISHED_SULFUR_BUTTON.get())
+                .pressurePlate(MissingBlocks.POLISHED_SULFUR_PRESSURE_PLATE.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.POLISHED_CINNABAR)
+                .button(MissingBlocks.POLISHED_CINNABAR_BUTTON.get())
+                .pressurePlate(MissingBlocks.POLISHED_CINNABAR_PRESSURE_PLATE.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.PRISMARINE_BRICKS)
+                .button(MissingBlocks.PRISMARINE_BRICK_BUTTON.get())
+                .pressurePlate(MissingBlocks.PRISMARINE_BRICK_PRESSURE_PLATE.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.NETHER_BRICKS)
+                .button(MissingBlocks.NETHER_BRICK_BUTTON.get())
+                .pressurePlate(MissingBlocks.NETHER_BRICK_PRESSURE_PLATE.get());
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.RED_NETHER_BRICKS)
+                .button(MissingBlocks.RED_NETHER_BRICK_BUTTON.get())
+                .pressurePlate(MissingBlocks.RED_NETHER_BRICK_PRESSURE_PLATE.get());
 
 
         blockModels.familyWithExistingFullBlock(Blocks.PACKED_MUD)
@@ -565,7 +607,9 @@ public class ModModelProvider extends ModelProvider {
         blockModels.familyWithExistingFullBlock(Blocks.SMOOTH_BASALT)
                 .stairs(MissingBlocks.SMOOTH_BASALT_STAIRS.get())
                 .slab(MissingBlocks.SMOOTH_BASALT_SLAB.get())
-                .wall(MissingBlocks.SMOOTH_BASALT_WALL.get());
+                .wall(MissingBlocks.SMOOTH_BASALT_WALL.get())
+                .button(MissingBlocks.SMOOTH_BASALT_BUTTON.get())
+                .pressurePlate(MissingBlocks.SMOOTH_BASALT_PRESSURE_PLATE.get());
 
         /*blockModels.familyWithExistingFullBlock(Blocks.POLISHED_BASALT)
                 .wall(MissingBlocks.POLISHED_BASALT_WALL.get());*/
@@ -590,7 +634,9 @@ public class ModModelProvider extends ModelProvider {
 
 
         blockModels.familyWithExistingFullBlock(Blocks.PURPUR_BLOCK)
-                .wall(MissingBlocks.PURPUR_WALL.get());
+                .wall(MissingBlocks.PURPUR_WALL.get())
+                .button(MissingBlocks.PURPUR_BUTTON.get())
+                .pressurePlate(MissingBlocks.PURPUR_PRESSURE_PLATE.get());
 
 
         blockModels.familyWithExistingFullBlock(Blocks.AMETHYST_BLOCK)
@@ -623,11 +669,67 @@ public class ModModelProvider extends ModelProvider {
                 .button(MissingBlocks.GOLD_BUTTON.get());
 
 
+
+
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.white())
+                .wall(MissingBlocks.WOOL_WALL.white().get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.lightGray())
+                .wall(MissingBlocks.WOOL_WALL.lightGray().get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.gray())
+                .wall(MissingBlocks.WOOL_WALL.gray().get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.black())
+                .wall(MissingBlocks.WOOL_WALL.black().get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.brown())
+                .wall(MissingBlocks.WOOL_WALL.brown().get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.red())
+                .wall(MissingBlocks.WOOL_WALL.red().get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.orange())
+                .wall(MissingBlocks.WOOL_WALL.orange().get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.yellow())
+                .wall(MissingBlocks.WOOL_WALL.yellow().get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.lime())
+                .wall(MissingBlocks.WOOL_WALL.lime().get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.green())
+                .wall(MissingBlocks.WOOL_WALL.green().get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.cyan())
+                .wall(MissingBlocks.WOOL_WALL.cyan().get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.lightBlue())
+                .wall(MissingBlocks.WOOL_WALL.lightBlue().get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.blue())
+                .wall(MissingBlocks.WOOL_WALL.blue().get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.purple())
+                .wall(MissingBlocks.WOOL_WALL.purple().get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.magenta())
+                .wall(MissingBlocks.WOOL_WALL.magenta().get());
+
+        blockModels.familyWithExistingFullBlock(Blocks.WOOL.pink())
+                .wall(MissingBlocks.WOOL_WALL.pink().get());
+
+
+
+
+
         blockModels.familyWithExistingFullBlock(Blocks.TERRACOTTA)
                 .stairs(MissingBlocks.TERRACOTTA_STAIRS.get())
                 .slab(MissingBlocks.TERRACOTTA_SLAB.get())
                 .wall(MissingBlocks.TERRACOTTA_WALL.get())
-                .button(MissingBlocks.TERRACOTTA_BUTTON.get());
+                .button(MissingBlocks.TERRACOTTA_BUTTON.get())
+                .pressurePlate(MissingBlocks.TERRACOTTA_PRESSURE_PLATE.get());
 
 
         blockModels.familyWithExistingFullBlock(Blocks.DIRT)
@@ -785,10 +887,16 @@ public class ModModelProvider extends ModelProvider {
                 MissingBlocks.DEEPSLATE_SLAB.get(),
 
 
+                MissingBlocks.SANDSTONE_BUTTON.get(),
+                MissingBlocks.SANDSTONE_PRESSURE_PLATE.get(),
+
                 MissingBlocks.SMOOTH_SANDSTONE_WALL.get(),
 
                 MissingBlocks.CUT_SANDSTONE_STAIRS.get(),
 
+
+                MissingBlocks.RED_SANDSTONE_BUTTON.get(),
+                MissingBlocks.RED_SANDSTONE_PRESSURE_PLATE.get(),
 
                 MissingBlocks.SMOOTH_RED_SANDSTONE_WALL.get(),
 
@@ -805,6 +913,8 @@ public class ModModelProvider extends ModelProvider {
 
 
                 MissingBlocks.QUARTZ_WALL.get(),
+                MissingBlocks.QUARTZ_BUTTON.get(),
+                MissingBlocks.QUARTZ_PRESSURE_PLATE.get(),
 
 
                 MissingBlocks.SMOOTH_QUARTZ_WALL.get(),

@@ -5,6 +5,7 @@ import com.honzicek1.blocksineeded.block.ModBlocks;
 import net.minecraft.core.Holder;
 import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.world.flag.FeatureFlags;
+import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.Block;
 
 import java.util.Set;
@@ -98,6 +99,8 @@ public class MissingBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(MissingBlocks.SMOOTH_BASALT_STAIRS.get());
         add(MissingBlocks.SMOOTH_BASALT_SLAB.get(), this::createSlabItemTable);
         dropSelf(MissingBlocks.SMOOTH_BASALT_WALL.get());
+        dropSelf(MissingBlocks.SMOOTH_BASALT_BUTTON.get());
+        dropSelf(MissingBlocks.SMOOTH_BASALT_PRESSURE_PLATE.get());
 
         dropSelf(MissingBlocks.POLISHED_BASALT_STAIRS.get());
         add(MissingBlocks.POLISHED_BASALT_SLAB.get(), this::createSlabItemTable);
@@ -146,6 +149,16 @@ public class MissingBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(MissingBlocks.GOLD_CHAIN.get());
 
         dropSelf(MissingBlocks.GOLD_GRATE.get());
+
+
+        dropSelf(MissingBlocks.WOOL_WALL.white().get());dropSelf(MissingBlocks.WOOL_WALL.lightGray().get());
+        dropSelf(MissingBlocks.WOOL_WALL.gray().get());dropSelf(MissingBlocks.WOOL_WALL.black().get());
+        dropSelf(MissingBlocks.WOOL_WALL.brown().get());dropSelf(MissingBlocks.WOOL_WALL.red().get());
+        dropSelf(MissingBlocks.WOOL_WALL.orange().get());dropSelf(MissingBlocks.WOOL_WALL.yellow().get());
+        dropSelf(MissingBlocks.WOOL_WALL.lime().get());dropSelf(MissingBlocks.WOOL_WALL.green().get());
+        dropSelf(MissingBlocks.WOOL_WALL.cyan().get());dropSelf(MissingBlocks.WOOL_WALL.lightBlue().get());
+        dropSelf(MissingBlocks.WOOL_WALL.blue().get());dropSelf(MissingBlocks.WOOL_WALL.purple().get());
+        dropSelf(MissingBlocks.WOOL_WALL.magenta().get());dropSelf(MissingBlocks.WOOL_WALL.pink().get());
 
 
         dropSelf(MissingBlocks.TERRACOTTA_STAIRS.get());
@@ -260,13 +273,43 @@ public class MissingBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(MissingBlocks.POLISHED_GRANITE_BUTTON.get());
         dropSelf(MissingBlocks.POLISHED_DIORITE_BUTTON.get());
         dropSelf(MissingBlocks.POLISHED_ANDESITE_BUTTON.get());
-        dropSelf(MissingBlocks.DEEPSLATE_BUTTON.get());
+        dropSelf(MissingBlocks.POLISHED_DEEPSLATE_BUTTON.get());
         dropSelf(MissingBlocks.POLISHED_TUFF_BUTTON.get());
+        dropSelf(MissingBlocks.RESIN_BRICK_BUTTON.get());
+        dropSelf(MissingBlocks.POLISHED_SULFUR_BUTTON.get());
+        dropSelf(MissingBlocks.POLISHED_CINNABAR_BUTTON.get());
+        dropSelf(MissingBlocks.SANDSTONE_BUTTON.get());
+        dropSelf(MissingBlocks.RED_SANDSTONE_BUTTON.get());
+        dropSelf(MissingBlocks.PRISMARINE_BRICK_BUTTON.get());
+        dropSelf(MissingBlocks.NETHER_BRICK_BUTTON.get());
+        dropSelf(MissingBlocks.RED_NETHER_BRICK_BUTTON.get());
+        dropSelf(MissingBlocks.PURPUR_BUTTON.get());
 
+        dropSelf(MissingBlocks.QUARTZ_BUTTON.get());
         dropSelf(MissingBlocks.IRON_BUTTON.get());
         dropSelf(MissingBlocks.GOLD_BUTTON.get());
 
         dropSelf(MissingBlocks.TERRACOTTA_BUTTON.get());
+
+
+        dropSelf(MissingBlocks.POLISHED_GRANITE_PRESSURE_PLATE.get());
+        dropSelf(MissingBlocks.POLISHED_DIORITE_PRESSURE_PLATE.get());
+        dropSelf(MissingBlocks.POLISHED_ANDESITE_PRESSURE_PLATE.get());
+        dropSelf(MissingBlocks.POLISHED_DEEPSLATE_PRESSURE_PLATE.get());
+        dropSelf(MissingBlocks.POLISHED_TUFF_PRESSURE_PLATE.get());
+        dropSelf(MissingBlocks.RESIN_BRICK_PRESSURE_PLATE.get());
+        dropSelf(MissingBlocks.POLISHED_SULFUR_PRESSURE_PLATE.get());
+        dropSelf(MissingBlocks.POLISHED_CINNABAR_PRESSURE_PLATE.get());
+        dropSelf(MissingBlocks.SANDSTONE_PRESSURE_PLATE.get());
+        dropSelf(MissingBlocks.RED_SANDSTONE_PRESSURE_PLATE.get());
+        dropSelf(MissingBlocks.PRISMARINE_BRICK_PRESSURE_PLATE.get());
+        dropSelf(MissingBlocks.NETHER_BRICK_PRESSURE_PLATE.get());
+        dropSelf(MissingBlocks.RED_NETHER_BRICK_PRESSURE_PLATE.get());
+        dropSelf(MissingBlocks.PURPUR_PRESSURE_PLATE.get());
+
+        dropSelf(MissingBlocks.QUARTZ_PRESSURE_PLATE.get());
+
+        dropSelf(MissingBlocks.TERRACOTTA_PRESSURE_PLATE.get());
 
 
 

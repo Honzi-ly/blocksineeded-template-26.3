@@ -4,6 +4,7 @@ import com.honzicek1.blocksineeded.block.MissingBlocks;
 import com.honzicek1.blocksineeded.block.ModBlocks;
 import com.honzicek1.blocksineeded.creativemodetab.ModCreativeModeTabs;
 import com.honzicek1.blocksineeded.item.ModItems;
+import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -79,5 +80,9 @@ public class BlocksINeeded {
     @SubscribeEvent
     public void onServerStarting(ServerStartingEvent event) {
 
+    }
+
+    public static Identifier locate(String path) {
+        return Identifier.fromNamespaceAndPath(BlocksINeeded.MODID, path);
     }
 }

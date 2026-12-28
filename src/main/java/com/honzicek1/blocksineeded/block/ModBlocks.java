@@ -432,7 +432,10 @@ public class ModBlocks {
     public static final DeferredBlock<Block> POLISHED_FLINT_BUTTON = register("polished_flint_button",
             block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_FLINT, 20, block_properties
             ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
-                    .useBlockDescriptionPrefix()
+    );
+    public static final DeferredBlock<Block> POLISHED_FLINT_PRESSURE_PLATE = register("polished_flint_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.POLISHED_FLINT, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
     );
 
 
@@ -1490,7 +1493,10 @@ public class ModBlocks {
     public static final DeferredBlock<Block> POLISHED_DRIPSTONE_BUTTON = register("polished_dripstone_button",
             block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_DRIPSTONE, 20, block_properties
             ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
-                    .useBlockDescriptionPrefix()
+    );
+    public static final DeferredBlock<Block> POLISHED_DRIPSTONE_PRESSURE_PLATE = register("polished_dripstone_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.POLISHED_DRIPSTONE, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
     );
 
     public static final DeferredBlock<Block> CHISELED_DRIPSTONE = registerBlock("chiseled_dripstone",
@@ -2020,6 +2026,14 @@ public class ModBlocks {
                     .requiresCorrectToolForDrops()
                     .strength(3.0F, 9.0F)
             ));
+    public static final DeferredBlock<Block> POLISHED_END_STONE_BUTTON = register("polished_end_stone_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_END_STONE, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+    public static final DeferredBlock<Block> POLISHED_END_STONE_PRESSURE_PLATE = register("polished_end_stone_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.POLISHED_END_STONE, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
 
     public static final DeferredBlock<Block> CRACKED_END_STONE_BRICKS = registerBlock("cracked_end_stone_bricks",
             properties -> new Block(properties

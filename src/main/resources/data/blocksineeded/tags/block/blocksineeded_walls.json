@@ -4,6 +4,7 @@
     "#blocksineeded:blocksineeded_walls_mineable/blocksineeded_walls_hoe",
     "#blocksineeded:blocksineeded_walls_mineable/blocksineeded_walls_pickaxe",
     "#blocksineeded:blocksineeded_walls_mineable/blocksineeded_walls_shovel",
+    "#blocksineeded:wool_walls",
 
     "blocksineeded:honeycomb_wall"
   ]

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "blocksineeded:block/quartz_pressure_plate"
+    },
+    "powered=true": {
+      "model": "blocksineeded:block/quartz_pressure_plate_down"
+    }
+  }
+}

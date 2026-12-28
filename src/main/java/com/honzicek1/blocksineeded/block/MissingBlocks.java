@@ -4,18 +4,24 @@ import com.honzicek1.blocksineeded.BlocksINeeded;
 import com.honzicek1.blocksineeded.block.blockclasses.*;
 import com.honzicek1.blocksineeded.item.ModItems;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.DyeColor;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import com.ametrinstudios.ametrin.world.block.helper.BlockRegisterHelper;
 
+import java.util.List;
 import java.util.function.Function;
+import java.util.function.Supplier;
+import java.util.function.UnaryOperator;
 
 public class MissingBlocks {
     public static final DeferredRegister.Blocks BLOCKS =
@@ -77,10 +83,13 @@ public class MissingBlocks {
                     .requiresCorrectToolForDrops()
                     .strength(1.5F, 6.0F)
             ));
-    public static final DeferredBlock<Block> POLISHED_GRANITE_BUTTON = ModBlocks.register("polished_granite_button",
+    public static final DeferredBlock<Block> POLISHED_GRANITE_BUTTON = register("polished_granite_button",
             block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_GRANITE, 20, block_properties
             ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
-                    .useBlockDescriptionPrefix()
+    );
+    public static final DeferredBlock<Block> POLISHED_GRANITE_PRESSURE_PLATE = register("polished_granite_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.POLISHED_GRANITE, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
     );
 
 
@@ -91,10 +100,13 @@ public class MissingBlocks {
                     .requiresCorrectToolForDrops()
                     .strength(1.5F, 6.0F)
             ));
-    public static final DeferredBlock<Block> POLISHED_DIORITE_BUTTON = ModBlocks.register("polished_diorite_button",
+    public static final DeferredBlock<Block> POLISHED_DIORITE_BUTTON = register("polished_diorite_button",
             block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_DIORITE, 20, block_properties
             ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
-                    .useBlockDescriptionPrefix()
+    );
+    public static final DeferredBlock<Block> POLISHED_DIORITE_PRESSURE_PLATE = register("polished_diorite_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.POLISHED_DIORITE, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
     );
 
 
@@ -105,10 +117,13 @@ public class MissingBlocks {
                     .requiresCorrectToolForDrops()
                     .strength(1.5F, 6.0F)
             ));
-    public static final DeferredBlock<Block> POLISHED_ANDESITE_BUTTON = ModBlocks.register("polished_andesite_button",
+    public static final DeferredBlock<Block> POLISHED_ANDESITE_BUTTON = register("polished_andesite_button",
             block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_ANDESITE, 20, block_properties
             ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
-                    .useBlockDescriptionPrefix()
+    );
+    public static final DeferredBlock<Block> POLISHED_ANDESITE_PRESSURE_PLATE = register("polished_andesite_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.POLISHED_ANDESITE, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
     );
 
 
@@ -136,10 +151,13 @@ public class MissingBlocks {
                     .strength(3.0F, 6.0F)
                     .sound(SoundType.DEEPSLATE)
             ));
-    public static final DeferredBlock<Block> DEEPSLATE_BUTTON = ModBlocks.register("deepslate_button",
-            block_properties -> new ButtonBlock(ModBlockSetType.DEEPSLATE, 20, block_properties
+    public static final DeferredBlock<Block> POLISHED_DEEPSLATE_BUTTON = register("polished_deepslate_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_DEEPSLATE, 20, block_properties
             ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
-                    .useBlockDescriptionPrefix()
+    );
+    public static final DeferredBlock<Block> POLISHED_DEEPSLATE_PRESSURE_PLATE = register("polished_deepslate_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.POLISHED_DEEPSLATE, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
     );
 
     public static final DeferredBlock<StairBlock> CRACKED_DEEPSLATE_BRICK_STAIRS = registerBlock("cracked_deepslate_brick_stairs",
@@ -193,10 +211,43 @@ public class MissingBlocks {
             ));
 
 
-    public static final DeferredBlock<Block> POLISHED_TUFF_BUTTON = ModBlocks.register("polished_tuff_button",
+    public static final DeferredBlock<Block> POLISHED_TUFF_BUTTON = register("polished_tuff_button",
             block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_TUFF, 20, block_properties
             ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
-                    .useBlockDescriptionPrefix()
+    );
+    public static final DeferredBlock<Block> POLISHED_TUFF_PRESSURE_PLATE = register("polished_tuff_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.POLISHED_TUFF, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+
+
+    public static final DeferredBlock<Block> RESIN_BRICK_BUTTON = register("resin_brick_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.RESIN_BRICKS, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+    public static final DeferredBlock<Block> RESIN_BRICK_PRESSURE_PLATE = register("resin_brick_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.RESIN_BRICKS, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+
+
+    public static final DeferredBlock<Block> POLISHED_SULFUR_BUTTON = register("polished_sulfur_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_SULFUR, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+    public static final DeferredBlock<Block> POLISHED_SULFUR_PRESSURE_PLATE = register("polished_sulfur_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.POLISHED_SULFUR, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+
+
+    public static final DeferredBlock<Block> POLISHED_CINNABAR_BUTTON = register("polished_cinnabar_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.POLISHED_CINNABAR, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+    public static final DeferredBlock<Block> POLISHED_CINNABAR_PRESSURE_PLATE = register("polished_cinnabar_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.POLISHED_CINNABAR, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
     );
 
 
@@ -219,6 +270,15 @@ public class MissingBlocks {
                     .sound(SoundType.PACKED_MUD)
             ));
 
+
+    public static final DeferredBlock<Block> SANDSTONE_BUTTON = register("sandstone_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.SANDSTONE, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+    public static final DeferredBlock<Block> SANDSTONE_PRESSURE_PLATE = register("sandstone_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.SANDSTONE, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
 
     public static final DeferredBlock<Block> SMOOTH_SANDSTONE_WALL = registerBlock("smooth_sandstone_wall",
             properties -> new WallBlock(properties
@@ -243,6 +303,15 @@ public class MissingBlocks {
                     .strength(0.8F)
             ));
 
+
+    public static final DeferredBlock<Block> RED_SANDSTONE_BUTTON = register("red_sandstone_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.RED_SANDSTONE, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+    public static final DeferredBlock<Block> RED_SANDSTONE_PRESSURE_PLATE = register("red_sandstone_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.RED_SANDSTONE, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
 
     public static final DeferredBlock<Block> SMOOTH_RED_SANDSTONE_WALL = registerBlock("smooth_red_sandstone_wall",
             properties -> new WallBlock(properties
@@ -275,6 +344,14 @@ public class MissingBlocks {
                     .requiresCorrectToolForDrops()
                     .strength(1.5F, 6.0F)
             ));
+    public static final DeferredBlock<Block> PRISMARINE_BRICK_BUTTON = register("prismarine_brick_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.PRISMARINE_BRICKS, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+    public static final DeferredBlock<Block> PRISMARINE_BRICK_PRESSURE_PLATE = register("prismarine_brick_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.PRISMARINE_BRICKS, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
 
 
     public static final DeferredBlock<Block> DARK_PRISMARINE_WALL = registerBlock("dark_prismarine_wall",
@@ -312,6 +389,15 @@ public class MissingBlocks {
             ));
 
 
+    public static final DeferredBlock<Block> NETHER_BRICK_BUTTON = register("nether_brick_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.NETHER_BRICKS, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+    public static final DeferredBlock<Block> NETHER_BRICK_PRESSURE_PLATE = register("nether_brick_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.NETHER_BRICKS, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+
     public static final DeferredBlock<StairBlock> CRACKED_NETHER_BRICK_STAIRS = registerBlock("cracked_nether_brick_stairs",
             properties -> new StairBlock(Blocks.CRACKED_NETHER_BRICKS.defaultBlockState(), properties
                     .mapColor(MapColor.NETHER)
@@ -346,6 +432,14 @@ public class MissingBlocks {
                     .strength(2.0F, 6.0F)
                     .sound(SoundType.NETHER_BRICKS)
             ));
+    public static final DeferredBlock<Block> RED_NETHER_BRICK_BUTTON = register("red_nether_brick_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.RED_NETHER_BRICKS, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+    public static final DeferredBlock<Block> RED_NETHER_BRICK_PRESSURE_PLATE = register("red_nether_brick_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.RED_NETHER_BRICKS, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
 
 
     public static final DeferredBlock<StairBlock> BASALT_STAIRS = registerBlock("basalt_stairs",
@@ -398,6 +492,14 @@ public class MissingBlocks {
                     .strength(1.25F, 4.2F)
                     .sound(SoundType.BASALT)
             ));
+    public static final DeferredBlock<Block> SMOOTH_BASALT_BUTTON = register("smooth_basalt_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.SMOOTH_BASALT, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+    public static final DeferredBlock<Block> SMOOTH_BASALT_PRESSURE_PLATE = register("smooth_basalt_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.SMOOTH_BASALT, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
 
 
     public static final DeferredBlock<StairBlock> POLISHED_BASALT_STAIRS = registerBlock("polished_basalt_stairs",
@@ -505,6 +607,14 @@ public class MissingBlocks {
                     .requiresCorrectToolForDrops()
                     .strength(1.5F, 6.0F)
             ));
+    public static final DeferredBlock<Block> PURPUR_BUTTON = register("purpur_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.PURPUR, 20, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+    public static final DeferredBlock<Block> PURPUR_PRESSURE_PLATE = register("purpur_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.PURPUR, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
 
 
     public static final DeferredBlock<StairBlock> AMETHYST_STAIRS = registerBlock("amethyst_stairs",
@@ -537,6 +647,14 @@ public class MissingBlocks {
                     .requiresCorrectToolForDrops()
                     .strength(0.8F)
             ));
+    public static final DeferredBlock<Block> QUARTZ_BUTTON = register("quartz_button",
+            block_properties -> new ButtonBlock(ModBlockSetType.QUARTZ, 15, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
+    public static final DeferredBlock<Block> QUARTZ_PRESSURE_PLATE = register("quartz_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.QUARTZ, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
+    );
 
 
     public static final DeferredBlock<StairBlock> QUARTZ_BRICK_STAIRS = registerBlock("quartz_brick_stairs",
@@ -571,10 +689,9 @@ public class MissingBlocks {
             ));
 
 
-    public static final DeferredBlock<Block> IRON_BUTTON = ModBlocks.register("iron_button",
+    public static final DeferredBlock<Block> IRON_BUTTON = register("iron_button",
             block_properties -> new ButtonBlock(BlockSetType.IRON, 40, block_properties
             ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
-                    .useBlockDescriptionPrefix()
     );
 
     public static final DeferredBlock<Block> IRON_GRATE = registerBlock("iron_grate",
@@ -588,10 +705,9 @@ public class MissingBlocks {
                     //.isSuffocating(Blocks::never)
             ));
 
-    public static final DeferredBlock<Block> GOLD_BUTTON = ModBlocks.register("gold_button",
-            block_properties -> new ButtonBlock(BlockSetType.GOLD, 1, block_properties
+    public static final DeferredBlock<Block> GOLD_BUTTON = register("gold_button",
+            block_properties -> new ButtonBlock(BlockSetType.GOLD, 2, block_properties
             ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
-                    .useBlockDescriptionPrefix()
     );
 
     public static final DeferredBlock<Block> GOLD_BARS = registerBlock("gold_bars",
@@ -637,6 +753,74 @@ public class MissingBlocks {
                     .ignitedByLava()
     );*/
 
+    public static final List<DyeColor> GAMEPLAY_COLOR_ORDER = List.of(
+            DyeColor.WHITE,
+            DyeColor.LIGHT_GRAY,
+            DyeColor.GRAY,
+            DyeColor.BLACK,
+            DyeColor.BROWN,
+            DyeColor.RED,
+            DyeColor.ORANGE,
+            DyeColor.YELLOW,
+            DyeColor.LIME,
+            DyeColor.GREEN,
+            DyeColor.CYAN,
+            DyeColor.LIGHT_BLUE,
+            DyeColor.BLUE,
+            DyeColor.PURPLE,
+            DyeColor.MAGENTA,
+            DyeColor.PINK
+    );
+
+    public static final ColorCollection<DeferredBlock<WallBlock>> WOOL_WALL = ColorCollection.zipMap(
+            Blocks.WOOL, ModBlockItemIds.WOOL_WALL, (base, id) -> registerCollectionMain(id.block().identifier().getPath(), WallBlock::new, base,
+                    BlockRegisterHelper::wallProperties,
+                    p -> p.cookingFuel(ContextIntProviders.COOKING_TIME_WOOL))
+    );
+
+    /*public static final ColorCollection<DeferredBlockFamily> CONCRETE = Blocks.CONCRETE.map(base ->
+            BVBlocks.FAMILIES.createForExisting(base, family -> family
+                    .with(WALL)
+                    .with(stoneButton(BlockSetType.STONE))
+                    // manually placed in the creative mode tab
+                    .generateStonecutterRecipe()
+            )
+    );
+
+    public static final DeferredBlockFamily TERRACOTTA = BVBlocks.FAMILIES.createForExisting(Blocks.TERRACOTTA, family -> family
+            .with(STAIRS)
+            .with(SLAB)
+            .with(WALL)
+            .with(stoneButton(BlockSetType.STONE))
+            // manually placed in the creative mode tab
+            .generateStonecutterRecipe()
+            .tagBlocks(BlockTags.MINEABLE_WITH_PICKAXE)
+    );
+
+    public static final ColorCollection<DeferredBlockFamily> DYED_TERRACOTTA = Blocks.DYED_TERRACOTTA.map(base ->
+            BVBlocks.FAMILIES.createForExisting(base, family -> family
+                    .with(STAIRS)
+                    .with(SLAB)
+                    .with(WALL)
+                    .with(stoneButton(BlockSetType.STONE))
+                    // manually placed in the creative mode tab
+                    .generateStonecutterRecipe()
+                    .tagBlocks(BlockTags.MINEABLE_WITH_PICKAXE)
+            )
+    );
+
+    public static final ColorCollection<DeferredBlockFamily> GLAZED_TERRACOTTA = Blocks.GLAZED_TERRACOTTA.map(base ->
+            BVBlocks.FAMILIES.createForExisting(base, family -> family
+                    .with(STAIRS)
+                    .with(HORIZONTAL_ROTATED_SLAB)
+                    .with(WALL)
+                    .with(stoneButton(BlockSetType.STONE))
+                    // manually placed in the creative mode tab
+                    .generateStonecutterRecipe()
+                    .tagBlocks(BlockTags.MINEABLE_WITH_PICKAXE)
+            )
+    );*/
+
 
     public static final DeferredBlock<StairBlock> TERRACOTTA_STAIRS = registerBlock("terracotta_stairs",
             properties -> new StairBlock(Blocks.TERRACOTTA.defaultBlockState(), properties
@@ -659,10 +843,13 @@ public class MissingBlocks {
                     .requiresCorrectToolForDrops()
                     .strength(1.25F, 4.2F)
             ));
-    public static final DeferredBlock<Block> TERRACOTTA_BUTTON = ModBlocks.register("terracotta_button",
+    public static final DeferredBlock<Block> TERRACOTTA_BUTTON = register("terracotta_button",
             block_properties -> new ButtonBlock(ModBlockSetType.TERRACOTTA, 10, block_properties
             ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
-                    .useBlockDescriptionPrefix()
+    );
+    public static final DeferredBlock<Block> TERRACOTTA_PRESSURE_PLATE = register("terracotta_pressure_plate",
+            block_properties -> new PressurePlateBlock(ModBlockSetType.TERRACOTTA, block_properties
+            ), () -> BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BUTTON), item_properties -> item_properties
     );
 
 
@@ -1177,6 +1364,28 @@ public class MissingBlocks {
     private static <T extends Block> void registerBlockItem(String name, DeferredBlock<T> block) {
         ModItems.ITEMS.registerItem(name, properties -> new BlockItem(block.get(), properties.useBlockDescriptionPrefix()));
     }
+
+    protected static <T extends Block> DeferredBlock<T> register(String name, Function<BlockBehaviour.Properties, T> block, Supplier<BlockBehaviour.Properties> properties, UnaryOperator<Item.Properties> itemProperties) {
+        var registryObject = BLOCKS.registerBlock(name, block, properties);
+        ModItems.ITEMS.registerSimpleBlockItem(registryObject, itemProperties);
+        return registryObject;
+    }
+
+
+
+
+
+    private static <T extends Block> DeferredBlock<T> registerCollectionMain(String name, Function<BlockBehaviour.Properties, T> block, Block base, Function<Block, BlockBehaviour.Properties> properties, UnaryOperator<Item.Properties> itemProperties) {
+        return registerCollectionBase(name, block, () -> properties.apply(base), itemProperties);
+    }
+
+    private static <T extends Block> DeferredBlock<T> registerCollectionBase(String name, Function<BlockBehaviour.Properties, T> block, Supplier<BlockBehaviour.Properties> properties, UnaryOperator<Item.Properties> itemProperties) {
+        var registryObject = REGISTER.registerBlock(name, block, properties);
+        ModItems.REGISTER.registerSimpleBlockItem(registryObject, itemProperties);
+        return registryObject;
+    }
+
+    public static final DeferredRegister.Blocks REGISTER = DeferredRegister.createBlocks(BlocksINeeded.MODID);
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);

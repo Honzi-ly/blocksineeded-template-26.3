@@ -18,6 +18,8 @@ public class ModItems {
         return BuiltInRegistries.ITEM.getResourceKey(item).get();
     }
 
+    public static final DeferredRegister.Items REGISTER = DeferredRegister.createItems(BlocksINeeded.MODID);
+
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
     }
