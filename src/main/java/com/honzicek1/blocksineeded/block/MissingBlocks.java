@@ -1380,12 +1380,10 @@ public class MissingBlocks {
     }
 
     private static <T extends Block> DeferredBlock<T> registerCollectionBase(String name, Function<BlockBehaviour.Properties, T> block, Supplier<BlockBehaviour.Properties> properties, UnaryOperator<Item.Properties> itemProperties) {
-        var registryObject = REGISTER.registerBlock(name, block, properties);
-        ModItems.REGISTER.registerSimpleBlockItem(registryObject, itemProperties);
+        var registryObject = BLOCKS.registerBlock(name, block, properties);
+        ModItems.ITEMS.registerSimpleBlockItem(registryObject, itemProperties);
         return registryObject;
     }
-
-    public static final DeferredRegister.Blocks REGISTER = DeferredRegister.createBlocks(BlocksINeeded.MODID);
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);
